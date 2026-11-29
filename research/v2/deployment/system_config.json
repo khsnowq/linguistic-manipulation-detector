@@ -1,0 +1,94 @@
+{
+  "system_name": "Linguistic Manipulation Detector",
+  "version": "2.0",
+  "language": "English",
+  "shared_encoder": {
+    "model_name": "FacebookAI/roberta-base",
+    "deployment_directory": "shared_frozen_encoder",
+    "frozen": true,
+    "pooling": "cls",
+    "embedding_dim": 768,
+    "max_length": 256,
+    "truncation": true,
+    "dtype": "float32"
+  },
+  "binary_classification": {
+    "experiment": "E9_CPU_balanced_dialogue",
+    "num_heads": 5,
+    "hidden_dim": 768,
+    "activation": "tanh",
+    "dropout": 0.1,
+    "fusion": "balanced_logistic_regression",
+    "fusion_features": [
+      "dialogue_logit"
+    ],
+    "aggregation": "predict_per_fold_then_average",
+    "threshold": 0.5,
+    "target": "binary_majority"
+  },
+  "technique_classification": {
+    "experiment": "E10d_soft_weighted",
+    "num_techniques": 11,
+    "hidden_dim": 768,
+    "activation": "tanh",
+    "dropout": 0.1,
+    "output_activation": "sigmoid",
+    "thresholds": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "techniques": [
+      "Persuasion or Seduction",
+      "Accusation",
+      "Denial",
+      "Evasion",
+      "Feigning Innocence",
+      "Rationalization",
+      "Playing Victim Role",
+      "Playing Servant Role",
+      "Shaming or Belittlement",
+      "Intimidation",
+      "Brandishing Anger"
+    ],
+    "evaluation_target": "hard_majority",
+    "evaluation_mask": "hard_mask"
+  },
+  "evidence_detection": {
+    "experiment": "E8b_ranking050_seed42",
+    "seed": 42,
+    "ranking_weight": 0.5,
+    "max_length": 512,
+    "context_window": 2,
+    "input_format": "speaker_target_context_pair",
+    "truncation": "longest_first",
+    "threshold": 0.5,
+    "inference_policy": "predict_all_turns_once",
+    "evaluation_policy": "strict_labels_only"
+  },
+  "aggregation_policy": {
+    "binary_gates_techniques": false,
+    "binary_gates_evidence": false,
+    "force_at_least_one_technique": false,
+    "force_at_least_one_evidence": false,
+    "score_smoothing": false,
+    "confidence_calibration_claimed": false
+  },
+  "vulnerability_classification": {
+    "enabled": false
+  },
+  "selection": {
+    "source": "validation",
+    "final_model_selected": true,
+    "thresholds_frozen": true,
+    "test_used": false
+  }
+}

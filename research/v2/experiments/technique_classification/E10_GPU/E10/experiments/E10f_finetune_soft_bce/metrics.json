@@ -1,0 +1,22 @@
+{
+  "experiment": "E10f_finetune_soft_bce",
+  "encoder": "fine_tuned",
+  "weight_mode": "none",
+  "best_epoch": 4.0,
+  "macro_f1": 0.06829535163562185,
+  "micro_f1": 0.1456953642384106,
+  "macro_precision": 0.2595959595959596,
+  "macro_recall": 0.040908913636186366,
+  "macro_ap": 0.21933655658479054,
+  "micro_ap": 0.31164820298679013,
+  "macro_auc": 0.7694892564366661,
+  "macro_fpr": 0.004791616376576771,
+  "hamming_loss": 0.06167822137222089,
+  "subset_accuracy": 0.4438356164383562,
+  "fully_labeled_examples": 365,
+  "evaluated_labels": 4183,
+  "techniques_detected": 5,
+  "training_minutes": 0.06608835458755494,
+  "peak_gpu_memory_gib": 1.7016220092773438,
+  "test_used": false
+}

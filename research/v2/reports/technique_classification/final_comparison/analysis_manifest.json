@@ -1,0 +1,62 @@
+{
+  "analysis": "E10_final_validation_comparison",
+  "experiments": [
+    "E10a_hard_bce",
+    "E10b_hard_weighted",
+    "E10c_soft_bce",
+    "E10d_soft_weighted",
+    "E10e_finetune_soft_weighted",
+    "E10f_finetune_soft_bce",
+    "E10g_finetune_soft_moderate"
+  ],
+  "num_experiments": 7,
+  "validation_examples": 386,
+  "num_techniques": 11,
+  "techniques": [
+    "Persuasion or Seduction",
+    "Accusation",
+    "Denial",
+    "Evasion",
+    "Feigning Innocence",
+    "Rationalization",
+    "Playing Victim Role",
+    "Playing Servant Role",
+    "Shaming or Belittlement",
+    "Intimidation",
+    "Brandishing Anger"
+  ],
+  "evaluation_target": "hard_majority",
+  "annotation_mask": "hard_mask",
+  "fixed_threshold": 0.5,
+  "matched_fpr_limits": [
+    0.01,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "matched_fpr_policy": "per_technique_maximum_recall_under_validation_fpr_limit",
+  "reference_validation_sha256": "5b0532d7039a200096d0ea0d8fffef365cc94c965e5cafdac6a8340c0ed5518d",
+  "evaluation_sha256": "2d39e8fac9b1c85e39cb6938daf3ff385433df1dfe320cbb380704c612ee94a9",
+  "ids_verified": true,
+  "targets_verified": true,
+  "masks_verified": true,
+  "saved_metrics_verified": true,
+  "kaggle_matched_fpr_verified": true,
+  "final_model_selected": false,
+  "test_used": false,
+  "file_hashes": {
+    "E10_all_matched_fpr.png": "7decd929e0e43867aa19b7f5202536badbaa3208e6bd6a08eb7cbcb677d2456f",
+    "E10_ap_analysis.csv": "402c4e5cf348ef92b54117c4619d1935ae0191690cdfd44ab51f6384f9ac831e",
+    "E10_ap_summary.csv": "22afdaa9aa4d91ba34030dc5d62f47773c7daa2d5c44526b0dfeb0d8a655eb55",
+    "E10_data_verification.csv": "0898ea1930bae9ac37a7cb5fa3218728895d780cd46f62fa3a7e31cedb68eebc",
+    "E10_final_comparison.csv": "008ebf1d656e8516a1547ce6e3c67ef3ed96d29994055e2abdfdc1c8bf18c8fd",
+    "E10_final_per_class.csv": "25b947d2086062b3646470fef23ec45d3b4dc72bee33720f76230517e583d27d",
+    "E10_matched_fpr_per_class.csv": "3cfb4a7002789eeef25d4919b15366ed804709e9a55a5589f3be247fd7fdb7b6",
+    "E10_matched_fpr_summary.csv": "77018b3f76d9fa954ca0e127ab404a7bad2c3ccd8ed86589ee8a924e6672663d",
+    "E10_matched_fpr_table.csv": "0fdac8d86cf3fa9a4735af104b224b8b15bec56f057f9306160f2ae4069f2b47",
+    "E10d_vs_E10e_per_technique.csv": "7f7da6c07eb913a382f70e35786f841c9841707b9ee6a8210d2f77e1ac15915f"
+  }
+}

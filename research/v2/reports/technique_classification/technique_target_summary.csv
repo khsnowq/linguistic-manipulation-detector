@@ -1,0 +1,12 @@
+technique,train_hard,val_hard,train_soft_all_mass,train_soft_valid_mass,train_soft_conditional_mass
+Persuasion or Seduction,517.0,77.0,608.6671,624.16705,752.33307
+Accusation,273.0,37.0,388.33408,395.33408,457.8341
+Denial,58.0,8.0,121.3335,123.666855,144.66664
+Evasion,65.0,9.0,139.00008,142.33339,173.16655
+Feigning Innocence,34.0,5.0,94.66672,96.50007,114.500084
+Rationalization,161.0,22.0,287.99973,292.9998,346.83353
+Playing Victim Role,50.0,7.0,134.33344,137.16673,161.3333
+Playing Servant Role,18.0,3.0,63.999924,65.333275,73.49997
+Shaming or Belittlement,308.0,45.0,418.6673,426.66733,492.33368
+Intimidation,253.0,35.0,302.99994,307.83337,349.1666
+Brandishing Anger,105.0,15.0,184.66641,186.33307,214.49976

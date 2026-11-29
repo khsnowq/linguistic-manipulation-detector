@@ -1,0 +1,9 @@
+{
+  "examples": 386,
+  "embedding_dim": 768,
+  "device": "cpu",
+  "mean_absolute_difference": 5.023425941885762e-08,
+  "max_absolute_difference": 2.47955322265625e-05,
+  "elapsed_seconds": 339.55796360969543,
+  "test_used": false
+}

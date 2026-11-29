@@ -1,0 +1,29 @@
+{
+  "train_rows": 2702,
+  "validation_rows": 386,
+  "num_techniques": 11,
+  "techniques": [
+    "Persuasion or Seduction",
+    "Accusation",
+    "Denial",
+    "Evasion",
+    "Feigning Innocence",
+    "Rationalization",
+    "Playing Victim Role",
+    "Playing Servant Role",
+    "Shaming or Belittlement",
+    "Intimidation",
+    "Brandishing Anger"
+  ],
+  "mask_policy": "annotation_aware_v1",
+  "test_used": false,
+  "file_hashes": {
+    "frozen_per_class.csv": "09ddeae6049be56b6e7104ac5771b76e7a7c75b7e112c051a68a65a6fc2ead15",
+    "frozen_comparison.csv": "781ea97d30535bd79004ca52a229e4b8748d510574d7f7f226066bdd1157b302",
+    "validation.jsonl": "5b0532d7039a200096d0ea0d8fffef365cc94c965e5cafdac6a8340c0ed5518d",
+    "label_mapping.json": "273d0a7aef25a7dc2686ac52d68e786bd6a3788ed136c07830f16824458c39d5",
+    "evaluation.py": "2d39e8fac9b1c85e39cb6938daf3ff385433df1dfe320cbb380704c612ee94a9",
+    "train.jsonl": "993b3769169758852a2dc5fcdfd19df407b76689767323d29b0040cefb760fa4",
+    "frozen_config.json": "654b66bfad734610339895046f52e451de1a5a1cb97cfcbff59e44cf687b4f15"
+  }
+}

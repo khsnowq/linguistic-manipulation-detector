@@ -1,0 +1,74 @@
+{
+  "seed": 42,
+  "target_ratios": [
+    0.7,
+    0.1,
+    0.2
+  ],
+  "split_score": 0.05464661712273485,
+  "techniques": [
+    "Persuasion or Seduction",
+    "Accusation",
+    "Denial",
+    "Evasion",
+    "Feigning Innocence",
+    "Rationalization",
+    "Playing Victim Role",
+    "Playing Servant Role",
+    "Shaming or Belittlement",
+    "Intimidation",
+    "Brandishing Anger"
+  ],
+  "near_duplicate_pairs": 1,
+  "overlapping_pairs": 2,
+  "splits": {
+    "train": {
+      "rows": 2702,
+      "movie_groups": 379,
+      "safe_groups": 377,
+      "sha256": "ea70e8030c7abd4770bb08a14b3836f4b1191d802431184d56ef83490f11a667",
+      "majority_labels": {
+        "1": 1888,
+        "0": 814
+      },
+      "binary_votes": {
+        "3": 1340,
+        "0": 617,
+        "2": 548,
+        "1": 197
+      }
+    },
+    "val": {
+      "rows": 386,
+      "movie_groups": 81,
+      "safe_groups": 81,
+      "sha256": "79aa44d384161b8f3acb1d9014f867b66e6ef9b70ace0cedd5bf0c8d223bb8d0",
+      "majority_labels": {
+        "1": 269,
+        "0": 117
+      },
+      "binary_votes": {
+        "3": 191,
+        "0": 89,
+        "2": 78,
+        "1": 28
+      }
+    },
+    "test": {
+      "rows": 776,
+      "movie_groups": 124,
+      "safe_groups": 124,
+      "sha256": "71c1a162581c2cec0d412650c3c5b4555d3f8a0d730cbea85fbb59ad6d57920a",
+      "majority_labels": {
+        "1": 542,
+        "0": 234
+      },
+      "binary_votes": {
+        "3": 383,
+        "0": 178,
+        "2": 159,
+        "1": 56
+      }
+    }
+  }
+}

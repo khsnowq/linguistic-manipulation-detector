@@ -1,0 +1,33 @@
+{
+  "model_name": "FacebookAI/roberta-base",
+  "encoder": "frozen",
+  "pooling": "cls",
+  "max_length": 256,
+  "embedding_dim": 768,
+  "hidden_dim": 768,
+  "num_techniques": 11,
+  "dropout": 0.1,
+  "batch_size": 64,
+  "epochs": 20,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "max_pos_weight": 10.0,
+  "seed": 42,
+  "techniques": [
+    "Persuasion or Seduction",
+    "Accusation",
+    "Denial",
+    "Evasion",
+    "Feigning Innocence",
+    "Rationalization",
+    "Playing Victim Role",
+    "Playing Servant Role",
+    "Shaming or Belittlement",
+    "Intimidation",
+    "Brandishing Anger"
+  ],
+  "threshold": 0.5,
+  "selection_metric": "val_macro_f1",
+  "mask_policy": "annotation_aware_v1",
+  "test_used": false
+}

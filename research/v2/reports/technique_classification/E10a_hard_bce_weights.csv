@@ -1,0 +1,12 @@
+technique,positive_mass,negative_mass,raw_weight,clipped_weight
+Persuasion or Seduction,517.0,2136.0,4.131528,4.131528
+Accusation,273.0,2391.0,8.758242,8.758242
+Denial,58.0,2626.0,45.275864,10.0
+Evasion,65.0,2609.0,40.138462,10.0
+Feigning Innocence,34.0,2647.0,77.85294,10.0
+Rationalization,161.0,2509.0,15.583851,10.0
+Playing Victim Role,50.0,2627.0,52.54,10.0
+Playing Servant Role,18.0,2666.0,148.11111,10.0
+Shaming or Belittlement,308.0,2356.0,7.6493506,7.6493506
+Intimidation,253.0,2424.0,9.581028,9.581028
+Brandishing Anger,105.0,2579.0,24.561905,10.0

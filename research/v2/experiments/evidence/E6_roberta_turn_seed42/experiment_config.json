@@ -1,0 +1,21 @@
+{
+  "model_name": "FacebookAI/roberta-base",
+  "use_context": false,
+  "context_window": 2,
+  "target_column": "evidence_hard",
+  "seed": 42,
+  "epochs": 4,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "max_length": 512,
+  "target_max_tokens": 384,
+  "loss_type": "balanced_bce",
+  "weight_negative": 0.6983076923076923,
+  "weight_positive": 1.76066718386346,
+  "train_size": 4539,
+  "val_size": 611,
+  "train_hash": "ccac60d1aa4fb9a0bf6b6cd7ebbdcea7bc3fbd929a1d9da9a4f20cf457a42644",
+  "val_hash": "d4e072cd70db607f8665270d41cbc37f467411f2a0924686d237fa6c3dc9d838"
+}

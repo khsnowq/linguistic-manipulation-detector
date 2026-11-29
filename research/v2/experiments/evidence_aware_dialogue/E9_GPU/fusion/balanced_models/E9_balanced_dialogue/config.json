@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "n_folds": 5,
+  "meta_model": "LogisticRegression",
+  "standardization": true,
+  "C": 1.0,
+  "max_iter": 2000,
+  "class_weight": "balanced",
+  "threshold": 0.5,
+  "training_source": "train_oof",
+  "validation_strategy": "predict_per_fold_then_average",
+  "test_used": false,
+  "backend": "GPU",
+  "experiment": "E9_balanced_dialogue",
+  "feature_columns": [
+    "dialogue_logit"
+  ]
+}

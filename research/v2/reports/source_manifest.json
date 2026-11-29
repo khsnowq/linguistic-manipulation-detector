@@ -1,0 +1,20 @@
+{
+  "repo": "pauladroghoff/manipulative-language-detection",
+  "files": [
+    {
+      "filename": "README.md",
+      "size_bytes": 3531,
+      "sha256": "905b3c65944a98f45c9d854de90c2f1a98b16aacc05a51a7041426efa7775bd7"
+    },
+    {
+      "filename": "dialoguelevel_mentalmanip_detailed.xlsx",
+      "size_bytes": 1836837,
+      "sha256": "c5b6075211b3fe55252ab9b73231fc9334c99674951564ee267232433d9a0ca0"
+    },
+    {
+      "filename": "mentalmanip_detailed_sentencelevel.xlsx",
+      "size_bytes": 4558331,
+      "sha256": "01caac02afae97f529f7fa1f22c612216520bede2d89645f3417858600834312"
+    }
+  ]
+}

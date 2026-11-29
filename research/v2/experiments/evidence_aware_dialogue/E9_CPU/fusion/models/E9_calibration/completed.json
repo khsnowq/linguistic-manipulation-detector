@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "backend": "CPU",
+  "experiment": "E9_calibration",
+  "test_used": false,
+  "file_hashes": {
+    "config.json": "6ed458a300bd65390542504070991e7953507608dee8a1e6892bd957f32f2354",
+    "fusion_model.joblib": "bee4d6381eb7adc7f19799e38a900e7e86d9de22580b77e6a620a05269fb29b1",
+    "coefficients.csv": "2bfbbc98024ee2a31270db0ab6cd27cdc57ad3dbdc9bfb82c8e1d767df1f6140",
+    "train_predictions.csv": "5c62894f7619ff68b139568e65ec06a4d9f9a77ce4f073f2d78183d08621441b",
+    "val_fold_predictions.csv": "8ee58a6cdc27d613ee9461173ea6d9a72390f41d37bfec95ff50a72a31b54256",
+    "val_predictions.csv": "fc6b8cc68f238686fe18717312d34579d42ec548f2abad09971af6963d4b2585",
+    "metrics.csv": "4bab714d9d7d05afda1b95a0c7c01814699526d622634d9b021c58ae14d7b602"
+  }
+}

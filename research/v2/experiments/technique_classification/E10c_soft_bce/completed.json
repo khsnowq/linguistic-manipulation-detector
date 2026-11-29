@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "best_epoch": 20,
+  "test_used": false,
+  "file_hashes": {
+    "config.json": "30580ca3f7966da646f002962bd9fafbed7a51b43466f02b3315ce727f88457e",
+    "best_model.pt": "128a6ebc1ee20df76232585667f75f4db00d2a4432636ed568ed23c5ed249be5",
+    "training_history.csv": "8ee0ecc779af7abd3fb36624a6d55ddd98b8dd4677cc4af72b3f8349b1707a76",
+    "metrics.json": "f42865c488cb67fce582f8b11af359b4d7409063084b2850c68aa237a0cd8c15",
+    "per_class_metrics.csv": "c3a1edd201a2490149237385ce8153af48e3b9bb36ddd5acbcff70933b7401e6",
+    "val_logits.npy": "e2eade6c7094786831f052dc7d813f571125c9fb3521a40ee1dd9b0ade34a904",
+    "val_probabilities.npy": "ef1f175e20f0d7d07eb84a08103b251fc2bcb81111fee6a3d4b5c867719fcfc3",
+    "val_predictions.csv": "1a599364dbb6b619f370efe457030edcc9e58d79332e56f7710d0da4dedfcefa"
+  }
+}

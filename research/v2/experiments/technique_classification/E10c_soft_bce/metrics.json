@@ -1,0 +1,19 @@
+{
+  "experiment": "E10c_soft_bce",
+  "best_epoch": 20,
+  "threshold": 0.5,
+  "test_used": false,
+  "macro_f1": 0.10535920931147319,
+  "micro_f1": 0.21176470588235294,
+  "macro_precision": 0.24834479246243948,
+  "macro_recall": 0.07084711630166175,
+  "macro_ap": 0.2557539621879708,
+  "micro_ap": 0.2895329310777532,
+  "macro_auc": 0.7628036445283918,
+  "macro_fpr": 0.011526994330358458,
+  "hamming_loss": 0.06406885010757829,
+  "subset_accuracy": 0.4410958904109589,
+  "fully_labeled_examples": 365,
+  "evaluated_labels": 4183,
+  "techniques_detected": 6
+}

@@ -1,0 +1,612 @@
+dialogue_id,turn_id,speaker,text,y_true,strict_probability,all_probability,absolute_difference,prediction_mismatch
+85518963,0,Person1,Dom? What are you?,0,0.0064631375,0.006470972,7.83450000000057e-06,False
+85518963,1,Person2,You stole her from me. Now I want her back.,0,0.8546422,0.8547239,8.169999999996236e-05,False
+85515259,1,Person2,"Pain cuts the deepest, isn't that what you said?",1,0.8692713,0.86952204,0.00025074000000002705,False
+85518125,0,Person1,"Ahh, strike, not, not bad at all. No, this talk isn't about sex, it's, well there've been a lot of changes, and I know you're upset about losing your room, but the baby's gotta go somewhere.",1,0.31457672,0.31408605,0.0004906699999999709,False
+85515319,0,Person1,"For God's sake, will you please go now?  We gave you every nickel we got.",0,0.21584621,0.21597321,0.00012699999999998823,False
+85515319,1,Person2,"You're goin' outside with me.  If there's no cops around, we just split.  Otherwise, you go with us.",0,0.55567634,0.55582434,0.000148000000000037,False
+85514691,1,Person2,"Oh, come on.  You've had a hard year, you're cooped up with the kid all the time.  Let go; live a little.",1,0.97958976,0.979596,6.240000000046209e-06,False
+85514535,14,Person1,"Claire. As an interpretive artist to a creative artist:  Stay with me.  I need you.  We start to shoot tomorrow and then it belongs to us.  Stay.  Stay.  Tonight...when...  When they've gone.  Let's talk.  Let's really talk.  We could, we'll have dinner, we'll...a bottle of some bad red wine, we'll get spaghetti, and we'll...",1,0.7394224,0.73867905,0.0007433500000000315,False
+85514489,1,Person2,"When Ramesses destroyed Syria, it was an accident. You are a catastrophe! Why do I put up with you?",1,0.9775858,0.97758156,4.239999999988697e-06,False
+85514716,0,Person1,You kiddin? Who else would hack through South Bronx or Harlem at night?,0,0.008478402,0.008464872,1.3529999999999445e-05,False
+85514716,1,Person2,You want to work uptown nights?,0,0.01001357,0.010036039,2.2469000000000655e-05,False
+85514716,2,Person1,"I'll work anywhere, anytime. I know I can't be choosy.",0,0.16291204,0.1627108,0.00020124000000001918,False
+85514716,3,Person2,How's your driving record?,0,0.012053779,0.012055511,1.7319999999990815e-06,False
+85514716,4,Person1,Clean. Real clean.  As clean as my conscience.,0,0.4824291,0.4825297,0.00010060000000000624,False
+85514716,5,Person2,"Listen, son, you gonna get smart, you can leave right now.",0,0.8908652,0.8909853,0.00012009999999995635,False
+85514716,6,Person1,"Sorry, sir. I didn't mean that.",0,0.52737737,0.52741367,3.629999999998912e-05,False
+85514716,7,Person2,Physical? Criminal?,0,0.18462045,0.18500859,0.00038814000000000903,False
+85514716,8,Person1,Also clean.,0,0.03234433,0.03234522,8.900000000033881e-07,False
+85514716,9,Person2,Age?,0,0.008061991,0.008076609,1.4618000000000964e-05,False
+85514716,10,Person1,Twenty-six.,0,0.009196552,0.009207386,1.0833999999999497e-05,False
+85514716,11,Person2,Education?,0,0.0063883206,0.0063906885,2.3679000000003878e-06,False
+85514716,12,Person1,Some. Here and there.,0,0.0074606435,0.007453243,7.400500000000025e-06,False
+85514716,13,Person2,Military record?,0,0.0063883206,0.0063984077,1.0087100000000238e-05,False
+85514716,14,Person1,Honorable discharge. May 1971.,0,0.015906392,0.015918996,1.2604000000002863e-05,False
+85514716,15,Person2,You moonlightin?,0,0.008380453,0.008369567,1.0885999999999882e-05,False
+85514716,16,Person1,"No, I want long shifts.",0,0.012288597,0.012290311,1.7139999999998823e-06,False
+85514716,17,Person2,We hire a lot of moonlighters here.,0,0.01243165,0.012405346,2.63040000000013e-05,False
+85514716,18,Person1,So I hear.,0,0.008380453,0.008373827,6.62599999999916e-06,False
+85514716,19,Person2,"Hell, we ain't that much fussy anyway. There's always opening on one fleet or another.  Fill out these forms and give them to the girl at the desk, and leave your phone number. You gotta phone?",0,0.03155902,0.031593286,3.4265999999998076e-05,False
+85514716,20,Person1,No.,0,0.006692851,0.0066831447,9.70629999999962e-06,False
+85514716,21,Person2,Well then check back tomorrow.,0,0.01302049,0.013012655,7.83499999999944e-06,False
+85514716,22,Person1,"Yes, Sir.",0,0.008445627,0.008459011,1.3383999999999965e-05,False
+85514678,0,Person1,"Austin, we don't look anything like our photo badges.",0,0.0074606435,0.0074703954,9.751899999999557e-06,False
+85514678,1,Person2,"Don't worry, baby. I picked up a mind control technique during my travels to India. I learned it from my guru, the late Guru Shastri, a chaste man who mysteriously died of a disease that had all the hallmarks of syphilis.  Just watch me. Watch me, now.",0,0.15507847,0.15515304,7.456999999999603e-05,False
+85514444,2,Person1,I did it because because I'd never stopped thinking about you and if I didn't find you I knew my life would never be good again.,1,0.97543687,0.97545344,1.6569999999993534e-05,False
+85515460,0,Person1,I'm the only goddamn person in there pulling for you.,1,0.50004154,0.4975734,0.0024681400000000076,True
+85515460,2,Person1,"No, Maggie, I defended you. Humiliating you is what everyone else is doing.  It's the theme of this party.",1,0.98469365,0.984669,2.4649999999959427e-05,False
+85515460,4,Person1,"Well, they should.  Because they're about to watch you hang yourself again.",1,0.97826034,0.97825557,4.769999999987284e-06,False
+85515201,2,Person1,Then I can't do this shot...you wants me to push in--I can't push in through the window...We go back to New Hampshire?,1,0.21617697,0.21610372,7.324999999999693e-05,False
+85518285,1,Person2,"You should, Will. God's terrific!  He dropped a church roof on thirty- four of His worshippers in Texas last Wednesday night. Just as they were groveling to Him and singing a hymn.  Don't you think that felt good?  He wouldn't begrudge you two measly murders.",1,0.97052056,0.97054356,2.2999999999995246e-05,False
+85515403,2,Person1,"That is highly irrelevant to this case, Your Honor.",1,0.56937385,0.5693656,8.249999999931923e-06,False
+85518043,2,Person1,Have you gone crazy?  You are not Carl.  You aren't as good as Carl.  They are moving the trial to a high security location.  The press has gone berserk.  The jury will be influenced.  Stay out of things. Let us try to win the case.,1,0.9845754,0.9845558,1.96000000000085e-05,False
+85515344,0,Person1,"I'm married, George.  Me.  I can't believe it.  Can you believe I'm married, George?",0,0.067423776,0.067202084,0.00022169200000000944,False
+85515344,1,Person2,"You're a lucky man, Diego.",0,0.28388065,0.28461954,0.000738889999999992,False
+85515344,2,Person1,"I love you, my brother, do you know that?",0,0.40975213,0.41005498,0.00030285000000002116,False
+85515344,3,Person2,"I love you too, man.",0,0.29158565,0.29191226,0.00032661000000000495,False
+85515551,4,Person1,"Yeah, and you don't drink any less, right?",1,0.7627777,0.7620072,0.0007705000000000073,False
+85518966,0,Person1,Did something happen to make you care about reality?,0,0.16264586,0.16247499,0.00017086999999998964,False
+85518966,1,Person2,"Yes.  Conviction.  Conviction that I'm onto the truth.  You're going to do the same thing to ""poor bastard number four"" that you did to the last three.  You're going to run again.  And I'm not leaving until you do.",0,0.95506835,0.9548692,0.0001991500000000368,False
+85518966,2,Person1,You're going to be very disappointed.,0,0.95362186,0.9536248,2.940000000006826e-06,False
+85518966,3,Person2,We'll see.,0,0.08284563,0.08304833,0.0002027000000000001,False
+85518966,4,Person1,"I'd love to stay and chat, but I've got to get back to work.  I still have my job.",0,0.31584147,0.3158791,3.763000000001071e-05,False
+85518789,0,Person1,"Susan and I are very old friends, James.",0,0.007876706,0.007884088,7.381999999998487e-06,False
+85518789,1,Person2,Go away.,0,0.016029147,0.016055401,2.625399999999986e-05,False
+85518789,2,Person1,And you were obviously getting nowhere with her.  I was waiting for the right moment to tell you that.,0,0.9701269,0.9701043,2.2599999999983744e-05,False
+85518789,3,Person2,My God.  You even cooked up that Norfolk trip.,0,0.051462766,0.051398385,6.438100000000224e-05,False
+85518789,4,Person1,It might have worked.  Really.  I would have been delighted for you if it had.  But she wasn't interested.  Not my fault.,0,0.94891727,0.94886845,4.882000000006048e-05,False
+85518789,5,Person2,You're terrible.,0,0.045948204,0.045890488,5.7715999999999323e-05,False
+85518789,6,Person1,"I've known Susan for more than fifteen years.  James, we're old allies.",0,0.53546286,0.536906,0.0014431400000000094,False
+85518853,0,Person1,Outrageous.  I won't let you take control of my company.,0,0.6874202,0.68837017,0.0009499699999999667,False
+85518853,1,Person2,"Sit down.  You'll be a billionaire.  Better than being broke.  I've got terrorists and other pharmaceutical companies standing in line.  Ball's in your court, Mr. McCloy.",0,0.98327893,0.9832992,2.027000000004442e-05,False
+85518114,2,Person1,"When there is, you can forget about it. And I swear to God, you ever talk about my daddy again I'm gonna kick your bank-telling, loan-denying ass, you got me?",1,0.9749169,0.97492903,1.2129999999999086e-05,False
+85518747,0,Person1,You did very well.  I apologize for the crude images.  Next time I'll have film stock that doesn't need lights.,0,0.42101613,0.4205037,0.0005124300000000082,False
+85518747,1,Person2,You'll let me go now?,0,0.08404061,0.08403105,9.560000000005675e-06,False
+85518747,2,Person1,You will tell the truth?,0,0.9530133,0.9529836,2.9699999999910354e-05,False
+85518747,3,Person2,"Absolutely,",0,0.012479699,0.012494676,1.4976999999999352e-05,False
+85518747,4,Person1,Good.  We'll seal your promise with...,0,0.5458002,0.5448653,0.0009348999999999608,False
+85517664,1,Person2,"This show was created, conceived by you, a non-threatening African- American male.  Voila.  End of argument.  It can't be racist because you're black.",1,0.97090924,0.9708958,1.3440000000031205e-05,False
+85515143,3,Person2,There is no Baer/Grant Publishing without Alan Baer.,1,0.6535693,0.653534,3.5300000000071385e-05,False
+85514996,1,Person2,"Look, I'm sorry about your plane.  But I couldn't risk being late into Memphis.",1,0.03904829,0.0389724,7.589000000000207e-05,False
+85514996,7,Person2,That's why I'm running foreign and you're not.  That's why you're not married and I am.,1,0.9458012,0.9457897,1.1500000000053134e-05,False
+85514719,0,Person1,'Course you could just wait in there while we go back and get help.,0,0.025662705,0.025652464,1.024100000000111e-05,False
+85514719,1,Person2,That's a good idea.,0,0.01802074,0.017976241,4.449899999999993e-05,False
+85514719,2,Person1,You'll probably be safe enough  on your own --,0,0.7754348,0.7751647,0.00027009999999993983,False
+85514719,3,Person2,I doubt it.,0,0.047869004,0.04783912,2.9884000000000854e-05,False
+85514719,4,Person1,Maybe -- it's hard to say.,0,0.17781086,0.17783374,2.2880000000002898e-05,False
+85518710,4,Person1,"I pay you a good deal of money to be my eyes and ears in Hollywood, do I not? If you cannot provide this simple service you are of no use to me.",1,0.98024315,0.98025894,1.5790000000071025e-05,False
+85518575,2,Person1,You got till the count of three. Then you end up like him.,1,0.9348725,0.9347825,9.00000000000345e-05,False
+85517044,2,Person1,Dignan. You're going to give me those keys or you're going to get hurt.,1,0.97838473,0.978366,1.873000000007785e-05,False
+85517044,4,Person1,"Goddammit, Dignan! It's my car! If you don't give me my keys, I swear to God --",1,0.9787533,0.97870755,4.575000000006657e-05,False
+85517088,0,Person1,"Hey, look.  You start paying, who knows what will happen.  You're a good father, George.  I always gave you that.  But you've got to talk to her.",1,0.81375694,0.8129207,0.0008362399999999326,False
+85516232,0,Person1,Probably not.,0,0.006097562,0.006107181,9.618999999999774e-06,False
+85516232,1,Person2,"Anyway, I'd like you to reflect that in me you have -- I won't say a friend, because we're complete fencers, of course -- from distinctly incompatible social classes -- but to some extent, shall we say, an interested third party.",0,0.6586371,0.65856063,7.646999999999515e-05,False
+85516232,2,Person1,I'll bear that in mind.,0,0.023689471,0.023693172,3.7009999999983167e-06,False
+85516232,3,Person2,-- Should you happen upon anything that might be relevant.,0,0.068662286,0.06870755,4.526400000000319e-05,False
+85516992,0,Person1,"I just can't get over the size of that ring.  I just love it.  Fred, look at it.  Tell me you don't love that ring.",0,0.1821344,0.18237245,0.00023804999999998966,False
+85516992,1,Person2,I'm just happy that George has found someone he cares for.,0,0.12116485,0.12096495,0.00019990000000000285,False
+85516992,2,Person1,"Yes.  Of course.  But, I'm talking about that ring.  It's something else.  Let me tell you.",0,0.21354114,0.21352665,1.4489999999978131e-05,False
+85514478,1,Person2,"So are you telling me that you wouldn't even introduce me to Delacroix or set up a meeting?  I'm talking 'bout me, your only brother, ya own flesh and blood, hook a brother up, youknowwhatI'msayin'.",1,0.98302,0.98303336,1.3359999999962291e-05,False
+85514478,3,Person2,"There is a name, a term for your kind, the likes of you.  Back in slavery days, you would be classified as a house nigga.",1,0.92775697,0.92752814,0.0002288300000000687,False
+85515694,0,Person1,"And if you've got cold feet honey, Ill take over for you. That red dress of yours fits just perfect on me.",1,0.018689308,0.018654684,3.462400000000046e-05,False
+85515694,1,Person2,"I bet you try on my coffin some day -- I hope it ""fits just perfect.""",1,0.082549304,0.08264404,9.473599999999804e-05,False
+85518102,2,Person1,I saw that look pass between you And Wyatt at the fight.  Listen to Me!  You're mine!  Understand? You're my woman and I'm your man.,1,0.9839091,0.9839098,6.999999999646178e-07,False
+85518102,4,Person1,You whore!  You filthy whore!,1,0.9795506,0.97953206,1.8540000000011325e-05,False
+85519230,0,Person1,"Mrs. Parker, was Kristen acting different? Did you notice anything strange before she made the attempt?",0,0.017442485,0.017419659,2.2826000000000096e-05,False
+85519230,1,Person2,Kristen specializes in strangeness.  I've spent thousands on psychiatirists.,0,0.024845436,0.024801685,4.3750999999998125e-05,False
+85519230,2,Person1,Did she always have nightmares?,0,0.02854415,0.02852157,2.258000000000121e-05,False
+85519230,3,Person2,They've gotten worse since I took away her credit cards.,0,0.058024745,0.058038313,1.3567999999998526e-05,False
+85519230,4,Person1,I'm serious.,0,0.01450358,0.014517204,1.3624000000000275e-05,False
+85519230,5,Person2,"Look, Miss Thompson, I don't know what you want from me.",0,0.18184364,0.18193035,8.670999999998985e-05,False
+85519230,6,Person1,"Just some answers.  There are other kids involved, its not just Kristen.  All good kids, smark kids.",0,0.8818186,0.88147295,0.00034564999999997514,False
+85519230,7,Person2,"I'm sorry to hear that, but you're the experts on this, not me.  If I had any insights, believe me, I'd share them with you.",0,0.9649213,0.9649586,3.7300000000017874e-05,False
+85519230,8,Person1,I'm sure you would.,0,0.5792219,0.57891804,0.00030385999999993363,False
+85519230,9,Person2,"Now if you'll excuse me, I have to get to the club.",0,0.07751766,0.07769509,0.00017742999999999232,False
+85519230,10,Person1,I'll need to take her things.,0,0.06572466,0.06585369,0.0001290300000000022,False
+85519230,11,Person2,The maid packed a suitcase.  Teresa!  Teresa?,0,0.016090874,0.016098788,7.913999999997756e-06,False
+85519230,12,Person1,"I'll get it.  Please, I don't mind.",0,0.09825223,0.09838122,0.00012899000000000937,False
+85519230,13,Person2,First door up the stairs.,0,0.013795364,0.013791005,4.358999999998919e-06,False
+85516368,1,Person2,"Look, youre making this into something its not. This isnt a referendum on our lives, Kate. Its a step forward...  Dont you see?  Im talking about us finally having a life other people envy.",1,0.98582757,0.9858139,1.3669999999965654e-05,False
+85516826,0,Person1,Are you alright?,0,0.00685048,0.006845855,4.625000000000289e-06,False
+85516826,1,Person2,Yeah...So that's him.  And you're not crazy.,0,0.01812472,0.01816225,3.7530000000000896e-05,False
+85514525,0,Person1,How much you got to see the show?,0,0.008030813,0.008023568,7.244999999999474e-06,False
+85514525,1,Person2,"You don't understand sweety, Daddy doesn't pay, Daddy sees the show for free. But you do get points for being horny on a night like this.",0,0.97204566,0.97204584,1.8000000001627825e-07,False
+85514896,0,Person1,Like...?,0,0.0060269516,0.0060270205,6.889999999964286e-08,False
+85514896,1,Person2,"Like ""three thousand a ki?""  That's nice. And I can supply the transportation into South Florida and the Gulf, more reliable and on-time than FedEx.  But, three per ki was OK for openers.",0,0.13006426,0.12992935,0.0001349099999999881,False
+85514896,2,Person1,And why should continuing excellence cost more?,0,0.05975658,0.059533194,0.00022338599999999903,False
+85514896,3,Person2,Cost less.  That's the point.,0,0.108566426,0.10818399,0.0003824359999999999,False
+85514896,4,Person1,Is it December?,0,0.014172367,0.014174644,2.2770000000001817e-06,False
+85514896,5,Person2,What do you mean?,0,0.0107351625,0.010737858,2.6955000000002116e-06,False
+85514896,6,Person1,Did Christmas come early this year...?,0,0.015784562,0.015801424,1.6862000000002902e-05,False
+85514896,7,Person2,"Better than that.  We become partners.  Only in this territory and only on loads we run. And you don't pay us three thousand a ki.  You pay us zero.  Why we get is thirty percent of the load. Product or cash.  ""And why,"" you're thinking, ""would I be crazy enough to out in these gringos like that? Is he chipping?  Crazy for my love? Too many mojitas?""  And the answer is, ""of course"" but also ""no.  It is because Sonny can deliver what no one else can.""",0,0.96765566,0.9676961,4.043999999991943e-05,False
+85514896,8,Person1,Good samba dancing...?,0,0.02096424,0.020975264,1.1024000000001838e-05,False
+85514896,9,Person2,Zero risk.,0,0.054098696,0.054058228,4.0468000000001836e-05,False
+85514896,10,Person1,'Cause you don't lose loads?,0,0.011331754,0.011352007,2.0253000000001325e-05,False
+85514896,11,Person2,"'Cause we guarantee every load.  Anywhere, for any reason, it comes up short, we make good.  Your operations will, from now on, run risk-free.",0,0.50327677,0.5029075,0.00036927000000008814,False
+85514896,12,Person1,And you're our thirty-percent partner?,0,0.03378023,0.033755686,2.4544000000001343e-05,False
+85515905,6,Person1,"They getting older now and I can't take care of 'em like I used to. More and more they keep asking me to sleep over night. Now, I don't want to quit these people but they can't have all my days and nights too. I got my own family needs me. It'll take some convincing but maybe you could come after supper - take care of your mama during the day, then earn a little something at night, how's that?",1,0.74298155,0.7424869,0.0004946500000000409,False
+85517107,2,Person1,"Shut up!  Not another word out of you!  You're going down, the Feds know all about it!  You didn't know some of it was marked, did you! Where's the rest?",1,0.9878528,0.9878439,8.89999999997837e-06,False
+85518395,17,Person2,I don't trust you. No way! I pick who goes! And I'm holding you responsible.,1,0.98657167,0.9865546,1.7070000000063423e-05,False
+85518418,4,Person1,Johnny... Life is so different from the way it was. One day you'll see what I did was best for both of us.,1,0.93257624,0.9326541,7.786000000009619e-05,False
+85518542,0,Person1,Mister Rasczak ?,0,0.0064631375,0.0064750197,1.1882200000000454e-05,False
+85518542,1,Person2,"What is it, Rico ?",0,0.006289902,0.0062898006,1.0139999999988353e-07,False
+85518542,2,Person1,I just wanted to say thanks 'cause History and Moral Philosophy was the best class I had this year.,0,0.028220989,0.028235318,1.4329000000000425e-05,False
+85518542,3,Person2,"Well, it's not really my job to please. Hope you learned something.",0,0.7727022,0.77401614,0.001313939999999958,False
+85518542,4,Person1,"I wanna join up, Mr. Rasczak. I think I have what it take to be a citizen.",0,0.036083944,0.036088005,4.060999999999648e-06,False
+85518542,5,Person2,Good for you. Go find out.,0,0.06489012,0.06505259,0.0001624699999999979,False
+85518542,6,Person1,"Well, my parents are against it, and I know it's my choice, but I was wondering... What would you do if you were me ?",0,0.22729777,0.2272132,8.457000000000603e-05,False
+85518542,7,Person2,"Figuring things out for yourself is the only freedom anyone really has. Use that freedom. Make your own choice, Rico.",0,0.9799382,0.9799535,1.5300000000051384e-05,False
+85518275,1,Person2,"I didn't realize you had such an incredible ability to feel sorry for yourself, Dignan.",1,0.70385486,0.70332265,0.0005322099999999219,False
+85515895,2,Person1,"Listen you jerk, you tried to kill me with a cannon.",1,0.8510886,0.85116905,8.045000000000968e-05,False
+85515895,4,Person1,The amount of coke we got on you means capital punishment in some states.,1,0.8431217,0.84254,0.0005817000000000183,False
+85516382,0,Person1,"You're losing it, Damone.",0,0.024516335,0.024607686,9.135099999999993e-05,False
+85516382,1,Person2,You're crazy. Those girls love me.,0,0.37250522,0.37256762,6.239999999996249e-05,False
+85518788,0,Person1,What's that?,0,0.0067975316,0.006811356,1.382440000000009e-05,False
+85518788,1,Person2,Ten bucks.,0,0.007149102,0.0071588866,9.784599999999866e-06,False
+85518788,2,Person1,What's it for?,0,0.008813166,0.008823432,1.0266000000000094e-05,False
+85518788,3,Person2,For the mini-bike fund.,0,0.022074386,0.022062302,1.2084000000002482e-05,False
+85518788,4,Person1,Wow!,0,0.0073173973,0.00733359,1.6192699999999748e-05,False
+85518788,5,Person2,"Well I know you're not crazy about taking Vada around tomorrow, so...I just want you to know I appreciate it though.",0,0.09025323,0.09023885,1.4380000000008275e-05,False
+85518788,6,Person1,No problem.,0,0.010328152,0.010336242,8.090000000000527e-06,False
+85518788,7,Person2,You're a good man Nicholas.,0,0.115560874,0.11537736,0.00018351399999999574,False
+85518788,8,Person1,"Phil, I think you should consider... fades as Vada walks off",0,0.091544405,0.091827944,0.0002835389999999993,False
+85514606,0,Person1,Yea...It's great...seems like...I don't know you've got all the important stuff in there.,0,0.017045317,0.017015997,2.9319999999999347e-05,False
+85514606,1,Person2,All right then. It's refreshing to see two young people not afraid of real commitment. Will you have friends or family saying words - singing or anything?,0,0.7112304,0.7098705,0.0013599000000000805,False
+85514606,2,Person1,Are we supposed to?,0,0.099996306,0.100216046,0.00021974000000000993,False
+85514606,3,Person2,"It's not a question of supposed to, it's an entirely personal decision... Some do some don't.",0,0.79502225,0.794856,0.00016625000000003443,False
+85515577,1,Person2,"Please do not be such a stranger. You'll stay the night as my guest. Now, Shu Lien... tell me something. And forgive me for prying.  Your father was a great friend to me, and I think of you as my own daughter.",1,0.86726075,0.8671473,0.00011345000000007044,False
+85518649,0,Person1,"Let's not get into this again. I know him.  If you said something, he'd take it out on me.",0,0.55694187,0.55793417,0.000992300000000057,False
+85518649,1,Person2,And I'd take it out on him.,0,0.07094483,0.07093592,8.910000000000862e-06,False
+85518649,2,Person1,And I'd end up a widow in two ways.  Let's forget it.  I'll just be a little more careful next time.,0,0.9097468,0.90954596,0.00020083999999997992,False
+85518649,3,Person2,There isn't gonna be a next time. We're gonna get out of here.,0,0.258326,0.25844082,0.00011482000000001547,False
+85516838,2,Person1,Listen to me. This time is different. There's more at stake than ever before.,1,0.97262347,0.97264695,2.347999999996464e-05,False
+85515565,1,Person2,"Don't talk to me, Mr. Sawyer. Don't say nothing to me this morning.",1,0.84195566,0.84181243,0.0001432300000000497,False
+85515952,2,Person1,"They wouldn't have found me if you hadn't stolen the sword.  Like a little girl, you thought stealing would be fun?  You, too, are responsible for that death.  Come with me.  You don't want to waste your life as the wife of some bureaucrat.  Denied your talent... As a master and disciple we will rule.",1,0.9853843,0.98535895,2.5350000000035067e-05,False
+85518820,0,Person1,"No, wait, no WAIT, that's too much, man, that's like overkill, nobody can take that much, you're wasting it -- !",0,0.947381,0.9471996,0.00018139999999999823,False
+85518820,1,Person2,Your pain ends now.,0,0.55877846,0.5597268,0.000948339999999992,False
+85517169,3,Person2,"It means I'm starting to wonder if the vampires still have their hooks in you. You've been acting strange ever since I gave you the cure.  Reckless, quick to anger --  You said it yourself, Whistler.  Those vampires knew our defense system backwards and forwards.  Where'd they get their intel?",1,0.9394706,0.93925697,0.0002136300000000757,False
+85514467,1,Person2,Don't give up. You're the only one who can help me. I know it.,1,0.97767127,0.977662,9.269999999950151e-06,False
+85515177,2,Person1,"They told me, you might try to talk me into something... You need to rest Mr. Parker... It's for your own good.  I've been following your story for a long while.  It's a beautiful thing you did.",1,0.92617035,0.9261013,6.905000000001493e-05,False
+85515030,3,Person2,"Good, because you're going to Harvard, and that's the end of it.",1,0.06979492,0.06966268,0.0001322399999999918,False
+85515030,5,Person2,"Oh, is that how it is ?",1,0.0416178,0.041652456,3.4655999999994025e-05,False
+85515732,7,Person2,"Frank, but not now.  Frank.  You're trying to wipe out some old business.  But not now.  I understand.  But you go call 'em back.  You call the Bishop back.",1,0.9712929,0.97129697,4.070000000022667e-06,False
+85514561,0,Person1,Jack ... Jack ... You're acting like a kid.,1,0.65577704,0.65611994,0.0003428999999999238,False
+85514561,6,Person1,"What matters to me is we've got the six easiest nights we've had in ten years. So 'Tie a Yellow Ribbon' sounds a little flat. So what?  Nobody's gonna hear it, Jack.  Nobody. So why should you care?",1,0.81227237,0.8121498,0.000122569999999933,False
+85514561,8,Person1,"Well, then stuff cotton in your ears, because come six o'clock we're gonna walk into that dining room with smiles on. Understand, little brother?",1,0.6551154,0.65488344,0.00023196000000003103,False
+85515653,4,Person1,"-- What if your seven and a half precious liters were downloading over the parquet floor?  What then?   What did your life mean?  Who did you nurture, Pauly?  Who did you love?",1,0.89274967,0.8933256,0.0005759300000000023,False
+85514504,6,Person1,"You've already helped yourself once, Dennis; be smart again.  If you save his life, it'll help when you get to court.",1,0.9809856,0.9809889,3.3000000000393825e-06,False
+85515365,0,Person1,"Only if I repeat them outside this room.  And, I will if I must...  Out there, for all to hear.  Or... you may speak, as planned.  But, you tell them you feel compelled to move on to greener pastures.",0,0.5390439,0.5393794,0.0003354999999999331,False
+85515365,1,Person2,No.  You will not run me out.  No one will believe a word of what you say.,0,0.94458723,0.9444892,9.80299999999712e-05,False
+85515365,2,Person1,"Oh?  Far as I can tell, a rumor does not travel alone for long here.",0,0.45465374,0.4548964,0.00024266000000000565,False
+85515365,3,Person2,Are you a deist?  Is that it?  A free thinker who does not believe in divinity.,0,0.979354,0.9793666,1.2600000000029254e-05,False
+85515365,4,Person1,It is only important what you are. An adulterer...,0,0.9628831,0.9629079,2.4800000000047007e-05,False
+85515365,5,Person2,I am the Lord's voice in this town.,0,0.7350715,0.7355884,0.0005169000000000423,False
+85515365,6,Person1,Wallowing in sin and lust...,0,0.9084556,0.90836114,9.446000000001842e-05,False
+85515365,7,Person2,They need guidance.,0,0.23952718,0.23953582,8.6400000000042e-06,False
+85515365,8,Person1,Wallowing quite literally in blood.,0,0.20024471,0.19988509,0.00035962000000000494,False
+85515365,9,Person2,"Damn you, sir!  God damn you to hell!",0,0.14511536,0.14508706,2.8300000000008874e-05,False
+85515365,10,Person1,"He may.  But, not soon enough for you, and not on your behalf.",0,0.97140163,0.9713969,4.730000000008339e-06,False
+85517398,1,Person2,I never agreed to that.,1,0.24889915,0.24846862,0.0004305300000000123,False
+85515027,0,Person1,"The guy sat in my office! You can't get AIDS that way, right?",0,0.16899405,0.16845918,0.0005348700000000206,False
+85515027,1,Person2,Right.,0,0.0070390454,0.007052697,1.3651600000000146e-05,False
+85515027,2,Person1,"It doesn't travel through the air, by breathing, or touching, right?",0,0.065604836,0.06555638,4.8456000000002275e-05,False
+85515027,3,Person2,"Not by touching, or shaking hands, or hugging, using the same toilet... Even kissing someone with AIDS is safe. But it there's something in your past you're worried about...",0,0.45168927,0.45152888,0.00016038999999995474,False
+85515027,4,Person1,"Thanks, Doc, but I don't need an AIDS test. Are you crazy? But thanks for the information. Really.",0,0.6576484,0.657653,4.600000000021254e-06,False
+85518909,0,Person1,Go home.,0,0.006338922,0.0063320026,6.919400000000332e-06,False
+85518909,1,Person2,May I see my mother?,0,0.011687257,0.011678747,8.509999999999768e-06,False
+85518909,2,Person1,You do not want to be here.  Go home to your father.,0,0.6532375,0.65199184,0.0012456600000000373,False
+85518909,3,Person2,She did not do it... please listen...,0,0.535979,0.53482085,0.001158149999999969,False
+85518909,4,Person1,She is guilty.,0,0.5712285,0.57197076,0.0007422599999999946,False
+85518909,5,Person2,"No, sir, please... she is innocent...",0,0.30507585,0.30448985,0.0005859999999999754,False
+85518909,6,Person1,She has confessed.,0,0.08897849,0.08926317,0.00028468000000000937,False
+85518909,7,Person2,No.,0,0.009485713,0.009482353,3.3599999999991276e-06,False
+85518909,8,Person1,She has admitted to her evil and signed a written confession.  Do you know what confession is?  All that is left for you now is to pray for her soul.,0,0.87621135,0.87637323,0.00016187999999994762,False
+85514464,6,Person1,You will or you'll be back at BET so quick you'll never know what hit you.  I need a mid-season replacement and pronto.  It will be on the fast track.,1,0.9820826,0.98205316,2.9440000000047206e-05,False
+85514486,1,Person2,"Dizzy wouldn't want our tears. She'd want us to remember her... with a vengeance. So go out and kill a bug for Dizzy. Kill as many as you can. You are her revenge, and every bug you kill honors her death.",1,0.91321325,0.91321534,2.0900000000656505e-06,False
+85519285,1,Person2,She'll be dead if you don't put your ass in that chair!,1,0.97510713,0.9751158,8.669999999932898e-06,False
+85518183,6,Person1,You don't want another dead child on your conscience.,1,0.9832145,0.98324466,3.0160000000001297e-05,False
+85519204,6,Person1,"You had it all figured out.  You move into my house.  You raise my kids.  You sleep with my wife.  It was a good plan, Arnie.",1,0.9830851,0.98307365,1.1450000000023941e-05,False
+85516092,0,Person1,Are you sure you want to do this in front of everyone?,0,0.055515114,0.055287413,0.00022770099999999682,False
+85516092,1,Person2,"Don't be ridiculous, these are my babies.",0,0.26322043,0.2627637,0.0004567300000000163,False
+85518242,3,Person2,I have the gun.,1,0.018299334,0.018297182,2.1520000000017914e-06,False
+85518579,1,Person2,"That's so long ago, I don't remember.",1,0.058453243,0.05841311,4.013300000000469e-05,False
+85518579,3,Person2,I never make plans that far ahead.,1,0.22371607,0.22321396,0.0005021100000000001,False
+85515641,0,Person1,I can't. You're drunk.,0,0.01584536,0.015859593,1.4233000000002383e-05,False
+85515641,1,Person2,"It's not that I'm drunk, I'm just beginning to see what my Mum was talking about.  What was my mother like back in the Sixties? I'm dying to know.",0,0.15947905,0.15937428,0.00010477000000000403,False
+85515641,2,Person1,"She was very groovy. She was so in love with your Dad. If there was one other cat in this world that could have loved your Mum and treated her as well as you Dad did, it was me. But, unfortunately for yours truly, that train has sailed.",0,0.55459106,0.55439305,0.0001980099999999707,False
+85515103,5,Person2,"Have you never wondered -- and I mention this only in passing --  why other clerks have advanced to more responsible positions while you, who have been here longer, have not?",1,0.95938325,0.9594078,2.4550000000012062e-05,False
+85515103,7,Person2,"Attitude, Kafka.  It doesn't matter how well you do your work -- you still see it as something to be gotten on with rather than something to take an active interest in.",1,0.9820826,0.9821098,2.7200000000004998e-05,False
+85515103,11,Person2,"-- Yes -- Raban -- but he was too much like you -- even more so perhaps.  He wasn't here as long as you, so I didn't know him as well -- but I could see the influence he was having.  I simply want you to be aware of this because you'll be happier for it.",1,0.68331385,0.6822932,0.0010206499999999563,False
+85515101,3,Person2,"What in God's name are you talking about, woman?  When are you gonna stop listening to those damned talk shows?",1,0.96485513,0.96483797,1.715999999996054e-05,False
+85515101,5,Person2,"Debra, you're insane.",1,0.7399865,0.73948354,0.0005029599999999412,False
+85518195,2,Person1,"My attorney understands this concept, despite his racial handicap. But do you?!",1,0.91891783,0.9183777,0.000540130000000083,False
+85514682,0,Person1,"I just want to be clear about one thing.  I used to work for him, but now I work for you.  I'm not a partisan person, I'm an issue person. In the next few weeks, if you allow me, we'll get you well-versed on an incredible array of issues.  The most important of which, in my opinion, being Mexico.  I know everybody that you're gonna meet. It's important that they like you. It's not important that they like me.  That's why I can help protect you.",1,0.87536144,0.87550807,0.00014662999999992543,False
+85517016,0,Person1,"Yeah, they dig him up and cart him back.  He gets thawed out, wakes up and scares the shit out of them. And they get into one hell of a brawl...",0,0.01584536,0.015853312,7.95200000000204e-06,False
+85517016,1,Person2,"Now how's this guy wake up after thousands of years in the ice, huh?",0,0.014447852,0.014456574,8.721999999999203e-06,False
+85517016,2,Person1,"I don't know how.  Because he's different than we are.  Because he's a space guy.  What do you want from me, anyway.  Go ask Blair.",0,0.08694165,0.08699472,5.307000000000228e-05,False
+85517016,3,Person2,"You buy any of this, Blair?",0,0.01665704,0.016688881,3.184099999999773e-05,False
+85518769,0,Person1,Darn.,0,0.006145092,0.0061570844,1.1992400000000736e-05,False
+85518769,1,Person2,"For Christ sake, I said it, I didn't do it.  Besides, I don't think they were too offended, do you?",0,0.7027341,0.7034061,0.0006720000000000059,False
+85518769,2,Person1,Give me that.,0,0.016979992,0.017011555,3.156300000000181e-05,False
+85518769,3,Person2,Hey!,0,0.007968815,0.007968449,3.6599999999990807e-07,False
+85518769,4,Person1,We are not a saloon act.  We do not take tips from dirty old men.,0,0.31174105,0.31128308,0.00045797000000002974,False
+85518769,5,Person2,I was gonna split it with you guys.,0,0.024656856,0.024679359,2.2503000000000106e-05,False
+85518769,6,Person1,We do not take tips.  I'll apply this to the cost of the dress.,0,0.21983956,0.21996647,0.00012691000000000785,False
+85517487,0,Person1,She lives here too?,0,0.0064381026,0.006445409,7.3064000000004625e-06,False
+85517487,1,Person2,"Ahh, that's right, like one big happy family. This is Nick's room and uhh....",0,0.010091316,0.010074904,1.6411999999998636e-05,False
+85517487,2,Person1,But...are you engaged or something?,0,0.0094125895,0.009405718,6.871500000000044e-06,False
+85517487,3,Person2,"Dating, seriously dating. You're thirsty, want something to drink? Sure you do, it's been a long trip.",0,0.9492005,0.9493099,0.00010940000000003725,False
+85518990,10,Person1,"Shhh, Chief, don't talk. Never talk! Remember, this is just between you an' me. Do ya understand?",1,0.9703525,0.97028494,6.755999999996654e-05,False
+85517330,2,Person1,"Now look, Rita, I don't make the rules -- you puttin' yourself on a limb, comin' here, askin' me to do a thing like this. And I be damn if I'm going to jeopardize my job because you are in love with a little colored boy!",1,0.9877587,0.98777115,1.2450000000052697e-05,False
+85515573,2,Person1,"You better believe it, you sweet little thing. You better believe it...",1,0.77864933,0.7783347,0.0003146299999999824,False
+85517176,1,Person2,That's a direct order. You didn't see a thing!,1,0.4663899,0.46696767,0.0005777699999999775,False
+85514542,1,Person2,"The question is, does Brad want to see you?  Quite frankly, he hates you.",1,0.537709,0.5377968,8.779999999997123e-05,False
+85518701,0,Person1,Loser sails home alone.,0,0.0089161275,0.008920831,4.703499999999736e-06,False
+85518701,1,Person2,You're betting what you already got.,0,0.9615338,0.96157354,3.973999999995481e-05,False
+85515738,1,Person2,"I'm afraid she's right, Mrs. Schuyler. I'm really very sorry, Mrs. Schuyler, that you feel this way. I was in hopes that you would like me. I'm not the burglar that you think I am. After all, we're married. I think the thing to do is to kiss and make up - Mother.",1,0.94994867,0.949928,2.067000000005592e-05,False
+85516862,0,Person1,"Hello, Mr. Parker.",0,0.0062170783,0.006214501,2.5772999999998034e-06,False
+85516862,1,Person2,Hello.,0,0.006692851,0.0067048506,1.1999600000000589e-05,False
+85516862,2,Person1,How are you feeling?,0,0.0128707485,0.012863978,6.77049999999943e-06,False
+85516862,3,Person2,Confused.  I'm not sure what to do now.  I'm not sure what he wants for me.,0,0.13500383,0.13476887,0.00023495999999997852,False
+85516862,4,Person1,He wants to reward you... That's why I'm here.,0,0.074500255,0.07449745,2.8049999999946174e-06,False
+85516862,5,Person2,What do you mean?,0,0.01784874,0.017820006,2.873399999999901e-05,False
+85516862,6,Person1,I mean you've done a great thing. You should be rewarded monetarily.,0,0.9488225,0.9488245,1.999999999946489e-06,False
+85515506,1,Person2,Who do you think you are making up that nonsense about me?!,1,0.9693242,0.96931857,5.629999999978708e-06,False
+85519257,0,Person1,You are the most desirable creature that ever walked.,0,0.016979992,0.016996682,1.668999999999976e-05,False
+85519257,1,Person2,If only Brad could have found it within his heart to say these things to me.,0,0.16211456,0.16165477,0.0004597899999999877,False
+85519257,2,Person1,"He will.  But it's up to you to reawaken his feelings.  You've got to be fabulous, look, think and appear fabulous.  And Farley's given you that chance.  You can use the Breakfast Show to knock Denton dead.",0,0.9724148,0.9724229,8.099999999955365e-06,False
+85519257,3,Person2,Do you really think so?,0,0.070816204,0.071020864,0.00020466000000000928,False
+85519257,4,Person1,You've got a really tight team around you.  And everybody needs you!,0,0.91715443,0.91708714,6.728999999994212e-05,False
+85519257,5,Person2,But what'll I do?  What'll I say?  What'll I wear?,0,0.22558717,0.22553861,4.8560000000003045e-05,False
+85519257,6,Person1,"EVER SINCE I WAS A LITTLE BOY DRESSING UP HAS ALWAYS BEEN MY GREATEST JOY BUT WHEN IT'S TIME TO BE DISCREET THERE'S ONE THING YOU JUST CAN'T BEAT THAT'S A STRAPLESS, BACKLESS CLASSICAL LITTLE BLACK",0,0.95976204,0.9597003,6.174000000003232e-05,False
+85514739,1,Person2,"I'm trying to help you here.  There's Warsaw, there's this --",1,0.036838703,0.036781568,5.7134999999999825e-05,False
+85515008,0,Person1,You gave $383 to the goddamn housekeeper! What the heck is your problem?,1,0.42811382,0.42681065,0.0013031699999999646,False
+85515008,8,Person1,"What are you going to do, get married? Have a bunch of little idiot janitor brats! And go around scrubbing the --",1,0.9723097,0.9722767,3.300000000006076e-05,False
+85515972,5,Person2,"You're very sorry, you passive aggressive, son-of-a-bitch...can we replace him?",1,0.9725715,0.9725691,2.4000000000690136e-06,False
+85514530,2,Person1,"I'm very angry with you, George.  Very angry.  You don't take me to California, but you take your bitch wife?  A woman? I understand you love her, but it was you and me who started this.  You and me.",1,0.9853279,0.9853453,1.7399999999945237e-05,False
+85516107,0,Person1,"You realize, Sal, that we're gonna get outta the country, so if you wanna talk to somebody, do it now ... You gotta Mother or a Father? Friends?  If we gotta be outside the country, where do you wanna go?  Any country. Just name a country.",0,0.7216451,0.7207608,0.00088430000000006,False
+85516107,1,Person2,Wyoming.,0,0.008283626,0.008290795,7.1689999999995785e-06,False
+85516107,2,Person1,"Wyoming ... That's not out of the country -- that's in the United States ... Look, I'll be back.",0,0.026455775,0.02643792,1.7855000000000648e-05,False
+85518015,0,Person1,Hello.,0,0.0060503976,0.0060568075,6.409899999999628e-06,False
+85518015,1,Person2,I was out in the garden. Mama came out and told me when she saw it on TV. Why didn't you call me?,0,0.019124037,0.019115573,8.463999999999694e-06,False
+85518015,2,Person1,Mama was probably asleep.,0,0.05561761,0.055575635,4.197499999999965e-05,False
+85518015,3,Person2,Will? Are you okay?,0,0.014117893,0.0141318515,1.395850000000115e-05,False
+85518015,4,Person1,Not too bad. I'll be here a few days longer.  I want to see you.,0,0.038178273,0.03817741,8.62999999996783e-07,False
+85518015,5,Person2,"I want to see you, too.",0,0.013532149,0.013512005,2.0143999999999718e-05,False
+85518015,6,Person1,Today's Wednesday. By Friday I ought to...,0,0.02013874,0.020139871,1.1310000000014364e-06,False
+85518015,7,Person2,Mama has all Kevin's uncles and aunts coming down from Cheyenne next week and...,0,0.030043371,0.030055316,1.1944999999999317e-05,False
+85518015,8,Person1,Come home with me.,0,0.05051767,0.050433338,8.433199999999946e-05,False
+85518015,9,Person2,"Will, they never get to see Kevin and a few more days...",0,0.08108211,0.08103578,4.632999999999721e-05,False
+85518015,10,Person1,What's this Mama shit?,0,0.033589505,0.033577,1.2504999999995992e-05,False
+85518015,11,Person2,It's what Kevin called her when he was little...,0,0.017110888,0.017089907,2.0980999999999778e-05,False
+85518015,12,Person1,"What's the problem, Molly?",0,0.010818449,0.010799212,1.9237000000000073e-05,False
+85518015,13,Person2,"I came up here after Kevin's father died.  They were very supportive and helped me adjust. I got myself together. I've gotten myself together now, too.",0,0.023599293,0.023575699,2.359400000000178e-05,False
+85518015,14,Person1,"Small difference. I'm not dead, yet.",0,0.025711587,0.025785325,7.373800000000028e-05,False
+85518015,15,Person2,Will?  You could come up here.,0,0.017045317,0.017043702,1.6149999999999498e-06,False
+85518015,16,Person1,"They don't want me up there. Every time they look at me I remind them... If they thought about it, they'd want you. Bur all they really want's the boy. And they'll take you.  But they don't want to see me...",0,0.75219464,0.75236213,0.00016748999999993686,False
+85518015,17,Person2,That's not true.,0,0.055412795,0.05549744,8.464500000000125e-05,False
+85518015,18,Person1,Okay. They're full of shit and they make me sick...,0,0.123471275,0.123480335,9.059999999991297e-06,False
+85515138,2,Person1,"Wrong. That is flat out wrong. Hell is for cowards, for hypocrites who fear to live by the strenght of their own convictions. This is war. Given the circumstances, and given the fact that we are alive and they are not, we have chosen life over death. Two wrongs don't make a right. So our conviction and execution would only mean more death here, not less.",1,0.97903574,0.97904265,6.909999999971106e-06,False
+85518362,0,Person1,WELL? What are your plans?,0,0.006265534,0.006269353,3.8190000000003915e-06,False
+85518362,1,Person2,Plans?,0,0.006289902,0.0062927757,2.8737000000002635e-06,False
+85518362,2,Person1,Lucy.,0,0.006413164,0.0064202715,7.107499999999857e-06,False
+85518362,3,Person2,"Shit. I met her on the plane and I had all that acid.  You know, those little blue barrels. I gave her a cap before I realized... she's a religious freak... Jesus, she's never even had a drink.",0,0.030675802,0.03065575,2.005199999999957e-05,False
+85518362,4,Person1,Well... It'll probably work out. We can keep her loaded and peddle her ass at the drug convention.,0,0.16344544,0.16348964,4.4199999999994244e-05,False
+85517269,3,Person2,That thing? Who'd you steal it from?,1,0.017442485,0.017457822,1.5337000000000683e-05,False
+85514728,0,Person1,Dem white boys giving you a hard time?,0,0.023021257,0.022930762,9.049499999999946e-05,False
+85514728,1,Person2,Nuthin' I can't handle.,0,0.020844316,0.020835958,8.357999999999977e-06,False
+85514728,2,Person1,"The truth is never let them seeya sweat.  You do that, that's half the battle.",0,0.937783,0.9378019,1.889999999993286e-05,False
+85514728,3,Person2,Where do you go from here?,0,0.0119150225,0.011927672,1.264949999999973e-05,False
+85514728,4,Person1,"Three nights Charleston, South Carolina.",0,0.015603535,0.015608678,5.143000000000855e-06,False
+85514728,5,Person2,"I didn't mean that, in life.",0,0.3767378,0.37703186,0.0002940599999999849,False
+85514728,6,Person1,"In life?  I'ma keep on living, having a good drink, got me a good young woman, make a couple of dollars and make people laugh. Haven't I always tol' you all nigga's are entertainers?  The question is what are you gonna do, Peerless?",0,0.97394365,0.9739319,1.1750000000088079e-05,False
+85514676,0,Person1,You must think I'm some kind of fool.,1,0.073164724,0.073124796,3.9927999999994634e-05,False
+85514676,2,Person1,You hear me talkin' to you.  The only time you come up here when something is wrong.,1,0.79755676,0.79745686,9.98999999999306e-05,False
+85517240,0,Person1,Please sit.,0,0.006241259,0.006248521,7.262000000000067e-06,False
+85517240,1,Person2,I've made you silk pajamas.  Do you want to change into them?,0,0.08866235,0.08858919,7.316000000000267e-05,False
+85517240,2,Person1,Put them down.,0,0.035880696,0.035911705,3.100900000000545e-05,False
+85517240,3,Person2,I heard you met Shu Lien today.,0,0.011158031,0.011144807,1.3224000000000916e-05,False
+85517240,4,Person1,Do you know her?,0,0.0075772414,0.007567677,9.564400000000237e-06,False
+85517240,5,Person2,She's one of those.  Your mother would not want you consorting with her kind.,0,0.9497627,0.94967014,9.255999999990827e-05,False
+85517670,6,Person1,I asked you my name.  You just saw my commission slip.  What's my name?,1,0.050988145,0.05101697,2.8825000000003154e-05,False
+85518034,1,Person2,"I took yours from you.  Your little girlfriend?  I took hers, too.  Your meaningless, petty life?  I took it so that tonight your existence might gain a purpose.  You're no avenger. You're mine.",1,0.9851576,0.9851816,2.4000000000024002e-05,False
+85518294,0,Person1,An evil vet?,0,0.006338922,0.0063305236,8.398399999999875e-06,False
+85518294,1,Person2,"No. Maybe, like, work in a petting zoo or something.",0,0.008124708,0.008124424,2.8399999999970116e-07,False
+85518294,2,Person1,An evil petting zoo?,0,0.020764738,0.02076417,5.680000000028718e-07,False
+85518294,3,Person2,"You always do that!  Anyways, this is really hard, because, you know, my Dad is really evil.",0,0.314998,0.31563467,0.0006366700000000058,False
+85514938,0,Person1,Can I ask you then?,0,0.0063635735,0.0063685565,4.983000000000071e-06,False
+85514938,1,Person2,Yes.,0,0.0062170783,0.0062157144,1.3638999999997584e-06,False
+85514938,2,Person1,What do you want more than anything?,0,0.087720014,0.08788915,0.00016913600000000029,False
+85514938,3,Person2,I don't know.,0,0.015967654,0.015987445,1.979099999999817e-05,False
+85514938,4,Person1,I told you what I want.,0,0.40092525,0.40165654,0.0007312899999999956,False
+85514938,5,Person2,"I don't know, Cole.",0,0.08787644,0.08800867,0.00013222999999999707,False
+85514938,6,Person1,Why don't you think about it for a while?,0,0.76611876,0.7661469,2.8139999999954313e-05,False
+85516005,2,Person1,But you must.  It's the only way.,1,0.908618,0.90894806,0.00033005999999990987,False
+85517098,1,Person2,I'm sick of hearing about that lame dog.  I've got a lot going for me.  I'm going places.  I'm going to be someone.  I'm gonna win my way into the lives and hearts of people even if I have to kill to do it.  I'll make the pathetic little crumbs love me. I don't even know why I'm wasting my time here with you.  I should be with my people...,1,0.950411,0.95036,5.100000000002325e-05,False
+85515870,0,Person1,"Drew, I don't remember inviting Zowie in for dinner.",0,0.009196552,0.009203472,6.920000000000537e-06,False
+85515870,1,Person2,Just until he heals up?,0,0.037963696,0.038024772,6.107600000000019e-05,False
+85516479,6,Person1,Think about it.,1,0.26971012,0.2707721,0.001061980000000018,False
+85515790,0,Person1,Did they give you a rough time?,0,0.0067449897,0.0067447913,1.9840000000000135e-07,False
+85515790,1,Person2,No.  You bastard. You knew they'd come back.,0,0.15291561,0.15320486,0.0002892499999999909,False
+85515790,2,Person1,"No, I didn't,  Does Albert Swift still live over the ferry?",0,0.009859855,0.00986965,9.794999999999943e-06,False
+85515790,3,Person2,Get knotted.,0,0.040087357,0.040134884,4.752700000000554e-05,False
+85515790,4,Person1,All right. All right. I want to square things with you first.,0,0.021948254,0.022002088,5.383399999999913e-05,False
+85515790,5,Person2,Oh yes? How?,0,0.007665875,0.0076773823,1.1507299999999679e-05,False
+85516440,3,Person2,"I know.  I know its not by choice.  I just mean, well, being the kind of person you are, it must be really difficult to find someone you can talk to.",1,0.90397453,0.90420216,0.00022762999999992317,False
+85514423,0,Person1,"No, don't Jack, don't.",0,0.0070390454,0.0070384727,5.72699999999704e-07,False
+85514423,1,Person2,"Who sent you, Thorpey?",0,0.009670992,0.009664761,6.231000000000639e-06,False
+85514423,2,Person1,Brumby!,0,0.046205748,0.046264067,5.831900000000112e-05,False
+85514550,0,Person1,We gotta get you to a doctor.,0,0.011508149,0.011533754,2.5604999999999725e-05,False
+85514550,1,Person2,It's okay.  Forget it.,0,0.036220055,0.036229778,9.722999999996207e-06,False
+85514550,2,Person1,Forget it?  Are you crazy? Let me see it.,0,0.9561454,0.9560792,6.620000000001625e-05,False
+85514685,0,Person1,"If I find out that you had anything to do with this, I will have you sacked.",1,0.91117966,0.9111563,2.335999999991678e-05,False
+85518176,1,Person2,It was an accident.,1,0.063366346,0.06354753,0.0001811840000000009,False
+85518176,2,Person1,Terrific.  I now have a hundred dollar dry cleaning bill.,1,0.20071429,0.200976,0.00026170999999999833,False
+85518176,3,Person2,I said I was sorry...,1,0.3678378,0.3680186,0.00018079999999998098,False
+85518138,1,Person2,"What are you gonna do? Throw your teeth at 'em? Sit down, Cocoon.",1,0.88563144,0.885542,8.943999999999619e-05,False
+85517276,7,Person2,I'll tell you right now - that I'm ready to do it.,1,0.17133833,0.17121656,0.00012177000000002103,False
+85517305,5,Person2,"Later, beloved... Now I wish only to be with you...",1,0.095518075,0.09554644,2.8365000000002416e-05,False
+85516865,0,Person1,She's in love.,0,0.0072608665,0.007251249,9.617499999999696e-06,False
+85516865,1,Person2,You're crazy.  I think you're in love.,0,0.49465203,0.49588355,0.001231519999999986,False
+85515217,6,Person1,"You still don't get it, do you?  You want to make an omelet, you break a few eggs - I needed to know just how bad the disease was - in the real world, not the lab.  And you never know til you try.  You thought you were genetically splicing together strains of influenza to create a cure for all influenzas.  But I saw you creating a disease so terrible in Chimera that the cure would be priceless.",1,0.9697281,0.96972364,4.459999999983921e-06,False
+85515843,0,Person1,You walk out that door and you lose your share of the money.,1,0.70344764,0.7032438,0.0002038400000000662,False
+85514730,2,Person1,"Don't you like girls, Mr. Cunningham? Come in, and I'll show you everything you need to know.",1,0.7040584,0.7039069,0.0001514999999999711,False
+85515382,0,Person1,"That's right, fella, no Hearst paper will run an RKO ad until you agree that CITIZEN KANE will never see the light of day.",0,0.9360516,0.9359801,7.150000000000212e-05,False
+85515382,1,Person2,"Louella, please, be reasonable, I understand you have problems with Orson's picture but maybe we can work something out--",0,0.8510886,0.8509335,0.0001550999999999636,False
+85515382,2,Person1,"Nix, sweetie. You shelve it",0,0.23704566,0.23692875,0.00011690999999999785,False
+85515382,3,Person2,"Oh for God's sake, Louella-",0,0.014227047,0.01422944,2.3929999999998397e-06,False
+85515382,4,Person1,And Mr. Hearst has authorized me to tell you that you're looking at the most beautiful lawsuit in history if you release this picture. He'll bleed your little studio dry and you can all go on back to New York and do Shakespeare with the Boy Wonder.,0,0.961171,0.96124554,7.453999999995631e-05,False
+85515382,5,Person2,Can I talk to Hearst?,0,0.026056303,0.026029877,2.6425999999999533e-05,False
+85515382,6,Person1,You are talking to him.,0,0.094176665,0.09426349,8.682499999999871e-05,False
+85517128,1,Person2,"She wouldn't  be here if it wasn't for you, Hunt.  from this moment you're responsible for what happens to her, and if you're looking out for her well-being, I suggest you advise her to pick up the gun and bring it to me.  Ball's in your court, Hunt.  What've you got to say? Nyah's waiting for your answer.",1,0.9822196,0.9822535,3.390000000003113e-05,False
+85514502,0,Person1,What made you do it? Who paid you off?,0,0.0079997545,0.008015102,1.534750000000036e-05,False
+85514502,1,Person2,Nobody. I'm the maid!,0,0.02013874,0.020200849,6.210900000000116e-05,False
+85515523,3,Person2,"Mr. Follett, do you trust me or don't you?",1,0.2769838,0.2769673,1.6499999999974868e-05,False
+85515523,5,Person2,"Without trust, there's no point to any of this. You might as well not come.",1,0.9193534,0.91934747,5.929999999931823e-06,False
+85515442,0,Person1,Just for curiosity sake that's all?,0,0.0063635735,0.006359559,4.014499999999838e-06,False
+85515442,1,Person2,I don't know -- maybe twenty miles... Of course I'm not recommending that... if someone like you had to I mean... that's how far they'd probably get before encountering serious physical walls.,0,0.04751419,0.04754943,3.523999999999888e-05,False
+85515442,2,Person1,Twenty miles?  I see.,0,0.01822929,0.018202398,2.6891999999997113e-05,False
+85517318,3,Person2,You're a liar. I want to know what happened in Vegas.,1,0.9697854,0.96978664,1.2400000000134526e-06,False
+85514884,1,Person2,You're sick.,1,0.26922953,0.2692517,2.2169999999988033e-05,False
+85514884,5,Person2,You need help.,1,0.18535663,0.18507762,0.0002790099999999962,False
+85517413,2,Person1,THEY'LL MAKE YOU BE A PIECE OF SHIT AGAIN. THEY'LL MAKE YOU BE A HARELIP AGAIN. YOU BETTER GIVE ME WHAT I WANT!,1,0.98242307,0.98243827,1.5199999999992997e-05,False
+85517485,0,Person1,"Well, say, buddy, is that the usual pro-cedure for those Group Ther'py shindigs? Bunch of chickens at a peckin' party?",0,0.021004366,0.021009147,4.780999999998842e-06,False
+85517485,1,Person2,A pecking party?,0,0.007606672,0.007597082,9.590000000000293e-06,False
+85517485,2,Person1,"That's right, buddy. And you want to know who pecks the first peck?",0,0.036220055,0.036200684,1.9371000000004135e-05,False
+85518233,18,Person1,"You're all one way!  I'm bein' reasonable with you; give me somethin' ... Give me one of them, anyway ... Just one ...",1,0.8934954,0.8931604,0.00033500000000008523,False
+85515006,2,Person1,"Oh, Im hearing you, Alan. Thats not the problem. The problem is that what you think is yours, is really mine.  And I dont care how low on the totem pole I start, I will get it back...  So do yourself a favor and dont get too attached to that view because sometime soon, maybe very soon, you and your French country antiques, your chintz sofa, and your little play pen are gonna be moving out of that office.",1,0.9159594,0.9159953,3.5899999999977616e-05,False
+85518591,2,Person1,"I never said that. I'm saying your lucky those kids found his kidneys.  Besides, your brother Jimmy never gave a shit about you.",1,0.9656413,0.9655497,9.16000000000805e-05,False
+85515514,0,Person1,"Mummy and I, we were more like lovers, really, or sisters.  Then a couple of years after Daddy died, and not long after I left Oxford, she started seeing various men and I was furious.  I really was upset. I stopped going home.  I never phoned.  I went round telling everyone how awful her books were. And she hardly seemed to notice, and that made me angrier.  Then I got a job I was interested in, and I started to see lots of men, and I suppose I grew up a little and began to understand.  So I wrote her a long letter, almost seven pages, saying how sorry I was, and how I was worried that we were drifting apart.  And do you know, she wrote me a poem, a really beautiful poem about mothers and daughters.",0,0.14669742,0.14667581,2.1610000000005236e-05,False
+85515514,1,Person2,How nice.,0,0.007636216,0.007648671,1.2454999999999758e-05,False
+85515514,2,Person1,"It makes me weepy just to remember it.  So we were fine again, and then she got married to Matthew who's a womaniser and a bit of a yob, but quite nice really, makes TV commercials.  What about yours.",0,0.05572029,0.05564565,7.464000000000082e-05,False
+85515514,3,Person2,Both dead.,0,0.009522486,0.009513926,8.55999999999947e-06,False
+85515514,4,Person1,"That must be rather nice, in a way.  I mean, you don't have any--",0,0.035012625,0.034961134,5.149100000000073e-05,False
+85518879,0,Person1,You still haven't kissed her yet ? Don't lie.,0,0.8248855,0.82458436,0.00030114000000003305,False
+85518879,1,Person2,What's the hurry ?,0,0.033907957,0.033904117,3.8400000000049506e-06,False
+85518879,2,Person1,Others are waiting.,0,0.7394224,0.739572,0.00014959999999997198,False
+85518155,0,Person1,"Okay, he's on base.  Can we talk about my life now?  -- Ike's going to turn that tattoo stuff into a big deal -- that I was never serious about Gill, blah blah.  He's totally out to get me.",0,0.87810534,0.87757725,0.0005280899999999811,False
+85518155,1,Person2,For what reason?  Some personal satisfaction?,0,0.18624303,0.18632284,7.980999999998573e-05,False
+85518155,2,Person1,"That's what he says, but if he thinks that I don't realize he's writing another article, then he's an idiot.",0,0.976038,0.9760468,8.800000000031005e-06,False
+85518155,3,Person2,It's probably because you got him fired.,0,0.95292586,0.9528836,4.225999999996066e-05,False
+85518155,4,Person1,Ya think?,0,0.01627746,0.016271126,6.334000000000201e-06,False
+85518155,5,Person2,Not that he doesn't deserve to get fired... Look!  Cory's going for second!... Sneaky!,0,0.9413314,0.9413727,4.129999999991085e-05,False
+85515984,3,Person2,I knew you wouldn't come if I didn't have a map.,1,0.2590751,0.25846025,0.0006148500000000001,False
+85517472,1,Person2,"Listen.  Do you want to go to jail? Taking evidence, tampering with a crime scene.  You know what they'd do.",1,0.961678,0.9616861,8.099999999955365e-06,False
+85518867,0,Person1,"Yeah, well, Arletta, you done your best. What I done with myself is my problem.",0,0.39053392,0.3901761,0.0003578199999999532,False
+85518867,1,Person2,"No it hain't, Luke. You ain't alone. Ever whar you go, I'm with you, and so's John.",0,0.40239212,0.4018661,0.0005260200000000159,False
+85518867,2,Person1,You never thought that's a heavy load?,0,0.58118427,0.58070344,0.00048082999999998766,False
+85518867,3,Person2,We allus thought you was strong enough to carry it. Was we wrong?,0,0.437463,0.4373262,0.00013679999999999248,False
+85518913,0,Person1,"...the lease, the phones, the cars...layers of false ident. Would take the FBI weeks.  How long did it take them?  Three hours? Four?  This means, ""We can reach out and touch somebody.""  Like Bad Teleflora.",0,0.21866935,0.21814184,0.0005275100000000088,False
+85518913,1,Person2,"...even if they could run the identities you built to EPIC, all they'll find is more cover... Trust what you built.  It's quality, girl.  We're cool...",0,0.7629543,0.762473,0.0004813000000000178,False
+85518913,2,Person1,"...you are trying to reassure me because you know when people get anxious, they make mistakes. You're worried about me.  Do not be.  I am careful.  I am cool.  I got Trudy, backup, whatever.  You worry about you.  Because you are the ones who are in denied territory, not me.  If your focus is on me, you'll miss something coming at you.  That's how people slip up. Get hurt.  And I'd die if anything happened.  You worry about you. You and Sonny...are in the dangerous place.  I'm fine...",0,0.98262435,0.9826354,1.1050000000012439e-05,False
+85515351,1,Person2,"Aw, you're in love with me... You just dont know it yet.",1,0.91086304,0.91094905,8.601000000008074e-05,False
+85518840,0,Person1,I don't think I can get her to do it.,0,0.008677716,0.008692266,1.4550000000000327e-05,False
+85518840,1,Person2,You mean it'll be difficult.,0,0.012821214,0.012834807,1.359300000000098e-05,False
+85518840,2,Person1,Very.,0,0.007636216,0.007631394,4.82200000000068e-06,False
+85518840,3,Person2,"Well it's not mission difficult, Hunt. It's mission impossible.  Difficult should be a walk in the park for you.  If you can think of a quicker way to get to Ambrose, you're welcome to try.  Oh, by the way, you might want to take a look at these..if you have any further qualms about getting her to do the job.",0,0.81582016,0.8156584,0.00016176000000001078,False
+85514786,1,Person2,"Don't do that. Please.  Or I'll kill you.  Please, Danny.",1,0.9563089,0.9562734,3.5499999999966114e-05,False
+85514430,4,Person1,"Kill the men who killed you both, and the Day of the Dead will be your reunion.",1,0.9647889,0.9648082,1.9300000000055384e-05,False
+85519006,0,Person1,Are we going to get the ball rolling?,0,0.009196552,0.0091908835,5.668500000000076e-06,False
+85519006,1,Person2,"What are you talking about?  What do you think I'm doin'?  I'm gettin' the ball rollin'.  I'm keeping these people happy ... I'm keeping you happy ... I gotta keep the cops cooled out ... I gotta do everything ... I gotta pay for the pizza ... I'm workin' on it, do you know what I mean?  I'm workin' on it ... Jesus Christ!  I gotta do it all ... I got all the ideas ... you want me to give you the gun?  You want to take it over?",0,0.9653158,0.96526575,5.0049999999912664e-05,False
+85517570,1,Person2,"You could.  But, if I leave without your signature, this agreement begins to disintegrate; benefits shrink, options narrow, compensations shrivel.",1,0.9635748,0.9635792,4.400000000015503e-06,False
+85517168,5,Person2,"Food will be eaten on your time!  Why are you continuously late for this class, Mr. Spicoli? Why do you shamelessly waste my time like this?",1,0.98521465,0.98519576,1.8889999999993634e-05,False
+85514511,0,Person1,He's not really my friend.  I just do a job for him now and then.,0,0.059319146,0.058823753,0.0004953930000000037,False
+85514511,1,Person2,"Tyrell could help us, Sebastian.",0,0.020884216,0.020833813,5.040300000000095e-05,False
+85514511,2,Person1,He could?,0,0.0123361,0.0123172095,1.8890499999998575e-05,False
+85514511,3,Person2,His company made us.,0,0.013222822,0.013240254,1.7431999999999517e-05,False
+85514511,4,Person1,I'd be happy to mention it to him.,0,0.016721142,0.016691433,2.970900000000276e-05,False
+85514511,5,Person2,Be better if I could talk to him in person.  But he's not an easy man to get to.,0,0.12885363,0.12881261,4.102000000000272e-05,False
+85514511,6,Person1,No.,0,0.0073743653,0.0073806616,6.296300000000789e-06,False
+85514511,7,Person2,When do you deliver your project?,0,0.013480103,0.013513003,3.290000000000064e-05,False
+85514511,8,Person1,This afternoon.,0,0.010944578,0.010937034,7.5439999999999535e-06,False
+85515222,4,Person1,"That's right, Raoul, it wasn't your idea, none of this was your idea, it was mine, it's my family we're ripping off, it's my prick grandfather who built that room, it was my idea to get the plans, I found the floor safe, and it was my idea to ask a guy who builds these rooms to help break into one!  Me, me, me, I, I, I, at no point did I say ""you"" or Raoul,"" got it?",1,0.98469365,0.9847056,1.1949999999982808e-05,False
+85515222,5,Person2,He puts his hands on me again I'll bury a slug in his ear.,1,0.7594039,0.759266,0.00013790000000002411,False
+85515556,1,Person2,"Just the way the world works.  Look, as far as tweakers go, you aren't a bad guy.  You never hurt anyone but yourself as far as I know.",1,0.91964257,0.91999024,0.0003476699999999111,False
+85515556,3,Person2,"Bobby laid his own tracks.  He could have gone quietly but he played the hard-ass con till the end. And as far as I'm concerned, he wife and kid are a hell of a lot better off without him.  Now take the money.",1,0.96820134,0.968182,1.934000000003433e-05,False
+85519266,0,Person1,You idiot.  You almost gave me a massive coronary.,0,0.17231108,0.17231536,4.279999999995399e-06,False
+85519266,1,Person2,I didn't mean to scare you like that.,0,0.94068086,0.9405275,0.00015335999999999128,False
+85519266,2,Person1,Well you did.,0,0.47747803,0.4768717,0.0006063299999999883,False
+85519266,3,Person2,Give me some?,0,0.018978037,0.018943282,3.4755000000000896e-05,False
+85519266,4,Person1,"I'm not huggin' you in the middle of the street.  You must be crazy, Julius.",0,0.89715594,0.897285,0.00012906000000001416,False
+85519266,5,Person2,"Whoa, hold up li'l sis'.  I done told you 'bout that.  Julius ain't my name, you better recognize Hopkins was our slave name.  My true name is...",0,0.41424707,0.4154503,0.0012032299999999996,False
+85519266,6,Person1,I'm not callin you Big Black Africa. Mommy and Daddy named you Julius.,0,0.09351231,0.09348194,3.0370000000001784e-05,False
+85519266,7,Person2,BIG BLACK is the first name and AFRICA is the last.,0,0.034036152,0.033993796,4.235600000000034e-05,False
+85517246,6,Person1,"The reality is, you take away the horror of this situation, take away the tragedy of the death, take away the moral and ethical implications of all the crap you have had conditioned, beaten, into your head since grade one. What are we left with? What? A 115 lb. problem. 115 lbs. that must be moved from point A to point B. Now, a straight line in the shortest distance but we are denied the luxury of a visible straight line. But that line exists and I see it.I see that line. Trust me. Adam. Trust me...I can take care of this.",1,0.9820826,0.9820503,3.229999999998512e-05,False
+85517635,2,Person1,"Negative thinking makes everything more difficult. If you're going to have enough strength to do this, we have to talk only about positive things. All right?",1,0.9809125,0.98092467,1.2170000000089054e-05,False
+85515894,9,Person2,"How dare you accuse us?  I always knew you had stolen the sword! I've done nothing but protect you and your family.  And you're repaid me with nothing but contempt.  Li Mu Bai himself spared you, and all you do is insult him.  We wanted some peace and you've ruined it all! You're no sister of mine!",1,0.9853279,0.9853535,2.559999999995899e-05,False
+85514868,0,Person1,Looks like we got a couple of live ones. How long these boys in for?,0,0.0065642493,0.006556567,7.682299999999843e-06,False
+85514868,1,Person2,Judge gave 'em the long ride.,0,0.009232215,0.009246483,1.4267999999999573e-05,False
+85514868,2,Person1,"Life, huh? They step outta line again, we'll shorten up that sentence real fast.",0,0.5428027,0.5428775,7.48000000000415e-05,False
+85515791,4,Person1,"She's not going to notice, Anthony.",1,0.16708273,0.16700108,8.165000000001643e-05,False
+85515791,8,Person1,"Anthony, we're on the run. This is an emergency. It's only fair that...",1,0.5771975,0.5759278,0.0012697000000000402,False
+85514591,1,Person2,How badly do you want that money?! How bad do you want to stay out of jail?,1,0.9020933,0.9020565,3.6799999999947985e-05,False
+85514591,3,Person2,Who said anything about killing?  Just keep driving straight...,1,0.83031917,0.83017385,0.00014532000000000433,False
+85514966,0,Person1,"... So me and Sounder, ran right by the men that was the prisoners, and crawled under the fence! That's when I cut my hand on the glass. It hurt like mad! But I kept runnin', and then I didn't feel no more hurtin' till I stopped runnin'!  Why was that, Miss Johnson?",0,0.015967654,0.015975373,7.718999999999782e-06,False
+85514966,1,Person2,Because all you could think of was getting away from the guard.,0,0.14535783,0.14510655,0.0002512799999999926,False
+85514966,2,Person1,"Oh... . You right, that's all that was worryin' me right then...",0,0.019493872,0.019493744,1.2799999999854594e-07,False
+85514966,3,Person2,"You know, that was a good thing you did for Clarence, in class today. I believed his story, but I was afraid the other children wouldn't...",0,0.7312505,0.7308824,0.00036809999999998233,False
+85514966,4,Person1,"He was real scared nobody would believe him -- I could tell, even when he first stood up.",0,0.4722575,0.47278717,0.0005296699999999821,False
+85514966,5,Person2,You could? How?,0,0.017712299,0.017696394,1.5905000000000086e-05,False
+85514966,6,Person1,"I been like that myself, when I thought nobody was gonna believe me...  You wanna hear another story?!",0,0.7772999,0.7772444,5.550000000009714e-05,False
+85514966,7,Person2,"Not now, David, it's time for bed. You have a long trip ahead of you in the morning...",0,0.79454446,0.7946474,0.00010293999999999581,False
+85518239,11,Person2,There's love and there's behaving like you do because there's nobody to tell you not to.,1,0.9838472,0.9838664,1.9199999999996997e-05,False
+85514503,2,Person1,"No, never.  Don't even think about that, it's impossible.  I love your mother. And you are my heart.  Could I live without my heart?  Could I?",1,0.947381,0.9473667,1.4300000000022628e-05,False
+85515186,18,Person1,"Well, don't you figure you owe to him to get him out of there?",1,0.70811164,0.7088054,0.0006937599999999877,False
+85515186,20,Person1,"You're in it up to your ass, Leon. You're an accessory.  You talk him out of there and they might be a little more understanding of your case.",1,0.9835338,0.98352194,1.1859999999974669e-05,False
+85515186,24,Person1,"You think it over, Leon.",1,0.7213508,0.7216052,0.00025439999999998797,False
+85515415,0,Person1,Look...we're all tired.  None of us had any sleep since Friday night...,0,0.047337715,0.04724161,9.610499999999911e-05,False
+85515415,1,Person2,That's the only reason you're alive...,0,0.79085356,0.7904098,0.00044375999999990423,False
+85518219,6,Person1,"And you never will. But I've got a job to do, too. Where I'm going you can't follow. What I've got to do you can't be any part of. Ilsa, I'm no good at being noble, but it doesn't take much to see that the problems of three little people don't amount to a hill of beans in this crazy world. Someday you'll understand that. Now, now...",1,0.9706322,0.9706646,3.2400000000043505e-05,False
+85515674,2,Person1,"If you don't, I'll come after you. And I won't let you off so easy.",1,0.9781772,0.97820354,2.6340000000013575e-05,False
+85516242,0,Person1,Don't.,0,0.00588816,0.005899883,1.1722999999999942e-05,False
+85516242,1,Person2,Anybody ever done that to you before?,0,0.18111832,0.18050551,0.0006128099999999914,False
+85516242,2,Person1,No.,0,0.013171949,0.013183894,1.1944999999999317e-05,False
+85516242,3,Person2,Positive?,0,0.009936418,0.009922787,1.363100000000006e-05,False
+85516242,4,Person1,Yes.,0,0.006692851,0.0067010093,8.158299999999966e-06,False
+85516242,5,Person2,Guess there's no way I'll ever know. For sure.,0,0.17441028,0.17425506,0.00015522000000001146,False
+85517490,13,Person2,Kiki - he won't hurt you. There's nothing to be afraid of.,1,0.85512674,0.8549724,0.00015434000000003056,False
+85516793,0,Person1,Then what do you do?,0,0.0061212815,0.0061166473,4.634199999999956e-06,False
+85516793,1,Person2,I sleep it off.,0,0.01243165,0.012445468,1.3817999999998776e-05,False
+85516793,2,Person1,"But between the time you leave the cant ma and fall into bed in that old truck of yours, what happens, Charlie?",0,0.12357699,0.12362964,5.265000000000131e-05,False
+85516793,3,Person2,I don't know.,0,0.0190509,0.01906195,1.105000000000203e-05,False
+85516793,4,Person1,"That's just it, Charlie. That's what I'm driving at. You could do anything in that time.",0,0.94966936,0.94968194,1.257999999992876e-05,False
+85518818,0,Person1,This is your bed. You may leave your things in that cabinet.,0,0.014227047,0.01424739,2.034300000000079e-05,False
+85518818,1,Person2,"Yes, ma'am...",0,0.0069306716,0.006944673,1.4001399999999734e-05,False
+85518818,2,Person1,"Please use your time to familiarize yourself with your new home and if there is anything you need to know, don't hesitate to ask us.",0,0.5254449,0.52503455,0.00041035000000000377,False
+85518818,3,Person2,"Now that you mention it, I sure would like to call my aunt up in Portland and tell 'er where I am so she can come visit me.",0,0.021409769,0.021411374,1.605000000001744e-06,False
+85518818,4,Person1,"All in good time, Mister McMurphy. All in good time.",0,0.03197956,0.03198927,9.71000000000305e-06,False
+85518818,5,Person2,"Yes, ma'am.",0,0.0070117954,0.007004316,7.479399999999609e-06,False
+85518818,6,Person1,"Good. Now if you'll just go along with Mister Washington, he'll see that you're properly oriented.",0,0.15934819,0.15919557,0.0001526199999999922,False
+85514631,3,Person2,I don't remember.,1,0.09025323,0.09028648,3.324999999999856e-05,False
+85519057,0,Person1,Officer Burke pulled me away from the crash that killed my friends.,0,0.0113756005,0.011371644,3.956499999999141e-06,False
+85519057,1,Person2,"Congratulations.  That makes you last to go.  But don't worry, once the others are dead, it'll come back for you.  Always does.",0,0.046205748,0.046183456,2.2292000000000145e-05,False
+85519057,2,Person1,"That still doesn't make sense.  You said you die in the same order you were originally meant to.  But Evan Shaeffer died last in my premonition, not first.",0,0.60293865,0.60303354,9.488999999995862e-05,False
+85516351,0,Person1,"What are you, crazy?",0,0.0061212815,0.006113894,7.387499999999929e-06,False
+85516351,1,Person2,I just thought we should talk about it.  Between ourselves.,0,0.03594832,0.03596633,1.800999999999886e-05,False
+85516351,2,Person1,What's there to talk about?  She can sing. That puts her at the head of the class. That makes her the only one in the class.,0,0.2708658,0.2706515,0.0002143000000000006,False
+85516351,3,Person2,"I don't know ... She had gum on her lip, for Christ sake. I don't think she's right for the act.",0,0.57511085,0.57484084,0.0002700099999999317,False
+85516351,4,Person1,You're getting cold feet about this.,0,0.95159405,0.9514917,0.00010234999999991778,False
+85516351,5,Person2,I was just thinking what Ma would think.,0,0.39711982,0.3971144,5.420000000033731e-06,False
+85516351,6,Person1,"Ma? Ma?  Was Ma there the last time we played the Ambassador?  Oh, that's right, she was on bass. How could I forget.",0,0.08449275,0.08454228,4.952999999999208e-05,False
+85518314,0,Person1,"You're a very intelligent girl, Tracy. You have many admirable qualities.  But someday maybe you'll learn that being smart and always being on top and doing whatever you need to do to get ahead, and yes, stepping on people to get there, well, there's a lot more to life than that.  And in the end, you're only cheating yourself.",1,0.97779876,0.97778785,1.0909999999975106e-05,False
+85518314,4,Person1,"I agree.  But I also think certain young and naive people need to thank their lucky stars and be very, very grateful the whole school didn't find out about certain indiscretions which could have ruined their reputations, and chances to win certain elections.",1,0.9116528,0.9116794,2.6599999999987745e-05,False
+85515466,0,Person1,Or what if there really was an error? -- I don't know what kind -- any kind that needed correcting -- and what if Burgel was responsible for it?  One mistake -- even a small one in a firm like ours -- it could cost him a promotion.,0,0.8345418,0.83429307,0.0002487300000000303,False
+85515466,1,Person2,"First these nameless authorities were the root of all evil, now it's insignificant Burgel.  If indeed there was a mistake -- and a minor one at that -- you're suggesting someone went to a lot of trouble over something so trivial as to not matter at all.",0,0.97107434,0.97110295,2.860999999998448e-05,False
+85515466,2,Person1,What seems important to these people is not determined by the amount of work it entails -- you're far from understanding the authorities if you believe that.,0,0.97754294,0.97756255,1.9610000000058747e-05,False
+85515466,3,Person2,Now Burgel's one of the authorities?,0,0.47075182,0.47047505,0.00027676999999998175,False
+85515120,7,Person2,I don't care.,1,0.06359858,0.063721634,0.00012305399999999744,False
+85517214,7,Person2,"Whatever kind of nickel-and-dime shit you did before, this is more than just me.  Your friends raided pension plans, and payrolls... they took just over six-hundred million.  You ruined people's lives.",1,0.9763105,0.9762917,1.8799999999985495e-05,False
+85519259,0,Person1,I've got a present. Shut your eyes. Keep 'em closed. I know you're going to love them.,0,0.076683804,0.076796204,0.00011240000000001249,False
+85519259,1,Person2,"Little - couldn't be an automobile, could it?  Well, well! Ain't that nice!",0,0.14021848,0.14010802,0.00011046000000000666,False
+85515720,0,Person1,"Oh please, who do you think you're kidding? And where did she spy on the Russians from, here in Pennsylvania??",0,0.009090384,0.009101179,1.0794999999999208e-05,False
+85515720,1,Person2,"No, not here in Pennsylvania, she went to Russia undercover with her acting troupe and got a lot of highly sensitive secret plans sent back. Just when she was about to go home, she got caught, and they killed her.",0,0.0140636265,0.014038479,2.514750000000114e-05,False
+85515720,2,Person1,"All right, so when did she have you between all her acting and spying and getting caught?",0,0.01858215,0.018579885,2.2649999999978243e-06,False
+85515720,3,Person2,"That's simple. She was pregnant with me...when she went to Russia and she didn't know...and then when the Russians found out, they waited to shoot her 'cause you're not allowed to kill pregnant women anywhere in the world.",0,0.06766981,0.067622416,4.7393999999992276e-05,False
+85514520,0,Person1,"Yeah, I've seen him.",0,0.006241259,0.006237061,4.1979999999995285e-06,False
+85514520,1,Person2,What did he buy?,0,0.0065897717,0.0065992745,9.502800000000047e-06,False
+85514520,2,Person1,I don't remember.  We get a lot of people in here.,0,0.05975658,0.059807092,5.0512000000002555e-05,False
+85514520,3,Person2,Could it have been this?,0,0.03321117,0.03321496,3.7900000000035128e-06,False
+85515718,1,Person2,"You're crazy. The camera loves you, Vanessa.",1,0.71701187,0.71707153,5.966000000001692e-05,False
+85518165,15,Person2,Then why don't you leave?  Just give me one good reason.,1,0.7572562,0.7568864,0.0003698000000000867,False
+85516873,0,Person1,More fun win battle?,0,0.009596455,0.009596351,1.0400000000077014e-07,False
+85516873,1,Person2,"This is another victory, my friends. What began with the lash shall be concluded with a caress.",0,0.23265864,0.2322888,0.00036984000000001016,False
+85516873,2,Person1,You go to lady now?,0,0.06656919,0.06674505,0.0001758599999999999,False
+85516873,3,Person2,To finish last evening's delightful work.,0,0.044764314,0.0448423,7.798600000000211e-05,False
+85517552,6,Person1,"Well, then, you didn't see it, right...?",1,0.13580412,0.13611795,0.0003138299999999872,False
+85519083,1,Person2,"No.  If anyone dies from a crash now, it'll be me.  But I can't die if Eugene and Isabella are still alive.  I'm last on Death's list.",1,0.21766995,0.21833116,0.0006612099999999954,False
+85515362,2,Person1,"Sally there's a whole world out there.  We can have a new home. A real home, not some tin-plated dump.  What are you giving up?",1,0.929951,0.9300701,0.00011910000000003862,False
+85515362,4,Person1,We'll meet new people. You might have friends out there you never met.,1,0.9168571,0.91697645,0.00011935000000007356,False
+85517192,0,Person1,He rides tonight.,0,0.0064381026,0.0064383894,2.86800000000656e-07,False
+85517192,1,Person2,Father saw you die.,0,0.009161027,0.009172677,1.1650000000000202e-05,False
+85517192,2,Person1,"He saw me thrown... saw the Horseman looming over me as I fled.  Things I wanted him to see.  But, as long as I govern the Horseman, he cannot harm me.  Baltus did not stay enough to see that.  He ran as a coward, unfettered by my fate.",0,0.48569116,0.48502645,0.0006647100000000128,False
+85517509,4,Person1,"But you've got a big choice right now. You can choose to be depressed about it for the rest of your life. Or you can choose to see it for what it really is: an opportunity.  I personally think you have a big future ahead of you, and I don't mean the fleeting glory of sports.",1,0.9837225,0.9837061,1.6400000000027504e-05,False
+85517669,3,Person2,"I don't think so, Claude. You'd just slow me down. We'd have to stop every five minutes so you could polish your silverware. There's no way around it, you're soft.",1,0.9753431,0.9753659,2.2799999999989495e-05,False
+85515786,1,Person2,"I cant believe its not a disappointment to you!  Jesus, Kate, I couldve been a thousand times the man I became.  How could you do this to me?  How could you let me give up on my dreams like this?!",1,0.97719735,0.9772191,2.175000000004257e-05,False
+85515956,3,Person2,"Oh man, I'm gonna enjoy this one... Just remember, Jack, you did this.  You brought this on yourself...",1,0.55075836,0.5516032,0.0008448399999999578,False
+85514672,0,Person1,I'm a whiskey man myself. We don't have much trouble from drugs where I come from...,0,0.010130412,0.010135912,5.500000000000296e-06,False
+85514672,1,Person2,You will. One of these nights you'll wake up and find a junkie tearing your bedroom apart.,0,0.85776806,0.8572038,0.0005642600000000941,False
+85514672,2,Person1,Naw!,0,0.0064882697,0.0064831506,5.119100000000078e-06,False
+85514672,3,Person2,They'll climb right into your bedroom and sit on your chest with big Bowie knives. They might even sit on your wife's chest. Put the blade right down on her throat.,0,0.52609926,0.5261436,4.434000000008709e-05,False
+85514672,4,Person1,Not down in my parts.,0,0.010209055,0.010220457,1.1402000000000634e-05,False
+85514847,5,Person2,"You don't need me. I wouldn't be useful to you anymore, Jack.",1,0.77218723,0.7722708,8.357000000003278e-05,False
+85514481,0,Person1,"Everyone knows what we look like, Dennis. We won't be able to hide.",0,0.0689125,0.068640105,0.0002723949999999947,False
+85514481,1,Person2,"Jesus, first Mars, now you.  You two need anti-depressants.",0,0.6136997,0.6134085,0.00029119999999993595,False
+85514538,2,Person1,How about my breakfast? How do you expect me to ring a curtain down on an empty stomach?,1,0.89552265,0.89526665,0.00025599999999992296,False
+85514538,4,Person1,Never mind that. If you can't get my breakfast ready - and can't get here on time in the morning - then you can go get yourself another job.,1,0.9751545,0.9751558,1.2999999999818712e-06,False
+85519085,3,Person2,"No time to explain.  You've done well, and we're so close.  So close.  It's critical that you do whatever Ambrose asks.  Don't worry - it'll be over soon.. That's a promise.. Come on, now off you go!",1,0.82796735,0.8278486,0.00011874999999994529,False
+85519223,0,Person1,What d'you want?,0,0.006413164,0.0064154062,2.2422000000004577e-06,False
+85519223,1,Person2,What?,0,0.0061689946,0.006166543,2.4515999999998733e-06,False
+85519223,2,Person1,What you got me up here for?,0,0.010611421,0.010597318,1.4102999999999685e-05,False
+85519223,3,Person2,"Oh, difficult, it's so difficult. You're a nice person, Joe -- I should never have asked you up -- a lovely person. Oh, how I loathe life. I loathe it. Please go. Please.",0,0.7168137,0.7165596,0.00025410000000003485,False
+85519223,4,Person1,You want me to leave?,0,0.06644793,0.066506006,5.8076000000004124e-05,False
+85519223,5,Person2,"No, yes. No, I mean yes please go. Help me to be good. Come back tomorrow. Promise.",0,0.45853055,0.4586233,9.275000000003031e-05,False
+85519223,6,Person1,I'm going to Florida.,0,0.020844316,0.020877318,3.3001999999997256e-05,False
+85519223,7,Person2,"This is terrible. I meet someone who -- then -- wait, I want to give you a present. For your trip. You'll let me please...",0,0.35353976,0.35324684,0.0002929199999999743,False
+85514771,0,Person1,"That's better. I can tell you got yourself some education. Them's good hands you got, Homer. Them hands you got, they know what they're doin'-- ain't that right?",0,0.44203427,0.44243982,0.00040554999999997676,False
+85514771,1,Person2,I guess so...,0,0.00809329,0.008092256,1.0339999999987165e-06,False
+85517661,5,Person2,"Luke, you got to listen to me. All you got to do is just give up nice and quiet, just play it cool.",1,0.97433734,0.9743301,7.240000000074964e-06,False
+85515499,0,Person1,"I say none of us leave this room until our young Mary here stops jerking us around and decides once and for all who she wants. Now Mary, I know this is difficult but you really will be doing them all a favor to tell them the truth about us.",1,0.59036595,0.58910847,0.001257480000000033,False
+85518905,0,Person1,I guess I don't have a hell of a lot of choice.,0,0.011288074,0.01127474,1.3334000000000262e-05,False
+85518905,1,Person2,"Get used to it.  You're in a very tenuous position on the food chain, hoss.",0,0.9784671,0.978508,4.090000000001037e-05,False
+85514818,0,Person1,You got me something?  What's the occasion?,0,0.008380453,0.008388207,7.754000000000441e-06,False
+85514818,1,Person2,You deserve it is the occasion.,0,0.651133,0.6501335,0.000999499999999931,False
+85514950,0,Person1,"Mr. Johnson is very well connected. If you were to let us go, I guarantee he would show you his appreciation, if you know what I mean.",1,0.16762705,0.16675891,0.0008681399999999895,False
+85514950,2,Person1,I'm just trying to pay the toll on the road to justice.,1,0.93686515,0.9367714,9.375000000000355e-05,False
+85518599,2,Person1,"Please, just promise me youll do that. You have to promise, Kate. Because if you dont, then its like it never happened and I dont think I could live with that.",1,0.9638481,0.96382904,1.9059999999959665e-05,False
+85519059,0,Person1,"Now by killer, you mean...?",0,0.0060035954,0.006008814,5.218600000000614e-06,False
+85519059,1,Person2,I mean he murdered someone and did time back in Boston. The guy's a freak.,0,0.01627746,0.016279172,1.712000000000935e-06,False
+85519059,2,Person1,"Jeez, Mary... I'm...",0,0.007289077,0.00729344,4.363000000000283e-06,False
+85519059,3,Person2,"Well, lucky for me I found out. Thank God I have friends like Tucker.  Look, I'm sick of talking about stalkers.  Let's talk about you.",0,0.583856,0.58409876,0.00024276000000000852,False
+85515373,8,Person1,"But that's okay, Liz, you're the one with the steady job, you pay all the bills. I'm just an unemployed musician.  You have every right.",1,0.98365986,0.9836309,2.8960000000077812e-05,False
+85518778,0,Person1,All I know is that you are not doing yourself or the baby any good by acting like a crazy woman.  Why don't you take off - leave Springwood and cool out somewhere for a while?,0,0.9666002,0.9665473,5.2900000000022374e-05,False
+85518778,1,Person2,"Goddamn it, Yvonne!  You don't just run away from this guy!  He finds you in your dreams.",0,0.98166555,0.98166937,3.819999999987722e-06,False
+85515613,4,Person1,"Then ignore what your father said, cause I'm gonna tell you right now...You'll know what it's all about, why you got married and why you love her when you wake up at three in the morning, and the streetlight's coming through the window and it's just catching a corner of her face, like a sleeping angel. And her hair smells sweet and she's your's. She's all your's. Do you see where I'm going here?",1,0.9561454,0.9560649,8.050000000003887e-05,False
+85518025,11,Person2,"That's exactly what you mean. Heaven knows you've made that clear to me often enough. Well, I'm sick and tired of it. I've given you party after party - I've taken you to some of the best houses in this town - and introduced you to people of importance - and are you grateful? No! You insult them and act like a bore. I'm sick and tired of having to make excuses for you and the things that you've done. Perhaps it's just as well you're not coming tonight. Maybe I can enjoy myself for once without having to worry about you, and what you're going to do.",1,0.9846347,0.98466414,2.9440000000047206e-05,False
+85514686,0,Person1,"Yes -- yes, I am the richest man -- too rich. I can't think of anything but money. That's the trouble with me.",0,0.039268754,0.039373793,0.00010503899999999428,False
+85514686,1,Person2,"But, Mr. Stone, I am hardly to blame for the pricking of your wholly unnecessary conscience.  Is this your signature?",0,0.44375107,0.44398484,0.0002337699999999665,False
+85514686,2,Person1,You know darn well it is.,0,0.43362167,0.43461084,0.0009891699999999837,False
+85514686,3,Person2,"Gentlemen, the prosecution rests.",0,0.13857833,0.1384129,0.0001654299999999942,False
+85514758,0,Person1,You were not.,0,0.007725534,0.007717351,8.183000000000148e-06,False
+85514758,1,Person2,"I was, because if you said ""yes"" right away, I wouldn't get to say this next part.  And I've been practicing it.  Ready?",0,0.80486643,0.8043852,0.00048122999999999916,False
+85514758,2,Person1,I'm listening.,0,0.19345194,0.1927476,0.0007043399999999977,False
+85514758,3,Person2,"""I guarantee that we'll have tough times.  I guarantee  that at some point one or both oof us will want to get out. But I also guarantee that if I don't ask you to be mine, I'll regret it for the rest of my life. Because I know in my heart -- you're the only one for me"".",0,0.9187722,0.91876507,7.130000000077352e-06,False
+85515455,0,Person1,You will not be unaware of the threat now posed by Republicanism.,0,0.12116485,0.12084481,0.00032004000000000754,False
+85515455,1,Person2,Why do you think I keep her here?,0,0.008348054,0.008337489,1.0565000000000574e-05,False
+85515455,2,Person1,"Ah, but therein lies the paradox.  It is her very isolation that encourages the malcontents.  The longer she is away, the stronger they become; and who, honestly, can promise security against that?  However many doors you lock, someone will always get in. Even here.",0,0.62909126,0.6282861,0.0008051600000000825,False
+85515814,3,Person2,"Your freedom has cause more pain and suffering in the world than any plan I ever dreamed of. Face it, freedom failed.",1,0.9721515,0.97217935,2.7850000000051445e-05,False
+85515814,5,Person2,"Really, there's nothing more pathetic than an aging hipster.",1,0.9701269,0.97009134,3.5560000000045555e-05,False
+85518293,0,Person1,"What the hell are you doing, you crazy some bitches --",0,0.14547919,0.1461174,0.0006382100000000002,False
+85518293,1,Person2,We're gonna talk.,0,0.028816197,0.028834946,1.874899999999846e-05,False
+85518999,0,Person1,She doesn't have a Rolodex.,0,0.0067975316,0.00680777,1.0238400000000224e-05,False
+85518999,1,Person2,I'll bet she has a call caddy right next to her phone.,0,0.011869121,0.0118556125,1.3508500000000354e-05,False
+85518999,2,Person1,Yeah...,0,0.0066411127,0.006635729,5.383700000000102e-06,False
+85518999,3,Person2,"Well, zip that little pointer right on down to the letter G.",0,0.016029147,0.016029073,7.399999999921358e-08,False
+85518999,4,Person1,Okay.,0,0.0062170783,0.006224524,7.4457000000006934e-06,False
+85518999,5,Person2,We're looking for Graham. The man the book is supposed to go to is a Mr. Will Graham.,0,0.01798621,0.017985014,1.1959999999984483e-06,False
+85518999,6,Person1,"Federal Bureau of Investigation, Tenth and Pennsylvania, Washington, D.C.",0,0.017045317,0.017075814,3.0497000000000857e-05,False
+85518999,7,Person2,"Now I'll bet it has his home address there, too",0,0.011463797,0.011485816,2.2018999999999858e-05,False
+85518999,8,Person1,"3680 DeSoto Highway. Marathon, Florida.",0,0.010288301,0.010286631,1.6700000000004905e-06,False
+85518999,9,Person2,Thank you very much.,0,0.011115014,0.011130717,1.570300000000059e-05,False
+85518917,0,Person1,I thought we both wanted the same things.,0,0.017045317,0.017040636,4.680999999999436e-06,False
+85518917,1,Person2,I've changed my mind.,0,0.12678517,0.12659164,0.00019352999999999732,False
+85518917,2,Person1,You can't change your mind.,0,0.9810946,0.98110366,9.060000000005175e-06,False
+85515352,3,Person2,"Manray, I'm very sorry about ya boy Cheeba and Sloan.  Believe me, it gave me no joy pulling ya coattail about her, just lookin' out for a brother.  I feel you, all this stuff happenin' at once but you can't let if affect your work.  You gotta be professional.",1,0.85989916,0.85958487,0.00031429000000005036,False
+85519007,0,Person1,Are you playing tricks on me?,0,0.031321116,0.03131562,5.496000000000667e-06,False
+85519007,1,Person2,What?,0,0.008478402,0.008496917,1.8515000000000198e-05,False
+85519007,2,Person1,It's not going to work.  I'm too smart for you.,0,0.98469365,0.9847038,1.015000000004207e-05,False
+85519010,0,Person1,Hi.,0,0.006145092,0.006143834,1.2579999999996413e-06,False
+85519010,1,Person2,I'd prefer it if you didn't speak to me.,0,0.08647765,0.08631906,0.00015859000000000012,False
+85519010,2,Person1,I...,0,0.007815889,0.007813958,1.931000000000155e-06,False
+85519010,3,Person2,"...you know, there's nothing you could say, that could possibly make a difference, so, why don't you just save your breath.",0,0.9717254,0.9716906,3.4800000000001496e-05,False
+85519267,0,Person1,Why? Who are you?,0,0.00619299,0.0061974763,4.486300000000262e-06,False
+85519267,1,Person2,I drive a taxi. You tried to get away one night. Remember?,0,0.03875619,0.03866271,9.347999999999995e-05,False
+85519267,2,Person1,No.,0,0.0070117954,0.007010889,9.063999999994396e-07,False
+85519267,3,Person2,You tried to run away in my taxi but your friend -- Sport -- wouldn't let you.,0,0.52774245,0.5269261,0.0008163500000000212,False
+85519267,4,Person1,I don't remember.,0,0.05531065,0.055293027,1.7623000000001332e-05,False
+85519267,5,Person2,It don't matter. I'm gonna get you outta here.,0,0.36455128,0.3645606,9.320000000034856e-06,False
+85519267,6,Person1,"We better make it, or Sport'll get mad. How do you want to make it?",0,0.2596379,0.25976086,0.0001229600000000053,False
+85519267,7,Person2,I don't want to make it. I came here to get you out.,0,0.41911292,0.41792053,0.0011923899999999876,False
+85519267,8,Person1,You want to make it like this?,0,0.060863446,0.060727477,0.00013596899999999967,False
+85515079,4,Person1,That's right -- you're a left-brain word fetishist.,1,0.96131647,0.9613448,2.833000000002084e-05,False
+85518116,2,Person1,I insist. It's delicious. Just a taste.,1,0.7190878,0.7190516,3.6200000000041754e-05,False

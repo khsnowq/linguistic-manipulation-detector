@@ -1,0 +1,50 @@
+{
+  "model_name": "FacebookAI/roberta-base",
+  "frozen_encoder": true,
+  "embedding_dim": 768,
+  "pooling": "cls",
+  "max_length": 256,
+  "hidden_dim": 768,
+  "dropout": 0.1,
+  "epochs": 20,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "seed": 42,
+  "n_folds": 5,
+  "ranking_weight": 0.0,
+  "group_column": "split_group",
+  "dialogue_target": "binary_majority",
+  "test_used": false,
+  "embedding_sources": {
+    "dialogue_train": {
+      "embeddings_sha256": "ee22013bc0165bdaf451182adba5760912fe1ad9337403ece12898cb6cde8554",
+      "keys_sha256": "62e702c663e36b8f8aede2e88a6c6e53a0b4b02e6e698a86e502d9ede54c2315",
+      "dataset_sha256": "8a70fc695468d07798ec191e36b7cb1ccf2ab9dd21eb78ec1d74447d2720ad49"
+    },
+    "dialogue_val": {
+      "embeddings_sha256": "ea3de5750332de513bfdfbcdf8a9eece653649902a0c9bba1f837562122d8dbf",
+      "keys_sha256": "17848d7455d0b4714f76421c62a466690bc8de5be46128eeeaf697043fca10d4",
+      "dataset_sha256": "aeb460031a46f2a1711e56faaeac1064f5775f1b1ec543a03b05746d48a6f506"
+    },
+    "evidence_train": {
+      "embeddings_sha256": "6ac34afb56894e4be92fd4470d1cd24a32e7c01e2cd399ff632e9a352e1ad9af",
+      "keys_sha256": "80af7c5ae36b3c3a763e6de00059a3a855321546de2b8f45fc4ac0f0fb68e757",
+      "dataset_sha256": "a9782bc345b7bef9c42868a228358f9ee465425a57b11ce5bf846d51ae113dc6"
+    },
+    "evidence_val": {
+      "embeddings_sha256": "3fb3353b06f7b372f8c1b38a8cd8eae3c87c5068bfb35f984c0ec70a2ed48a9f",
+      "keys_sha256": "1d82cd3befd366ccdbabcd69f4926332dafe9bc5eed76d2a1805f200f1a3b313",
+      "dataset_sha256": "bb4d0caf0dee634fadee6fb19bd02b5c8bc44a76fdd0ac08a3210f311ef2ee9a"
+    }
+  },
+  "experiment": "E9_CPU_D_F4",
+  "family": "D",
+  "fold": 4,
+  "weight_negative": 1.0,
+  "weight_positive": 1.0,
+  "train_rows": 2134,
+  "holdout_rows": 568,
+  "validation_rows": 386
+}

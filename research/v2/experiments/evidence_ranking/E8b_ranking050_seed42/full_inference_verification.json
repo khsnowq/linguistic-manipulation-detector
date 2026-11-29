@@ -1,0 +1,8 @@
+{
+  "experiment": "E8b",
+  "mean_difference": 0.00014737002408440992,
+  "max_difference": 0.002468134495773322,
+  "prediction_mismatches": 1,
+  "prediction_match": 0.9983633387888707,
+  "passed": true
+}

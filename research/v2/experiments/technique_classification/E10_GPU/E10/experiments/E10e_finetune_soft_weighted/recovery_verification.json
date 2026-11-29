@@ -1,0 +1,21 @@
+{
+  "experiment": "E10e_finetune_soft_weighted",
+  "verification_method": "exact_checkpoint_tensor_comparison_and_full_validation_gpu_inference",
+  "best_checkpoint": "/kaggle/working/E10/experiments/E10e_finetune_soft_weighted/checkpoints/checkpoint-676",
+  "best_epoch": 4.0,
+  "validation_examples": 386,
+  "num_techniques": 11,
+  "total_predictions": 4246,
+  "total_weight_tensors": 201,
+  "different_weight_tensors": 0,
+  "max_weight_difference": 0.0,
+  "mean_logit_difference": 0.0,
+  "max_logit_difference": 0.0,
+  "mean_probability_difference": 0.0,
+  "max_probability_difference": 0.0,
+  "prediction_mismatches": 0,
+  "metrics_verified": true,
+  "weights_verified": true,
+  "retraining_required": false,
+  "test_used": false
+}

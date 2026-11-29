@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "experiment": "E9_D_F1",
+  "fold": 1,
+  "training_minutes": 2.642883178783332,
+  "file_hashes": {
+    "config.json": "8ad5c36afb956bc28a526b7ecc15abb5d30f5da0cd7f6b05dbde4d00e7f237be",
+    "training_history.csv": "97d727430f75bfe5dd116da5a1ef61b803791b2fb664336a1751e31eed640910",
+    "holdout_predictions.csv": "8f44dbd976975dcb86599b046f2783806c60181b61abdd4b5056c862911e3899",
+    "val_predictions.csv": "7f34e6cdd303771091717126102a4bce155512871dc2374a70c97f2b931dae8b",
+    "final_model/config.json": "7194772a4ae0fff4eadd658a60beee8896e4e16692b6c55a38e0c3ea41a3f3b3",
+    "final_model/model.safetensors": "367b065c6a457d09af62b86e621c288d5e31fcd8a6b466efc97ac88281ce40ad"
+  }
+}

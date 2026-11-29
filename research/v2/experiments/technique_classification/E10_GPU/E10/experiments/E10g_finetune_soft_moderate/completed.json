@@ -1,0 +1,21 @@
+{
+  "completed": true,
+  "experiment": "E10g_finetune_soft_moderate",
+  "best_checkpoint": "/kaggle/working/E10/experiments/E10g_finetune_soft_moderate/checkpoints/checkpoint-676",
+  "best_epoch": 4.0,
+  "file_hashes": {
+    "per_class_metrics.csv": "77ef468fcbac528bfe687c1c40bf98250a975b181d0bcaa4b8c48c95f54b5f1b",
+    "model_verification.json": "d1504f5df3d5707656140417c764725ef4918761b6f51a5b04b236fc20c9f2cf",
+    "training_history.json": "d8043ef42a9c433cb7596756d03ede7970205fe5ad11e190c808e7aa614bc016",
+    "metrics.json": "0037566a374d7a719c123c9dbdde9b9db1d5c83209cd577c22782409172fa350",
+    "training_history.csv": "39f0360a6d3538443a35449e939ac151a4935ca68acee254826661ea1035845e",
+    "val_predictions.csv": "354603f170b4f10bf5c8aff6854e83e571544d2e02502f9cf24d974fa80e4fc6",
+    "config.json": "8169a3de71e141ef5fae29afa0272b3f5b764d1190efb5cafaade44e8964f30c",
+    "best_model/training_args.bin": "18bc73bc896c204862902ea7b52ed8154bf8acba3c3a7980116cab77c4e4a905",
+    "best_model/tokenizer_config.json": "aa6a8a3f069d2d98c09444ee3f9671d64c29ce647473dccd78169b10c490d359",
+    "best_model/model.safetensors": "a7d26455b787a2580a9ce036ff15edc1f7c4d7582a739dabe4b830f64c7a7dcf",
+    "best_model/tokenizer.json": "9f49930af8b12d2fcad4e8cf500516c4251d46b2917f78bd9b49dbcc586261af",
+    "best_model/config.json": "66f7286fa6bba30c44d39d00ca7d2cb48369a584c263f4d932ff4f8789796fa8"
+  },
+  "test_used": false
+}

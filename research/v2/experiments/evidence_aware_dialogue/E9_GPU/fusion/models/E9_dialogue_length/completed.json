@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "backend": "GPU",
+  "experiment": "E9_dialogue_length",
+  "test_used": false,
+  "file_hashes": {
+    "config.json": "6c7332ae41c154ad1d3cd79913419712596355c770b3e93efdb4ea401ba4fe60",
+    "fusion_model.joblib": "902ab73bc4b72b294d422ce65a7d5e3652be2a7d26795baf237404a118f4c7d1",
+    "coefficients.csv": "c7f2130c79fe4cf8c0bfa34c4fefb13a140ee8d36f896bd7f081e84e3657a0ce",
+    "train_predictions.csv": "ba4640cf28ed1c926295f76e97fcbb0efe759e9f61e292c0428139fff7fce70a",
+    "val_fold_predictions.csv": "e2c5a6e4bf8f1aa92f216348cbc050ddda09add1b21b54d8eab927abd803f327",
+    "val_predictions.csv": "4715abb1ce71416ec3d3c7fc0340e5d327bf6aba2413cb40840a2caff922d2f6",
+    "metrics.csv": "59ff81b4a35d197ee97352fd44c3bfbab978021a3519519fafb0a9335b1b3bc9"
+  }
+}

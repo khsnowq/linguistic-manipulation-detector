@@ -1,0 +1,15 @@
+{
+  "macro_f1": 0.22889774550057507,
+  "micro_f1": 0.32666060054595086,
+  "macro_precision": 0.15441245677535098,
+  "macro_recall": 0.4841746301357897,
+  "macro_ap": 0.19401582804655135,
+  "micro_ap": 0.25606043273643664,
+  "macro_auc": 0.7582551017558813,
+  "macro_fpr": 0.17287676339174823,
+  "hamming_loss": 0.1750857683662605,
+  "subset_accuracy": 0.17900403768506057,
+  "fully_labeled_examples": 743,
+  "evaluated_labels": 8453,
+  "techniques_detected": 10
+}

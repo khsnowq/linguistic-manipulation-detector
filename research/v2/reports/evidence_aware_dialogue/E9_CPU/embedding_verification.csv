@@ -1,0 +1,5 @@
+dataset,rows,dimension,dtype,size_mib,completed
+dialogue_train,2702,768,float32,7.916,True
+dialogue_val,386,768,float32,1.131,True
+evidence_train,17842,768,float32,52.271,True
+evidence_val,2439,768,float32,7.146,True

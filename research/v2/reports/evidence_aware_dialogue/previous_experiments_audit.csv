@@ -1,0 +1,7 @@
+experiment,directory_exists,model_exists,missing_files,passed
+E8_control_seed42,True,True,,True
+E8b_ranking050_seed42,True,True,,True
+E8_control_seed1,True,True,val_all_predictions.csv,False
+E8b_ranking050_seed1,True,False,"completed.json, metrics.json, val_predictions.csv, val_all_predictions.csv, best_model/config.json",False
+E8_control_seed2,False,False,"experiment_config.json, completed.json, metrics.json, val_predictions.csv, val_all_predictions.csv, best_model/config.json",False
+E8b_ranking050_seed2,False,False,"experiment_config.json, completed.json, metrics.json, val_predictions.csv, val_all_predictions.csv, best_model/config.json",False

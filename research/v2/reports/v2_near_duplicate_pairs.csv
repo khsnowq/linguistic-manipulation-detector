@@ -1,0 +1,4 @@
+id_a,id_b,group_a,group_b,similarity,same_movie,label_a,label_b,text_a,text_b
+85514778,85517378,jacob's ladder,jacob's ladder,0.8837597966194153,True,0,1,"Person1: This isn't happening.
+Person2: Your capacity for self-delusion is remarkable, Dr. Singer.","Person1: What's going on?
+Person2: Your capacity for self-delusion is remarkable, Dr. Singer."

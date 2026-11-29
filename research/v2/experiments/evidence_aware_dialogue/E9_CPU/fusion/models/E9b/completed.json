@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "backend": "CPU",
+  "experiment": "E9b",
+  "test_used": false,
+  "file_hashes": {
+    "config.json": "36a2c18a0311e7537f9cd37ed0e4e8bc8594c9175d01db6b0c7fd5ca80204fa2",
+    "fusion_model.joblib": "361ff9500909c47657aef83a0cb1b9b438644cb4ee19f70b7f1d3f116772cf0a",
+    "coefficients.csv": "3790625c1d8440cbca968fd9a41578d4c3368728e6cc86111858fa66b5b3232f",
+    "train_predictions.csv": "36fdb13e9a9a1b894dad07ceffe936e68959b55fa13f6630bf18ddd07b327d7a",
+    "val_fold_predictions.csv": "e521f33a971d0e75554ea1921fe6cb4015a678004ccbac655892b52295c8ce44",
+    "val_predictions.csv": "9eee93e9089052304b71ebfb6cdaa85ac067e23571a75a1bcc359c823083c007",
+    "metrics.csv": "60dab6976993c49bf33a8177659bc14a86bf9e0743363a553983167eabdb7060"
+  }
+}

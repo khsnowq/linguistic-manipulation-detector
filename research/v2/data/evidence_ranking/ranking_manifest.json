@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "context_window": 2,
+  "strict_train_size": 4539,
+  "strict_val_size": 611,
+  "ranking_pairs": 5778,
+  "ranking_dialogues": 991,
+  "same_speaker_pairs": 2191,
+  "different_speaker_pairs": 3587,
+  "minimum_fully_aligned_annotators": 2,
+  "require_exact_alignment": true,
+  "unmarked_is_hard_negative": false,
+  "files": {
+    "train_strict": {
+      "filename": "train_strict_context.jsonl",
+      "rows": 4539,
+      "sha256": "e6213c89cb683dea44cae8dce78cf3a114938bb275a2611e653f08a40146bfd8"
+    },
+    "val_strict": {
+      "filename": "val_strict_context.jsonl",
+      "rows": 611,
+      "sha256": "3ef70ae327f31ae78954fdea9943611a6d7aad66ee3fcfdc2433cdd89dcd5908"
+    },
+    "val_all": {
+      "filename": "val_all_context.jsonl",
+      "rows": 2439,
+      "sha256": "ff308076948c466f8aaf57a68a221fd9f06c1d580c93e2ce8eff2ad31b2eda01"
+    },
+    "ranking_pairs": {
+      "filename": "train_ranking_pairs.jsonl",
+      "rows": 5778,
+      "sha256": "ae83e761671d0e96bdac8155ab54f376871054ed51897ed2e1dcbb2621ea9e99"
+    }
+  }
+}

@@ -1,0 +1,2471 @@
+index,label4,tokens,over512,group
+0,2,70,0,neuromancer
+1,3,158,0,glengarry glen ross
+2,2,154,0,glengarry glen ross
+3,0,32,0,glengarry glen ross
+4,1,48,0,glengarry glen ross
+5,1,230,0,glengarry glen ross
+6,2,145,0,the bourne identity
+7,2,205,0,happy campers
+8,2,68,0,blast from the past
+9,2,93,0,blast from the past
+10,0,213,0,blast from the past
+11,1,213,0,very bad things
+12,0,159,0,beetle juice
+13,3,168,0,blast from the past
+14,2,93,0,all about eve
+15,0,138,0,all about eve
+16,1,245,0,all about eve
+17,2,45,0,all about eve
+18,2,132,0,all about eve
+19,3,45,0,kalifornia
+20,2,40,0,little nicky
+21,1,61,0,little nicky
+22,2,64,0,the grapes of wrath
+23,0,70,0,the grapes of wrath
+24,3,29,0,edtv
+25,1,92,0,innerspace
+26,1,66,0,innerspace
+27,1,40,0,the game
+28,0,61,0,scary movie 2
+29,1,25,0,shallow grave
+30,0,112,0,shallow grave
+31,0,33,0,shallow grave
+32,1,113,0,shallow grave
+33,3,228,0,shallow grave
+34,0,36,0,shallow grave
+35,0,41,0,shallow grave
+36,2,84,0,quantum project
+37,2,56,0,galaxy quest
+38,3,75,0,the time machine
+39,3,42,0,galaxy quest
+40,0,174,0,nuovo cinema paradiso
+41,2,560,1,nuovo cinema paradiso
+42,0,20,0,a nightmare on elm street: the dream child
+43,0,55,0,a bucket of blood
+44,0,71,0,a bucket of blood
+45,0,78,0,the sweet hereafter
+46,3,176,0,the english patient
+47,2,43,0,1492: conquest of paradise
+48,1,39,0,austin powers: international man of mystery
+49,1,212,0,annie hall
+50,0,82,0,annie hall
+51,0,432,0,annie hall
+52,1,262,0,annie hall
+53,1,158,0,annie hall
+54,1,187,0,annie hall
+55,2,566,1,annie hall
+56,3,136,0,life as a house
+57,3,113,0,life as a house
+58,3,198,0,drop dead gorgeous
+59,1,126,0,big fish
+60,2,45,0,an american werewolf in paris
+61,0,51,0,the wedding date
+62,0,80,0,the curse of the cat people
+63,3,109,0,8mm
+64,1,180,0,the curse of the cat people
+65,1,74,0,happy campers
+66,2,302,0,philadelphia
+67,2,120,0,it happened one night
+68,1,56,0,it happened one night
+69,0,17,0,knight moves
+70,0,64,0,an american werewolf in paris
+71,1,68,0,an american werewolf in paris
+72,1,147,0,the deer hunter
+73,2,49,0,black snake moan
+74,2,80,0,godzilla
+75,0,64,0,never been kissed
+76,0,48,0,shampoo
+77,2,358,0,state and main
+78,3,196,0,"sex, lies, and videotape"
+79,0,131,0,"sex, lies, and videotape"
+80,2,169,0,"sex, lies, and videotape"
+81,2,227,0,hannibal
+82,2,72,0,book of shadows: blair witch 2
+83,0,59,0,hudson hawk
+84,0,179,0,hudson hawk
+85,3,172,0,arctic blue
+86,0,47,0,platinum blonde
+87,3,98,0,platinum blonde
+88,0,260,0,cruel intentions
+89,0,203,0,cruel intentions
+90,2,122,0,cruel intentions
+91,2,269,0,cruel intentions
+92,2,90,0,cruel intentions
+93,3,29,0,cruel intentions
+94,2,83,0,cruel intentions
+95,2,145,0,cruel intentions
+96,0,214,0,annie hall
+97,0,109,0,halloween
+98,1,328,0,the horse whisperer
+99,2,167,0,the horse whisperer
+100,0,150,0,the horse whisperer
+101,2,60,0,the horse whisperer
+102,2,262,0,the horse whisperer
+103,2,232,0,annie hall
+104,2,90,0,bottle rocket
+105,2,66,0,bottle rocket
+106,2,129,0,the man in the iron mask
+107,2,75,0,face/off
+108,2,62,0,face/off
+109,1,56,0,braveheart
+110,3,100,0,neuromancer
+111,3,57,0,neuromancer
+112,2,39,0,jurassic park
+113,2,93,0,monty python and the holy grail
+114,2,43,0,excalibur
+115,2,44,0,the man in the iron mask
+116,3,234,0,the man in the iron mask
+117,1,137,0,the man in the iron mask
+118,2,251,0,the man in the iron mask
+119,3,226,0,erik the viking
+120,1,58,0,erik the viking
+121,1,32,0,godzilla
+122,2,43,0,godzilla
+123,3,142,0,godzilla
+124,2,107,0,godzilla
+125,3,117,0,godzilla
+126,3,33,0,godzilla
+127,3,126,0,smoke
+128,3,903,1,smoke
+129,3,45,0,smoke
+130,3,52,0,smoke
+131,3,309,0,the seventh victim
+132,2,130,0,the messenger
+133,0,135,0,the messenger
+134,0,106,0,austin powers: international man of mystery
+135,2,272,0,austin powers: international man of mystery
+136,1,195,0,the limey
+137,2,212,0,to sleep with anger
+138,3,130,0,to sleep with anger
+139,1,172,0,metro
+140,2,165,0,antz
+141,3,66,0,antz
+142,3,52,0,smokey and the bandit
+143,0,57,0,smokey and the bandit
+144,2,116,0,jfk
+145,2,95,0,the curse of the cat people
+146,0,83,0,beetle juice
+147,2,132,0,pirates of the caribbean
+148,2,81,0,lost horizon
+149,1,117,0,grand hotel
+150,1,378,0,punch-drunk love
+151,2,176,0,punch-drunk love
+152,0,33,0,punch-drunk love
+153,3,638,1,punch-drunk love
+154,3,155,0,punch-drunk love
+155,0,61,0,punch-drunk love
+156,0,73,0,basquiat
+157,0,70,0,american psycho
+158,1,47,0,american psycho
+159,2,319,0,american psycho
+160,2,28,0,american psycho
+161,1,59,0,american psycho
+162,2,277,0,american psycho
+163,0,46,0,american psycho
+164,1,108,0,blade runner
+165,0,53,0,erin brockovich
+166,2,179,0,the ghost and the darkness
+167,3,278,0,jackie brown
+168,3,200,0,jackie brown
+169,2,215,0,the ghost and the darkness
+170,1,218,0,jackie brown
+171,3,116,0,the messenger
+172,2,57,0,the jacket
+173,0,50,0,the jacket
+174,2,48,0,drop dead gorgeous
+175,0,44,0,no country for old men
+176,2,126,0,the devil and daniel webster
+177,2,94,0,scream 3
+178,2,120,0,scream 3
+179,0,39,0,scream 3
+180,3,217,0,the graduate
+181,0,26,0,the graduate
+182,2,411,0,the graduate
+183,3,150,0,the graduate
+184,1,65,0,the graduate
+185,3,79,0,the graduate
+186,3,64,0,bean
+187,2,315,0,hero
+188,2,352,0,hero
+189,1,195,0,hero
+190,1,60,0,all the president's men
+191,0,73,0,all the president's men
+192,2,526,1,the hustler
+193,2,84,0,the hustler
+194,1,53,0,beetle juice
+195,1,240,0,sphere
+196,3,72,0,sphere
+197,0,101,0,sphere
+198,3,158,0,i walked with a zombie
+199,1,51,0,i walked with a zombie
+200,0,200,0,i walked with a zombie
+201,2,129,0,mulholland dr.
+202,3,22,0,mulholland dr.
+203,2,155,0,the bridges of madison county
+204,2,71,0,gods and monsters
+205,0,107,0,mulholland dr.
+206,2,20,0,mulholland dr.
+207,2,54,0,the producers
+208,0,106,0,the producers
+209,3,102,0,10 things i hate about you
+210,2,107,0,10 things i hate about you
+211,1,18,0,10 things i hate about you
+212,2,97,0,10 things i hate about you
+213,2,25,0,10 things i hate about you
+214,2,53,0,10 things i hate about you
+215,3,115,0,lake placid
+216,0,131,0,one flew over the cuckoo's nest
+217,2,95,0,basquiat
+218,0,76,0,all about eve
+219,0,101,0,sling blade
+220,0,65,0,all about eve
+221,2,543,1,all about eve
+222,2,159,0,all about eve
+223,1,242,0,all about eve
+224,2,61,0,freddy vs. jason
+225,0,31,0,slash
+226,1,89,0,48 hrs.
+227,3,80,0,scream
+228,3,180,0,scream
+229,2,33,0,scream
+230,1,120,0,midnight express
+231,3,89,0,scream
+232,3,52,0,midnight express
+233,2,101,0,the verdict
+234,3,121,0,the french connection
+235,0,41,0,house on haunted hill
+236,2,68,0,juno
+237,2,66,0,the producers
+238,1,174,0,the producers
+239,0,89,0,pleasantville
+240,2,74,0,bottle rocket
+241,2,64,0,twin peaks: fire walk with me
+242,2,237,0,made
+243,1,42,0,made
+244,0,48,0,twin peaks: fire walk with me
+245,1,124,0,made
+246,0,215,0,the grifters
+247,3,207,0,the grifters
+248,0,79,0,tomorrow never dies
+249,0,68,0,witness
+250,1,53,0,star trek: first contact
+251,1,252,0,the bourne identity
+252,2,39,0,the bourne supremacy
+253,0,43,0,my girl
+254,3,26,0,pleasantville
+255,2,147,0,very bad things
+256,1,197,0,very bad things
+257,2,75,0,very bad things
+258,1,231,0,very bad things
+259,1,136,0,the rocky horror picture show
+260,3,73,0,halloween 4: the return of michael myers
+261,2,79,0,halloween 4: the return of michael myers
+262,0,165,0,klute
+263,3,233,0,klute
+264,2,124,0,juno
+265,0,18,0,highlander
+266,1,134,0,highlander
+267,0,54,0,backdraft
+268,1,49,0,hannibal
+269,3,58,0,enemy of the state
+270,3,190,0,jaws
+271,2,74,0,jaws 2
+272,2,192,0,jaws 2
+273,1,101,0,hellboy
+274,3,35,0,hellboy
+275,1,60,0,mrs brown
+276,2,130,0,mrs brown
+277,1,157,0,mrs brown
+278,3,152,0,murderland
+279,1,137,0,his girl friday
+280,0,74,0,batman
+281,2,139,0,batman forever
+282,3,59,0,the seventh victim
+283,0,180,0,life as a house
+284,1,94,0,chill factor
+285,2,199,0,chill factor
+286,3,40,0,maniac
+287,0,116,0,the apartment
+288,0,202,0,the apartment
+289,0,343,0,the apartment
+290,1,115,0,the apartment
+291,2,72,0,the apartment
+292,0,220,0,the apartment
+293,0,271,0,the apartment
+294,0,70,0,the apartment
+295,0,147,0,the apartment
+296,2,400,0,the apartment
+297,0,43,0,wall street
+298,2,117,0,lone star
+299,0,15,0,scary movie 2
+300,1,235,0,buffy the vampire slayer
+301,2,42,0,buffy the vampire slayer
+302,3,104,0,buffy the vampire slayer
+303,3,147,0,buffy the vampire slayer
+304,0,127,0,buffy the vampire slayer
+305,0,102,0,monkeybone
+306,3,96,0,thirteen days
+307,1,41,0,out of sight
+308,2,394,0,out of sight
+309,2,45,0,panic room
+310,2,38,0,panic room
+311,2,30,0,panic room
+312,2,383,0,his girl friday
+313,1,235,0,his girl friday
+314,0,46,0,his girl friday
+315,3,431,0,his girl friday
+316,2,721,1,his girl friday
+317,2,711,1,his girl friday
+318,1,80,0,the cider house rules
+319,3,73,0,the princess bride
+320,0,91,0,the princess bride
+321,3,260,0,g.i. jane
+322,2,96,0,g.i. jane
+323,3,176,0,klute
+324,3,74,0,klute
+325,2,57,0,bound
+326,2,59,0,bound
+327,2,59,0,bound
+328,0,46,0,cellular
+329,3,1587,1,clerks.
+330,1,569,1,the anniversary party
+331,3,60,0,knight moves
+332,3,97,0,knight moves
+333,2,51,0,knight moves
+334,2,38,0,10 things i hate about you
+335,2,65,0,10 things i hate about you
+336,2,36,0,10 things i hate about you
+337,3,132,0,the cider house rules
+338,3,336,0,bringing out the dead
+339,2,63,0,the crow: salvation
+340,0,17,0,hotel rwanda
+341,3,183,0,psycho
+342,1,174,0,psycho
+343,0,53,0,the english patient
+344,0,125,0,body of evidence
+345,2,490,0,wall street
+346,2,240,0,fargo
+347,2,133,0,wall street
+348,1,60,0,starship troopers
+349,0,25,0,starship troopers
+350,0,97,0,no country for old men
+351,0,23,0,a bucket of blood
+352,2,146,0,from dusk till dawn
+353,3,78,0,starship troopers
+354,1,33,0,starship troopers
+355,3,135,0,american psycho
+356,2,80,0,the getaway
+357,2,16,0,the getaway
+358,0,18,0,the getaway
+359,0,34,0,white angel
+360,0,26,0,white angel
+361,3,133,0,white angel
+362,0,66,0,get carter
+363,2,224,0,get carter
+364,1,296,0,rush hour 2
+365,1,53,0,rush hour 2
+366,1,31,0,rush hour 2
+367,2,164,0,rush hour 2
+368,3,78,0,get carter
+369,0,29,0,mystery men
+370,1,83,0,mystery men
+371,3,75,0,neuromancer
+372,0,45,0,scream
+373,1,76,0,buffy the vampire slayer
+374,2,155,0,face/off
+375,0,115,0,face/off
+376,2,40,0,48 hrs.
+377,3,90,0,48 hrs.
+378,2,48,0,48 hrs.
+379,2,196,0,48 hrs.
+380,2,102,0,48 hrs.
+381,2,80,0,48 hrs.
+382,2,248,0,crash
+383,3,67,0,the messenger
+384,1,146,0,the messenger
+385,2,43,0,cruel intentions
+386,0,73,0,hackers
+387,3,205,0,the messenger
+388,2,68,0,the messenger
+389,2,266,0,on the waterfront
+390,2,113,0,sounder
+391,3,272,0,high fidelity
+392,0,166,0,top gun
+393,2,60,0,top gun
+394,3,160,0,nurse betty
+395,1,125,0,halloween iii: season of the witch
+396,2,606,1,peggy sue got married
+397,0,68,0,halloween iii: season of the witch
+398,3,55,0,halloween iii: season of the witch
+399,2,85,0,nurse betty
+400,1,179,0,nurse betty
+401,2,226,0,halloween iii: season of the witch
+402,0,118,0,halloween iii: season of the witch
+403,3,417,0,the hustler
+404,0,19,0,halloween iii: season of the witch
+405,0,57,0,lost in translation
+406,2,103,0,the french connection
+407,3,55,0,batman forever
+408,0,72,0,star trek v: the final frontier
+409,2,105,0,barry lyndon
+410,2,43,0,no country for old men
+411,1,155,0,the silence of the lambs
+412,1,42,0,asylum
+413,1,53,0,dead poets society
+414,1,177,0,dead poets society
+415,2,71,0,platoon
+416,2,119,0,the game
+417,0,27,0,metropolis
+418,3,210,0,sister act
+419,0,63,0,sister act
+420,2,242,0,cast away
+421,3,48,0,cast away
+422,0,489,0,good will hunting
+423,3,112,0,good will hunting
+424,0,73,0,good will hunting
+425,0,115,0,scary movie 2
+426,2,134,0,jennifer eight
+427,1,74,0,what lies beneath
+428,2,193,0,what lies beneath
+429,2,173,0,the silence of the lambs
+430,2,49,0,the silence of the lambs
+431,0,493,0,the silence of the lambs
+432,1,86,0,superman ii
+433,2,91,0,roughshod
+434,1,39,0,roughshod
+435,3,39,0,gods and monsters
+436,2,65,0,roughshod
+437,2,115,0,smokey and the bandit
+438,0,38,0,sugar & spice
+439,3,239,0,the bourne identity
+440,0,37,0,the bourne identity
+441,2,106,0,fear and loathing in las vegas
+442,1,208,0,the english patient
+443,2,49,0,love & basketball
+444,2,74,0,leviathan
+445,3,62,0,the grifters
+446,0,54,0,the sixth sense
+447,2,27,0,bachelor party
+448,3,141,0,bachelor party
+449,2,161,0,the salton sea
+450,1,275,0,amadeus
+451,0,31,0,dr. strangelove or: how i learned to stop worrying and love the bomb
+452,0,47,0,1492: conquest of paradise
+453,1,107,0,gladiator
+454,2,40,0,gladiator
+455,1,56,0,gladiator
+456,0,92,0,gladiator
+457,2,135,0,the verdict
+458,2,373,0,the verdict
+459,0,117,0,the verdict
+460,2,166,0,the game
+461,0,39,0,amadeus
+462,2,79,0,amadeus
+463,0,87,0,bound
+464,1,128,0,top gun
+465,3,163,0,barry lyndon
+466,0,187,0,barry lyndon
+467,2,92,0,american psycho
+468,2,68,0,american psycho
+469,2,192,0,men in black
+470,2,209,0,mulholland dr.
+471,0,95,0,wonder boys
+472,0,200,0,wonder boys
+473,2,82,0,being john malkovich
+474,0,65,0,being john malkovich
+475,3,159,0,being john malkovich
+476,1,363,0,being john malkovich
+477,2,115,0,the silence of the lambs
+478,0,219,0,the silence of the lambs
+479,3,181,0,manhunter
+480,1,53,0,man on fire
+481,2,45,0,frankenstein
+482,0,90,0,the man who wasn't there
+483,1,95,0,entrapment
+484,2,48,0,entrapment
+485,2,35,0,fletch
+486,2,256,0,fargo
+487,2,143,0,edtv
+488,0,290,0,"sex, lies, and videotape"
+489,0,149,0,the matrix
+490,0,46,0,the man in the iron mask
+491,2,123,0,the messenger
+492,3,85,0,meet john doe
+493,0,91,0,fear and loathing in las vegas
+494,1,134,0,little nicky
+495,0,134,0,hackers
+496,0,76,0,only you
+497,1,167,0,ghost world
+498,2,53,0,the salton sea
+499,0,38,0,the salton sea
+500,2,76,0,the salton sea
+501,3,111,0,the salton sea
+502,2,31,0,the salton sea
+503,2,183,0,the salton sea
+504,3,280,0,clerks.
+505,2,242,0,clerks.
+506,1,185,0,clerks.
+507,2,219,0,clerks.
+508,2,299,0,clerks.
+509,2,717,1,clerks.
+510,2,235,0,clerks.
+511,3,46,0,15 minutes
+512,2,68,0,jackie brown
+513,2,282,0,wall street
+514,0,66,0,frequency
+515,1,67,0,star trek: first contact
+516,1,87,0,election
+517,0,211,0,sounder
+518,2,38,0,shallow grave
+519,3,58,0,shallow grave
+520,2,51,0,an american werewolf in london
+521,2,35,0,bean
+522,2,90,0,punch-drunk love
+523,1,111,0,bean
+524,1,269,0,an american werewolf in london
+525,3,50,0,pleasantville
+526,3,81,0,punch-drunk love
+527,1,274,0,the producers
+528,1,95,0,punch-drunk love
+529,1,110,0,punch-drunk love
+530,2,82,0,nixon
+531,1,175,0,nixon
+532,2,81,0,nixon
+533,2,50,0,virtuosity
+534,2,69,0,virtuosity
+535,2,163,0,bachelor party
+536,0,46,0,bachelor party
+537,3,33,0,bachelor party
+538,0,19,0,the lost son
+539,2,79,0,the lost son
+540,2,124,0,halloween: the curse of michael myers
+541,0,166,0,g.i. jane
+542,2,100,0,nurse betty
+543,2,174,0,lone star
+544,0,147,0,beetle juice
+545,2,39,0,beetle juice
+546,2,72,0,jason x
+547,1,181,0,sunset blvd.
+548,0,58,0,transatlantic merry-go-round
+549,0,114,0,being there
+550,2,220,0,enemy of the state
+551,2,109,0,simone
+552,2,71,0,scream
+553,3,608,1,scream 3
+554,3,58,0,sugar & spice
+555,0,66,0,the horse whisperer
+556,0,73,0,high fidelity
+557,3,93,0,blow
+558,3,221,0,blow
+559,0,55,0,blow
+560,3,144,0,blow
+561,3,86,0,blow
+562,0,36,0,metropolis
+563,3,92,0,bottle rocket
+564,2,65,0,bottle rocket
+565,3,56,0,bottle rocket
+566,3,31,0,bottle rocket
+567,2,107,0,bottle rocket
+568,3,35,0,bottle rocket
+569,2,44,0,8mm
+570,2,60,0,8mm
+571,1,52,0,8mm
+572,2,137,0,bringing out the dead
+573,2,118,0,bringing out the dead
+574,0,84,0,mrs brown
+575,1,215,0,wall street
+576,3,266,0,the apartment
+577,0,93,0,the getaway
+578,2,121,0,knight moves
+579,2,67,0,knight moves
+580,0,98,0,the curse
+581,1,203,0,"sex, lies, and videotape"
+582,0,188,0,"sex, lies, and videotape"
+583,3,207,0,grand hotel
+584,3,108,0,manhunter
+585,0,55,0,manhunter
+586,2,139,0,peggy sue got married
+587,0,128,0,the sweet hereafter
+588,3,94,0,there's something about mary
+589,2,67,0,there's something about mary
+590,1,80,0,the godfather
+591,3,92,0,the godfather
+592,1,76,0,the godfather
+593,1,133,0,hero
+594,2,208,0,twin peaks: fire walk with me
+595,2,117,0,twin peaks: fire walk with me
+596,1,54,0,donnie darko
+597,1,209,0,dark star
+598,1,295,0,the thin man
+599,1,161,0,asylum
+600,1,37,0,asylum
+601,3,31,0,asylum
+602,3,52,0,asylum
+603,0,58,0,asylum
+604,2,209,0,star trek: insurrection
+605,2,57,0,manhunt
+606,2,101,0,sling blade
+607,2,128,0,sling blade
+608,2,231,0,sling blade
+609,2,111,0,sling blade
+610,1,136,0,sling blade
+611,0,132,0,hannah and her sisters
+612,1,302,0,a clockwork orange
+613,1,244,0,a clockwork orange
+614,3,134,0,the x files
+615,2,191,0,fletch
+616,0,54,0,austin powers: international man of mystery
+617,3,83,0,the jacket
+618,3,271,0,an american werewolf in london
+619,1,270,0,the silence of the lambs
+620,2,564,1,the silence of the lambs
+621,1,78,0,sleepless in seattle
+622,2,108,0,watchmen
+623,1,117,0,contact
+624,2,231,0,contact
+625,2,131,0,nothing but a man
+626,3,66,0,nothing but a man
+627,0,82,0,his girl friday
+628,2,33,0,fear and loathing in las vegas
+629,0,27,0,stalag 17
+630,0,89,0,fear and loathing in las vegas
+631,0,21,0,fear and loathing in las vegas
+632,0,69,0,body of evidence
+633,3,61,0,body of evidence
+634,2,99,0,body of evidence
+635,1,88,0,body of evidence
+636,3,56,0,body of evidence
+637,3,141,0,body of evidence
+638,3,64,0,body of evidence
+639,1,248,0,the messenger
+640,2,33,0,highlander
+641,1,52,0,smokin' aces
+642,3,119,0,hannah and her sisters
+643,1,168,0,scary movie 2
+644,2,186,0,taking sides
+645,3,87,0,the fabulous baker boys
+646,2,27,0,kalifornia
+647,0,29,0,batman
+648,3,40,0,the wedding date
+649,1,396,0,the man who wasn't there
+650,1,42,0,erin brockovich
+651,0,115,0,edtv
+652,3,50,0,ed wood
+653,1,139,0,edtv
+654,1,41,0,domino
+655,0,48,0,ed wood
+656,2,39,0,erin brockovich
+657,2,86,0,8mm
+658,2,100,0,8mm
+659,3,448,0,the hustler
+660,1,95,0,the hustler
+661,0,42,0,true believer
+662,2,95,0,sister act
+663,0,116,0,house on haunted hill
+664,2,82,0,15 minutes
+665,1,272,0,the hustler
+666,3,35,0,on the waterfront
+667,0,415,0,on the waterfront
+668,1,101,0,big fish
+669,3,81,0,big fish
+670,1,98,0,big fish
+671,1,59,0,the curse of the cat people
+672,1,209,0,pretty woman
+673,1,93,0,pretty woman
+674,2,244,0,ghostbusters ii
+675,3,129,0,a nightmare on elm street 3: dream warriors
+676,3,24,0,witness
+677,3,88,0,the graduate
+678,0,44,0,48 hrs.
+679,1,125,0,nick of time
+680,3,91,0,assassins
+681,2,53,0,assassins
+682,2,35,0,jacob's ladder
+683,2,66,0,platoon
+684,0,32,0,punch-drunk love
+685,0,132,0,frankenstein
+686,1,162,0,punch-drunk love
+687,2,223,0,punch-drunk love
+688,1,124,0,frankenstein
+689,0,31,0,jaws: the revenge
+690,3,56,0,jaws: the revenge
+691,3,67,0,seven days to live
+692,3,96,0,jaws: the revenge
+693,3,67,0,insomnia
+694,1,363,0,contact
+695,2,357,0,it happened one night
+696,3,49,0,it happened one night
+697,1,340,0,contact
+698,1,76,0,it happened one night
+699,3,124,0,hannah and her sisters
+700,1,305,0,hannah and her sisters
+701,3,53,0,hannah and her sisters
+702,3,29,0,hannah and her sisters
+703,2,47,0,the leopard man
+704,0,62,0,sweet smell of success
+705,2,148,0,15 minutes
+706,2,58,0,15 minutes
+707,2,38,0,15 minutes
+708,0,48,0,15 minutes
+709,1,61,0,citizen kane
+710,2,203,0,taking sides
+711,1,148,0,ghost world
+712,0,88,0,ghost world
+713,3,70,0,ghost world
+714,2,80,0,ghost world
+715,0,13,0,three kings
+716,0,73,0,three kings
+717,2,56,0,the crow
+718,3,203,0,erik the viking
+719,2,143,0,erik the viking
+720,3,41,0,erik the viking
+721,2,494,0,erin brockovich
+722,2,68,0,erin brockovich
+723,2,124,0,erin brockovich
+724,2,127,0,erin brockovich
+725,0,73,0,blow
+726,1,350,0,blow
+727,1,67,0,salt of the earth
+728,0,115,0,mission: impossible ii
+729,2,92,0,mission: impossible ii
+730,1,75,0,friday the 13th part viii: jason takes manhattan
+731,1,138,0,superman ii
+732,1,75,0,blast from the past
+733,2,247,0,all about eve
+734,3,57,0,blast from the past
+735,2,62,0,face/off
+736,2,111,0,all about eve
+737,3,75,0,all about eve
+738,3,317,0,all about eve
+739,3,32,0,face/off
+740,0,23,0,face/off
+741,1,145,0,all about eve
+742,1,79,0,blast from the past
+743,3,120,0,face/off
+744,1,101,0,face/off
+745,3,301,0,all about eve
+746,3,40,0,the mummy
+747,2,36,0,the mummy
+748,1,64,0,chinatown
+749,0,64,0,american psycho
+750,1,108,0,the nightmare before christmas
+751,1,43,0,only you
+752,3,32,0,only you
+753,3,26,0,strange days
+754,2,139,0,strange days
+755,0,191,0,the godfather: part ii
+756,0,93,0,on the waterfront
+757,2,125,0,on the waterfront
+758,2,109,0,lost souls
+759,3,132,0,rebel without a cause
+760,3,513,1,the limey
+761,3,235,0,the game
+762,2,84,0,the game
+763,2,189,0,shampoo
+764,0,47,0,moonstruck
+765,3,631,1,jfk
+766,3,175,0,jfk
+767,3,54,0,innerspace
+768,2,122,0,state and main
+769,2,118,0,very bad things
+770,0,88,0,very bad things
+771,0,60,0,fletch
+772,1,99,0,fletch
+773,0,137,0,tron
+774,0,38,0,tron
+775,2,156,0,an officer and a gentleman
+776,0,101,0,an officer and a gentleman
+777,3,179,0,out of sight
+778,2,94,0,an officer and a gentleman
+779,3,135,0,an officer and a gentleman
+780,0,23,0,out of sight
+781,1,86,0,out of sight
+782,2,94,0,mumford
+783,3,87,0,the adventures of ford fairlane
+784,1,50,0,the adventures of ford fairlane
+785,2,127,0,the adventures of ford fairlane
+786,0,59,0,antz
+787,2,206,0,"crouching tiger, hidden dragon"
+788,2,59,0,the apartment
+789,1,31,0,the bridges of madison county
+790,1,125,0,the bridges of madison county
+791,2,420,0,the bridges of madison county
+792,0,24,0,the bridges of madison county
+793,2,43,0,american outlaws
+794,2,153,0,the fabulous baker boys
+795,0,89,0,the fabulous baker boys
+796,3,30,0,the fabulous baker boys
+797,1,107,0,bringing out the dead
+798,3,199,0,the fabulous baker boys
+799,3,156,0,the fabulous baker boys
+800,1,366,0,frequency
+801,0,78,0,bringing out the dead
+802,2,57,0,the rocky horror picture show
+803,0,187,0,sling blade
+804,2,32,0,bringing out the dead
+805,2,125,0,murderland
+806,1,135,0,young frankenstein
+807,2,77,0,young frankenstein
+808,2,61,0,young frankenstein
+809,3,183,0,hannah and her sisters
+810,0,54,0,hannah and her sisters
+811,1,72,0,hannah and her sisters
+812,0,92,0,the curse
+813,0,34,0,the curse
+814,2,217,0,the curse
+815,1,62,0,the curse
+816,2,60,0,the curse
+817,0,231,0,the curse
+818,0,79,0,pitch black
+819,0,41,0,the crow
+820,0,28,0,top gun
+821,2,171,0,cliffhanger
+822,0,69,0,cliffhanger
+823,1,198,0,human nature
+824,0,70,0,the leopard man
+825,2,90,0,demolition man
+826,1,45,0,star trek: insurrection
+827,1,225,0,the verdict
+828,2,93,0,the verdict
+829,1,114,0,48 hrs.
+830,0,16,0,48 hrs.
+831,1,25,0,lake placid
+832,2,33,0,antitrust
+833,0,216,0,day of the dead
+834,2,86,0,day of the dead
+835,0,159,0,trouble in paradise
+836,2,178,0,trouble in paradise
+837,0,35,0,hudson hawk
+838,3,535,1,wall street
+839,1,348,0,wall street
+840,1,306,0,wall street
+841,1,51,0,nick of time
+842,3,107,0,nick of time
+843,0,43,0,nick of time
+844,1,62,0,hotel rwanda
+845,2,98,0,hotel rwanda
+846,3,446,0,dr. strangelove or: how i learned to stop worrying and love the bomb
+847,2,473,0,dr. strangelove or: how i learned to stop worrying and love the bomb
+848,3,43,0,nurse betty
+849,1,319,0,nurse betty
+850,2,124,0,nurse betty
+851,0,89,0,shampoo
+852,1,299,0,erin brockovich
+853,0,26,0,blow
+854,1,111,0,shampoo
+855,2,43,0,life as a house
+856,0,26,0,life as a house
+857,1,51,0,blow
+858,0,40,0,back to the future
+859,1,180,0,blow
+860,0,142,0,shampoo
+861,3,174,0,lost horizon
+862,3,95,0,erin brockovich
+863,3,95,0,life as a house
+864,2,45,0,life as a house
+865,2,147,0,shampoo
+866,1,102,0,erin brockovich
+867,0,40,0,the bourne identity
+868,3,104,0,true lies
+869,1,82,0,true lies
+870,2,96,0,solaris
+871,2,433,0,xxx
+872,1,100,0,xxx
+873,2,131,0,to sleep with anger
+874,2,134,0,the messenger
+875,0,54,0,the messenger
+876,3,72,0,fletch
+877,2,159,0,sunset blvd.
+878,1,99,0,sunset blvd.
+879,1,147,0,sunset blvd.
+880,0,73,0,sunset blvd.
+881,0,56,0,entrapment
+882,2,23,0,entrapment
+883,0,216,0,miami vice
+884,2,60,0,basquiat
+885,3,70,0,the anniversary party
+886,0,40,0,the anniversary party
+887,0,117,0,halloween iii: season of the witch
+888,3,46,0,the game
+889,2,37,0,chinatown
+890,1,129,0,chinatown
+891,1,66,0,chinatown
+892,0,229,0,chinatown
+893,2,56,0,schindler's list
+894,2,221,0,the sting
+895,3,55,0,fear and loathing in las vegas
+896,2,362,0,u-turn
+897,1,115,0,u-turn
+898,0,28,0,u-turn
+899,1,100,0,the horse whisperer
+900,0,113,0,manhunter
+901,2,104,0,wonder boys
+902,2,131,0,"sex, lies, and videotape"
+903,0,282,0,manhunter
+904,2,186,0,"sex, lies, and videotape"
+905,1,104,0,manhunter
+906,2,266,0,"sex, lies, and videotape"
+907,0,74,0,"sex, lies, and videotape"
+908,2,84,0,hope and glory
+909,0,50,0,jurassic park
+910,0,81,0,jurassic park iii
+911,0,47,0,cruel intentions
+912,0,58,0,cruel intentions
+913,3,84,0,cruel intentions
+914,3,247,0,the seventh victim
+915,3,52,0,the seventh victim
+916,0,211,0,duck soup
+917,1,357,0,grand hotel
+918,1,530,1,grand hotel
+919,2,39,0,excalibur
+920,1,120,0,the thin man
+921,2,70,0,dune
+922,1,150,0,never been kissed
+923,1,41,0,metropolis
+924,2,116,0,george washington
+925,1,178,0,the lost world: jurassic park
+926,2,112,0,48 hrs.
+927,2,218,0,star wars: the empire strikes back
+928,3,42,0,star wars: the empire strikes back
+929,3,92,0,antz
+930,1,272,0,simone
+931,3,103,0,gods and monsters
+932,1,238,0,wonder boys
+933,2,142,0,nixon
+934,0,86,0,nixon
+935,2,97,0,basic
+936,2,48,0,basic
+937,0,31,0,basic
+938,2,46,0,basic
+939,2,44,0,basic
+940,0,192,0,"happy birthday, wanda june"
+941,2,49,0,"happy birthday, wanda june"
+942,2,443,0,"happy birthday, wanda june"
+943,1,265,0,"happy birthday, wanda june"
+944,3,382,0,harold and maude
+945,1,637,1,"happy birthday, wanda june"
+946,1,163,0,"happy birthday, wanda june"
+947,0,256,0,"happy birthday, wanda june"
+948,2,648,1,"happy birthday, wanda june"
+949,3,80,0,stalag 17
+950,0,70,0,to sleep with anger
+951,3,116,0,dumb and dumberer: when harry met lloyd
+952,3,110,0,his girl friday
+953,2,56,0,his girl friday
+954,2,124,0,hudson hawk
+955,1,212,0,hudson hawk
+956,2,81,0,hudson hawk
+957,2,239,0,hudson hawk
+958,0,247,0,last of the mohicans
+959,2,194,0,the ghost and the darkness
+960,1,72,0,there's something about mary
+961,2,108,0,there's something about mary
+962,2,74,0,rko 281
+963,2,15,0,book of shadows: blair witch 2
+964,3,25,0,book of shadows: blair witch 2
+965,2,22,0,new nightmare
+966,0,111,0,blast from the past
+967,0,114,0,roughshod
+968,2,38,0,true lies
+969,0,147,0,true lies
+970,0,36,0,true lies
+971,2,68,0,erik the viking
+972,3,232,0,the pianist
+973,2,188,0,nixon
+974,0,208,0,goodfellas
+975,0,66,0,enemy of the state
+976,3,73,0,hider in the house
+977,1,618,1,his girl friday
+978,2,210,0,his girl friday
+979,2,110,0,i walked with a zombie
+980,0,23,0,asylum
+981,0,31,0,asylum
+982,0,38,0,badlands
+983,0,49,0,hannah and her sisters
+984,3,270,0,hannah and her sisters
+985,2,44,0,badlands
+986,0,137,0,hannah and her sisters
+987,3,115,0,hannah and her sisters
+988,3,136,0,the cider house rules
+989,1,124,0,15 minutes
+990,1,82,0,the sting
+991,2,77,0,the sting
+992,2,205,0,the sting
+993,0,24,0,snow falling on cedars
+994,2,121,0,made
+995,2,89,0,hostage
+996,3,35,0,the princess bride
+997,2,64,0,sweet smell of success
+998,2,209,0,sweet smell of success
+999,2,120,0,sweet smell of success
+1000,1,128,0,sweet smell of success
+1001,2,131,0,wild things
+1002,0,60,0,wild things
+1003,0,190,0,sleepy hollow
+1004,1,100,0,bachelor party
+1005,2,110,0,indiana jones and the last crusade
+1006,0,64,0,the truman show
+1007,3,51,0,the bourne supremacy
+1008,0,45,0,drop dead gorgeous
+1009,1,288,0,taxi driver
+1010,0,114,0,taxi driver
+1011,0,88,0,1492: conquest of paradise
+1012,0,20,0,1492: conquest of paradise
+1013,0,276,0,miami vice
+1014,1,121,0,star trek v: the final frontier
+1015,1,86,0,thelma & louise
+1016,1,169,0,the devil and daniel webster
+1017,0,74,0,the devil and daniel webster
+1018,1,89,0,fight club
+1019,3,115,0,fight club
+1020,1,293,0,fight club
+1021,2,120,0,fight club
+1022,2,53,0,fight club
+1023,1,111,0,fight club
+1024,3,92,0,fight club
+1025,2,70,0,fight club
+1026,0,32,0,the shining
+1027,2,243,0,an american werewolf in london
+1028,3,33,0,croupier
+1029,1,38,0,croupier
+1030,2,31,0,pirates of the caribbean
+1031,3,249,0,an american werewolf in london
+1032,3,490,0,brazil
+1033,0,60,0,croupier
+1034,3,133,0,an american werewolf in london
+1035,0,132,0,the fabulous baker boys
+1036,3,218,0,lake placid
+1037,2,113,0,jaws 2
+1038,2,178,0,jackie brown
+1039,0,39,0,shampoo
+1040,0,206,0,jackie brown
+1041,0,115,0,jacob's ladder
+1042,2,177,0,from dusk till dawn
+1043,2,100,0,from dusk till dawn
+1044,2,108,0,from dusk till dawn
+1045,0,22,0,jacob's ladder
+1046,2,22,0,jacob's ladder
+1047,3,70,0,jacob's ladder
+1048,2,200,0,jacob's ladder
+1049,3,129,0,twin peaks: fire walk with me
+1050,1,39,0,the seventh victim
+1051,3,155,0,three kings
+1052,3,517,1,u-turn
+1053,2,39,0,u-turn
+1054,2,78,0,jaws: the revenge
+1055,1,470,0,hardcore
+1056,1,114,0,hardcore
+1057,2,75,0,hardcore
+1058,1,207,0,hardcore
+1059,1,90,0,wonder boys
+1060,0,192,0,wonder boys
+1061,2,46,0,twin peaks: fire walk with me
+1062,2,262,0,spider-man
+1063,0,33,0,a walk to remember
+1064,3,59,0,a walk to remember
+1065,0,28,0,a walk to remember
+1066,3,57,0,the english patient
+1067,1,173,0,beetle juice
+1068,2,42,0,shock treatment
+1069,1,147,0,the rocky horror picture show
+1070,3,166,0,the rocky horror picture show
+1071,1,313,0,beloved
+1072,1,178,0,ghostbusters ii
+1073,0,74,0,galaxy quest
+1074,1,49,0,the adventures of ford fairlane
+1075,2,308,0,jfk
+1076,0,269,0,jfk
+1077,2,186,0,the messenger
+1078,2,53,0,american psycho
+1079,0,193,0,edtv
+1080,2,86,0,the messenger
+1081,2,227,0,the messenger
+1082,3,111,0,rear window
+1083,2,126,0,rear window
+1084,3,70,0,the wedding date
+1085,3,25,0,buffy the vampire slayer
+1086,2,314,0,twelve monkeys
+1087,3,64,0,even cowgirls get the blues
+1088,2,42,0,"crouching tiger, hidden dragon"
+1089,0,63,0,"crouching tiger, hidden dragon"
+1090,2,237,0,"crouching tiger, hidden dragon"
+1091,1,51,0,the curse
+1092,3,204,0,the curse
+1093,1,126,0,the curse
+1094,3,268,0,the curse
+1095,2,120,0,the curse
+1096,2,246,0,backdraft
+1097,1,116,0,pleasantville
+1098,1,46,0,starman
+1099,2,153,0,starman
+1100,3,83,0,starman
+1101,2,48,0,mimic
+1102,0,104,0,the ploughman's lunch
+1103,2,52,0,some like it hot
+1104,3,76,0,conspiracy theory
+1105,2,316,0,some like it hot
+1106,0,123,0,some like it hot
+1107,0,98,0,some like it hot
+1108,1,80,0,jerry maguire
+1109,0,38,0,conspiracy theory
+1110,1,90,0,some like it hot
+1111,3,435,0,fargo
+1112,2,119,0,american outlaws
+1113,3,197,0,american outlaws
+1114,2,17,0,american outlaws
+1115,2,147,0,american pie
+1116,1,85,0,logan's run
+1117,0,17,0,dumb and dumberer: when harry met lloyd
+1118,3,623,1,cliffhanger
+1119,1,186,0,jacob's ladder
+1120,1,63,0,jacob's ladder
+1121,2,72,0,shampoo
+1122,2,28,0,shampoo
+1123,0,178,0,american pie
+1124,3,36,0,rebel without a cause
+1125,2,386,0,jfk
+1126,1,186,0,election
+1127,1,116,0,rebel without a cause
+1128,0,166,0,jfk
+1129,0,19,0,american pie
+1130,3,50,0,rebel without a cause
+1131,2,369,0,election
+1132,2,84,0,thelma & louise
+1133,0,68,0,body of evidence
+1134,1,109,0,what lies beneath
+1135,1,51,0,innerspace
+1136,0,124,0,innerspace
+1137,0,29,0,innerspace
+1138,2,61,0,innerspace
+1139,3,66,0,innerspace
+1140,2,114,0,reservoir dogs
+1141,0,104,0,some like it hot
+1142,0,53,0,some like it hot
+1143,0,57,0,reservoir dogs
+1144,0,188,0,the anniversary party
+1145,3,88,0,reservoir dogs
+1146,3,398,0,some like it hot
+1147,2,33,0,the anniversary party
+1148,0,103,0,philadelphia
+1149,2,90,0,hackers
+1150,3,309,0,murderland
+1151,1,421,0,murderland
+1152,0,22,0,the night of the hunter
+1153,2,84,0,the night of the hunter
+1154,0,95,0,new nightmare
+1155,3,72,0,u-turn
+1156,2,414,0,u-turn
+1157,1,41,0,u-turn
+1158,2,286,0,u-turn
+1159,2,483,0,u-turn
+1160,2,137,0,u-turn
+1161,2,223,0,u-turn
+1162,2,19,0,u-turn
+1163,1,66,0,halloween h20: 20 years later
+1164,3,103,0,frequency
+1165,2,448,0,"sex, lies, and videotape"
+1166,0,29,0,frequency
+1167,2,228,0,halloween iii: season of the witch
+1168,2,127,0,on the waterfront
+1169,0,146,0,starship troopers
+1170,2,95,0,starship troopers
+1171,2,105,0,pitch black
+1172,2,83,0,pitch black
+1173,1,81,0,nothing but a man
+1174,3,185,0,jfk
+1175,3,96,0,sleepless in seattle
+1176,3,85,0,maniac
+1177,1,35,0,15 minutes
+1178,2,89,0,15 minutes
+1179,1,376,0,15 minutes
+1180,2,96,0,amadeus
+1181,0,59,0,big fish
+1182,0,58,0,ghost world
+1183,2,90,0,asylum
+1184,3,137,0,never been kissed
+1185,0,71,0,never been kissed
+1186,1,224,0,never been kissed
+1187,0,45,0,never been kissed
+1188,3,133,0,nothing but a man
+1189,2,117,0,nothing but a man
+1190,0,78,0,contact
+1191,1,208,0,contact
+1192,3,89,0,the seventh victim
+1193,0,76,0,the seventh victim
+1194,2,171,0,the verdict
+1195,1,59,0,vertigo
+1196,1,85,0,vertigo
+1197,1,86,0,vertigo
+1198,3,81,0,vertigo
+1199,1,15,0,my best friend's wedding
+1200,3,87,0,my best friend's wedding
+1201,1,204,0,hider in the house
+1202,2,55,0,monkeybone
+1203,0,22,0,hider in the house
+1204,2,139,0,heavenly creatures
+1205,1,55,0,shallow grave
+1206,2,341,0,panic room
+1207,3,46,0,juno
+1208,3,66,0,frankenstein
+1209,1,194,0,the grifters
+1210,2,59,0,citizen kane
+1211,2,16,0,citizen kane
+1212,0,53,0,citizen kane
+1213,0,74,0,citizen kane
+1214,1,90,0,citizen kane
+1215,2,81,0,citizen kane
+1216,2,405,0,out of sight
+1217,2,109,0,out of sight
+1218,1,49,0,out of sight
+1219,1,295,0,out of sight
+1220,2,177,0,out of sight
+1221,0,251,0,out of sight
+1222,0,59,0,out of sight
+1223,2,121,0,sling blade
+1224,0,138,0,sling blade
+1225,3,68,0,10 things i hate about you
+1226,3,84,0,10 things i hate about you
+1227,0,93,0,10 things i hate about you
+1228,2,107,0,the wedding date
+1229,2,83,0,the wedding date
+1230,3,19,0,hackers
+1231,2,43,0,only you
+1232,2,86,0,only you
+1233,3,147,0,cruel intentions
+1234,2,192,0,cruel intentions
+1235,1,132,0,cruel intentions
+1236,1,109,0,cruel intentions
+1237,2,46,0,cruel intentions
+1238,0,63,0,cruel intentions
+1239,2,134,0,cruel intentions
+1240,0,98,0,cruel intentions
+1241,0,93,0,cruel intentions
+1242,2,111,0,cruel intentions
+1243,1,90,0,ed wood
+1244,1,56,0,knight moves
+1245,2,103,0,knight moves
+1246,0,34,0,metropolis
+1247,2,76,0,asylum
+1248,3,41,0,asylum
+1249,2,133,0,men in black
+1250,1,386,0,the godfather: part ii
+1251,0,120,0,the usual suspects
+1252,0,19,0,slash
+1253,2,77,0,halloween 4: the return of michael myers
+1254,3,47,0,wild things
+1255,0,189,0,wild things
+1256,1,188,0,solaris
+1257,2,145,0,solaris
+1258,1,41,0,solaris
+1259,2,76,0,basic
+1260,3,229,0,nashville
+1261,3,126,0,halloween h20: 20 years later
+1262,0,37,0,hostage
+1263,0,21,0,american pie
+1264,3,86,0,american pie
+1265,0,86,0,star trek: the wrath of khan
+1266,0,40,0,star trek: the wrath of khan
+1267,2,218,0,star trek: the wrath of khan
+1268,1,460,0,the leopard man
+1269,0,83,0,erik the viking
+1270,2,62,0,being there
+1271,0,122,0,star trek v: the final frontier
+1272,0,140,0,star trek iv: the voyage home
+1273,3,65,0,star trek v: the final frontier
+1274,0,25,0,the apartment
+1275,2,47,0,hellbound: hellraiser ii
+1276,1,133,0,nixon
+1277,0,118,0,nixon
+1278,0,119,0,red white black & blue
+1279,0,151,0,red white black & blue
+1280,2,106,0,red white black & blue
+1281,1,259,0,klute
+1282,2,88,0,dead poets society
+1283,0,69,0,batman
+1284,0,42,0,the usual suspects
+1285,2,152,0,suspect zero
+1286,3,186,0,suspect zero
+1287,0,74,0,ninotchka
+1288,2,50,0,the fifth element
+1289,2,41,0,the fifth element
+1290,2,45,0,the fifth element
+1291,2,51,0,the fifth element
+1292,2,23,0,the fifth element
+1293,2,118,0,metro
+1294,0,56,0,metro
+1295,3,90,0,metro
+1296,0,165,0,the silence of the lambs
+1297,3,72,0,hannibal
+1298,1,175,0,blow
+1299,2,85,0,pretty woman
+1300,0,91,0,the usual suspects
+1301,3,34,0,the usual suspects
+1302,2,256,0,the usual suspects
+1303,3,153,0,suspect zero
+1304,1,39,0,smokey and the bandit
+1305,1,207,0,enemy of the state
+1306,0,75,0,sleepy hollow
+1307,0,113,0,lost horizon
+1308,0,38,0,good will hunting
+1309,2,61,0,star wars: the empire strikes back
+1310,2,96,0,a walk to remember
+1311,1,22,0,a walk to remember
+1312,0,95,0,hellraiser: hellseeker
+1313,1,115,0,affliction
+1314,3,127,0,affliction
+1315,3,91,0,affliction
+1316,0,17,0,jaws 2
+1317,1,195,0,casablanca
+1318,0,95,0,punch-drunk love
+1319,3,167,0,high fidelity
+1320,0,52,0,high fidelity
+1321,2,93,0,jerry maguire
+1322,2,118,0,game 6
+1323,3,28,0,game 6
+1324,3,84,0,game 6
+1325,0,73,0,watchmen
+1326,1,155,0,watchmen
+1327,2,120,0,sister act
+1328,3,153,0,black snake moan
+1329,2,111,0,black snake moan
+1330,0,106,0,hannibal
+1331,2,428,0,manhunter
+1332,3,45,0,an american werewolf in paris
+1333,0,43,0,hannah and her sisters
+1334,1,89,0,nothing but a man
+1335,2,232,0,rush hour 2
+1336,3,64,0,citizen kane
+1337,0,40,0,twin peaks: fire walk with me
+1338,3,117,0,punch-drunk love
+1339,3,43,0,strange days
+1340,2,161,0,strange days
+1341,0,132,0,strange days
+1342,0,75,0,strange days
+1343,0,45,0,cellular
+1344,2,72,0,ninotchka
+1345,3,207,0,ninotchka
+1346,2,315,0,ninotchka
+1347,3,23,0,lon
+1348,3,456,0,ninotchka
+1349,2,94,0,memento
+1350,0,72,0,amadeus
+1351,2,270,0,platoon
+1352,3,141,0,shampoo
+1353,2,66,0,crazy love
+1354,3,231,0,human nature
+1355,1,324,0,human nature
+1356,2,134,0,human nature
+1357,0,191,0,psycho
+1358,0,46,0,human nature
+1359,3,120,0,the grifters
+1360,3,210,0,to sleep with anger
+1361,2,236,0,invaders from mars
+1362,0,76,0,the deer hunter
+1363,0,165,0,halloween 4: the return of michael myers
+1364,3,72,0,halloween
+1365,3,53,0,election
+1366,2,160,0,drop dead gorgeous
+1367,0,62,0,antitrust
+1368,2,215,0,rear window
+1369,1,183,0,very bad things
+1370,2,199,0,very bad things
+1371,3,130,0,conspiracy theory
+1372,0,269,0,conspiracy theory
+1373,2,187,0,dumb and dumberer: when harry met lloyd
+1374,3,108,0,dark angel
+1375,1,124,0,logan's run
+1376,2,78,0,logan's run
+1377,2,140,0,logan's run
+1378,2,39,0,logan's run
+1379,1,93,0,logan's run
+1380,1,157,0,logan's run
+1381,1,21,0,logan's run
+1382,2,57,0,the lost son
+1383,2,278,0,the lost son
+1384,3,196,0,the lost son
+1385,0,120,0,the lost son
+1386,3,593,1,the lost son
+1387,2,404,0,the lost son
+1388,2,363,0,chill factor
+1389,3,61,0,8mm
+1390,0,27,0,the jacket
+1391,2,94,0,moonstruck
+1392,0,182,0,moonstruck
+1393,1,352,0,moonstruck
+1394,3,54,0,transatlantic merry-go-round
+1395,2,18,0,buffy the vampire slayer
+1396,2,278,0,being john malkovich
+1397,1,151,0,being john malkovich
+1398,0,47,0,a bucket of blood
+1399,0,154,0,rko 281
+1400,0,78,0,the man in the iron mask
+1401,2,290,0,the man in the iron mask
+1402,3,153,0,the man in the iron mask
+1403,2,313,0,jackie brown
+1404,2,144,0,thelma & louise
+1405,3,93,0,thelma & louise
+1406,2,152,0,suspect zero
+1407,0,20,0,suspect zero
+1408,3,180,0,suspect zero
+1409,0,163,0,suspect zero
+1410,2,48,0,conspiracy theory
+1411,2,82,0,bad lieutenant
+1412,2,114,0,bad lieutenant
+1413,2,87,0,dr. strangelove or: how i learned to stop worrying and love the bomb
+1414,2,281,0,gladiator
+1415,2,63,0,gladiator
+1416,2,95,0,godzilla
+1417,3,113,0,sugar & spice
+1418,3,133,0,the lost boys
+1419,3,52,0,thx 1138
+1420,3,56,0,thx 1138
+1421,3,25,0,thx 1138
+1422,0,33,0,the haunting
+1423,3,69,0,star wars: episode vi - return of the jedi
+1424,1,221,0,cool hand luke
+1425,1,58,0,cool hand luke
+1426,0,81,0,cool hand luke
+1427,0,68,0,star wars: episode vi - return of the jedi
+1428,0,210,0,wild at heart
+1429,1,347,0,wild at heart
+1430,3,63,0,wild at heart
+1431,2,67,0,wild at heart
+1432,3,105,0,beetle juice
+1433,2,177,0,nurse betty
+1434,3,200,0,an officer and a gentleman
+1435,0,125,0,an officer and a gentleman
+1436,1,507,0,the grapes of wrath
+1437,2,92,0,shock treatment
+1438,0,188,0,shock treatment
+1439,1,132,0,the anniversary party
+1440,2,29,0,juno
+1441,2,19,0,entrapment
+1442,0,84,0,slash
+1443,0,77,0,entrapment
+1444,1,47,0,hope and glory
+1445,3,50,0,hope and glory
+1446,0,45,0,strange days
+1447,0,124,0,strange days
+1448,0,103,0,the thing
+1449,0,41,0,vertigo
+1450,3,51,0,american psycho
+1451,2,100,0,dr. strangelove or: how i learned to stop worrying and love the bomb
+1452,3,25,0,the sixth sense
+1453,3,191,0,the lost world: jurassic park
+1454,2,88,0,cellular
+1455,2,261,0,being john malkovich
+1456,2,60,0,being john malkovich
+1457,3,66,0,being john malkovich
+1458,0,92,0,being john malkovich
+1459,0,63,0,the princess bride
+1460,2,134,0,the princess bride
+1461,2,34,0,the princess bride
+1462,2,50,0,the princess bride
+1463,0,157,0,the deer hunter
+1464,1,125,0,the messenger
+1465,3,84,0,the messenger
+1466,3,105,0,the messenger
+1467,2,70,0,the messenger
+1468,1,185,0,the messenger
+1469,0,111,0,vertigo
+1470,2,79,0,nixon
+1471,2,52,0,highlander
+1472,2,51,0,an american werewolf in paris
+1473,3,112,0,bringing out the dead
+1474,3,63,0,pleasantville
+1475,1,92,0,fargo
+1476,3,216,0,affliction
+1477,2,278,0,all about eve
+1478,0,65,0,all about eve
+1479,3,337,0,all about eve
+1480,0,38,0,all about eve
+1481,0,150,0,all about eve
+1482,0,423,0,lost horizon
+1483,2,346,0,the bourne identity
+1484,1,96,0,wild at heart
+1485,1,192,0,trouble in paradise
+1486,1,85,0,croupier
+1487,3,44,0,croupier
+1488,1,253,0,juno
+1489,3,138,0,juno
+1490,1,182,0,the curse
+1491,2,222,0,fight club
+1492,0,104,0,the truman show
+1493,2,26,0,the haunting
+1494,0,131,0,sling blade
+1495,2,331,0,out of sight
+1496,1,131,0,leviathan
+1497,1,63,0,grosse pointe blank
+1498,2,91,0,seven days to live
+1499,1,78,0,the lost son
+1500,0,54,0,state and main
+1501,3,95,0,state and main
+1502,1,158,0,back to the future
+1503,1,218,0,marty
+1504,3,52,0,marty
+1505,2,400,0,marty
+1506,1,123,0,back to the future
+1507,1,279,0,back to the future
+1508,2,185,0,marty
+1509,0,116,0,wall street
+1510,0,58,0,serial mom
+1511,1,50,0,sister act
+1512,1,22,0,sweet smell of success
+1513,0,64,0,the seventh victim
+1514,3,83,0,there's something about mary
+1515,3,63,0,the seventh victim
+1516,2,62,0,roughshod
+1517,3,162,0,intolerable cruelty
+1518,2,21,0,chill factor
+1519,0,21,0,chill factor
+1520,1,366,0,chill factor
+1521,2,278,0,hardcore
+1522,3,218,0,hardcore
+1523,1,120,0,galaxy quest
+1524,2,78,0,jerry maguire
+1525,1,250,0,harold and maude
+1526,0,27,0,house of the damned
+1527,0,26,0,labor of love
+1528,0,58,0,labor of love
+1529,0,53,0,out of sight
+1530,3,126,0,top gun
+1531,3,150,0,top gun
+1532,0,94,0,top gun
+1533,2,75,0,simone
+1534,3,255,0,simone
+1535,3,40,0,dark angel
+1536,2,109,0,dark angel
+1537,2,187,0,dark angel
+1538,2,104,0,dark angel
+1539,2,316,0,dark angel
+1540,0,162,0,dark angel
+1541,0,36,0,strange days
+1542,2,654,1,made
+1543,0,154,0,made
+1544,1,175,0,the lost boys
+1545,3,47,0,jackie brown
+1546,2,114,0,being john malkovich
+1547,0,81,0,lost souls
+1548,0,110,0,lost souls
+1549,1,32,0,lost souls
+1550,2,160,0,his girl friday
+1551,3,63,0,his girl friday
+1552,3,150,0,his girl friday
+1553,0,34,0,metro
+1554,0,41,0,metro
+1555,0,55,0,mission: impossible ii
+1556,2,478,0,mission: impossible ii
+1557,0,60,0,friday the 13th part viii: jason takes manhattan
+1558,2,42,0,friday the 13th part viii: jason takes manhattan
+1559,1,115,0,transatlantic merry-go-round
+1560,0,153,0,transatlantic merry-go-round
+1561,2,200,0,one flew over the cuckoo's nest
+1562,2,111,0,one flew over the cuckoo's nest
+1563,0,64,0,one flew over the cuckoo's nest
+1564,1,242,0,tron
+1565,0,115,0,tron
+1566,2,273,0,affliction
+1567,0,50,0,the magic toyshop
+1568,2,259,0,the birds
+1569,0,37,0,jackie brown
+1570,0,68,0,ghost world
+1571,0,116,0,lone star
+1572,2,102,0,the deer hunter
+1573,1,120,0,the deer hunter
+1574,3,36,0,buffy the vampire slayer
+1575,2,45,0,the truman show
+1576,1,115,0,the truman show
+1577,3,85,0,smokin' aces
+1578,1,53,0,arctic blue
+1579,0,164,0,barry lyndon
+1580,3,80,0,crazy love
+1581,0,46,0,crazy love
+1582,3,43,0,crazy love
+1583,0,45,0,crazy love
+1584,3,78,0,crazy love
+1585,3,321,0,the godfather: part ii
+1586,0,113,0,the bridges of madison county
+1587,3,157,0,jacob's ladder
+1588,3,63,0,my best friend's wedding
+1589,1,488,0,the godfather: part ii
+1590,3,408,0,the godfather: part ii
+1591,1,80,0,the lost boys
+1592,0,189,0,hannah and her sisters
+1593,2,41,0,natural born killers
+1594,2,30,0,white angel
+1595,0,38,0,someone to watch over me
+1596,0,105,0,ronin
+1597,2,178,0,intolerable cruelty
+1598,3,150,0,intolerable cruelty
+1599,0,57,0,event horizon
+1600,0,31,0,antitrust
+1601,0,57,0,antitrust
+1602,0,26,0,antitrust
+1603,3,53,0,15 minutes
+1604,2,89,0,the thin man
+1605,2,87,0,the thin man
+1606,1,74,0,blow
+1607,0,52,0,serial mom
+1608,2,473,0,the birds
+1609,1,78,0,halloween h20: 20 years later
+1610,2,97,0,manhunter
+1611,3,83,0,serial mom
+1612,2,25,0,serial mom
+1613,0,40,0,love & basketball
+1614,2,152,0,love & basketball
+1615,3,143,0,the anniversary party
+1616,2,360,0,the anniversary party
+1617,2,107,0,do the right thing
+1618,2,52,0,rebel without a cause
+1619,2,376,0,highlander
+1620,2,51,0,good will hunting
+1621,1,103,0,the matrix
+1622,1,114,0,the matrix
+1623,3,110,0,the matrix
+1624,1,86,0,the matrix
+1625,1,126,0,glengarry glen ross
+1626,3,225,0,glengarry glen ross
+1627,0,118,0,glengarry glen ross
+1628,1,53,0,brazil
+1629,2,34,0,1492: conquest of paradise
+1630,0,39,0,amadeus
+1631,3,106,0,amadeus
+1632,0,265,0,amadeus
+1633,3,206,0,amadeus
+1634,0,71,0,amadeus
+1635,1,327,0,a clockwork orange
+1636,2,92,0,the graduate
+1637,0,38,0,the silence of the lambs
+1638,0,37,0,pleasantville
+1639,2,135,0,hostage
+1640,2,349,0,peggy sue got married
+1641,2,40,0,a walk to remember
+1642,2,67,0,south park: bigger longer & uncut
+1643,1,81,0,dead poets society
+1644,1,109,0,the graduate
+1645,0,61,0,the graduate
+1646,2,46,0,the cider house rules
+1647,0,48,0,the cider house rules
+1648,3,39,0,nick of time
+1649,0,28,0,nick of time
+1650,1,112,0,bachelor party
+1651,1,116,0,reservoir dogs
+1652,0,73,0,reservoir dogs
+1653,3,124,0,8mm
+1654,0,60,0,the graduate
+1655,2,50,0,cruel intentions
+1656,2,112,0,harold and maude
+1657,3,172,0,the seventh victim
+1658,1,63,0,the curse of the cat people
+1659,1,54,0,peggy sue got married
+1660,1,70,0,crazy love
+1661,3,81,0,marty
+1662,0,187,0,i walked with a zombie
+1663,2,151,0,the seventh victim
+1664,2,51,0,the seventh victim
+1665,0,32,0,the graduate
+1666,1,51,0,the graduate
+1667,3,76,0,the graduate
+1668,1,89,0,the graduate
+1669,0,36,0,the graduate
+1670,2,114,0,duck soup
+1671,0,61,0,duck soup
+1672,0,83,0,duck soup
+1673,3,283,0,donnie darko
+1674,2,55,0,dumb and dumberer: when harry met lloyd
+1675,2,45,0,15 minutes
+1676,1,310,0,the x files
+1677,2,79,0,the x files
+1678,0,61,0,deep rising
+1679,2,200,0,pirates of the caribbean
+1680,1,42,0,mumford
+1681,1,140,0,the fifth element
+1682,2,43,0,his girl friday
+1683,2,177,0,the grifters
+1684,1,73,0,a nightmare on elm street 3: dream warriors
+1685,0,201,0,a nightmare on elm street 3: dream warriors
+1686,3,30,0,memento
+1687,2,197,0,human nature
+1688,1,141,0,human nature
+1689,3,413,0,human nature
+1690,0,68,0,arctic blue
+1691,1,90,0,arctic blue
+1692,2,103,0,hider in the house
+1693,0,33,0,dead poets society
+1694,2,22,0,dead poets society
+1695,3,121,0,dead poets society
+1696,2,41,0,the haunting
+1697,2,43,0,the haunting
+1698,0,85,0,snow falling on cedars
+1699,2,111,0,the godfather: part ii
+1700,1,111,0,mumford
+1701,3,570,1,barry lyndon
+1702,3,44,0,the game
+1703,2,180,0,the game
+1704,1,103,0,the game
+1705,2,243,0,the game
+1706,0,81,0,star trek iv: the voyage home
+1707,1,128,0,book of shadows: blair witch 2
+1708,3,39,0,book of shadows: blair witch 2
+1709,0,40,0,book of shadows: blair witch 2
+1710,3,105,0,the wedding date
+1711,1,106,0,the deer hunter
+1712,0,37,0,the wedding date
+1713,2,58,0,black rain
+1714,0,31,0,the wedding date
+1715,3,97,0,game 6
+1716,0,64,0,game 6
+1717,1,51,0,buffy the vampire slayer
+1718,0,117,0,the sweet hereafter
+1719,0,63,0,the sweet hereafter
+1720,0,69,0,the sweet hereafter
+1721,0,37,0,the sweet hereafter
+1722,0,23,0,the sweet hereafter
+1723,2,231,0,15 minutes
+1724,1,132,0,ninotchka
+1725,1,204,0,ninotchka
+1726,2,143,0,nixon
+1727,2,334,0,nixon
+1728,1,69,0,nixon
+1729,3,362,0,nixon
+1730,0,85,0,nixon
+1731,1,62,0,bringing out the dead
+1732,3,79,0,dead poets society
+1733,3,64,0,on the waterfront
+1734,0,229,0,dead poets society
+1735,0,63,0,love & basketball
+1736,3,82,0,the thin man
+1737,0,192,0,hackers
+1738,1,63,0,sunset blvd.
+1739,3,254,0,sunset blvd.
+1740,2,82,0,sunset blvd.
+1741,3,141,0,sunset blvd.
+1742,2,128,0,sunset blvd.
+1743,2,594,1,sphere
+1744,2,93,0,sphere
+1745,3,209,0,sphere
+1746,2,73,0,sphere
+1747,3,283,0,psycho
+1748,1,111,0,what lies beneath
+1749,1,170,0,psycho
+1750,1,63,0,big fish
+1751,0,121,0,the godfather
+1752,1,128,0,mission: impossible ii
+1753,2,33,0,mission: impossible ii
+1754,1,211,0,platoon
+1755,0,124,0,the lost son
+1756,1,225,0,amadeus
+1757,2,72,0,15 minutes
+1758,2,67,0,15 minutes
+1759,2,129,0,the curse of the cat people
+1760,1,147,0,isle of the dead
+1761,0,159,0,isle of the dead
+1762,3,67,0,the curse of the cat people
+1763,0,68,0,back to the future
+1764,1,71,0,jackie brown
+1765,0,81,0,jackie brown
+1766,2,153,0,jackie brown
+1767,0,155,0,jackie brown
+1768,2,50,0,jackie brown
+1769,2,153,0,jackie brown
+1770,1,199,0,jackie brown
+1771,2,80,0,basic
+1772,2,40,0,basic
+1773,0,131,0,beetle juice
+1774,1,53,0,american pie
+1775,0,282,0,american pie
+1776,0,173,0,game 6
+1777,2,49,0,lone star
+1778,2,20,0,lone star
+1779,2,262,0,the bourne supremacy
+1780,3,194,0,the anniversary party
+1781,0,75,0,point break
+1782,3,20,0,tomorrow never dies
+1783,2,58,0,tomorrow never dies
+1784,0,130,0,virtuosity
+1785,2,48,0,virtuosity
+1786,2,303,0,virtuosity
+1787,3,131,0,nixon
+1788,0,24,0,intolerable cruelty
+1789,2,29,0,10 things i hate about you
+1790,3,42,0,10 things i hate about you
+1791,3,67,0,10 things i hate about you
+1792,2,65,0,10 things i hate about you
+1793,1,162,0,the ghost and the darkness
+1794,0,58,0,the ghost and the darkness
+1795,2,100,0,crazy love
+1796,1,168,0,smoke
+1797,2,86,0,smoke
+1798,2,116,0,hotel rwanda
+1799,1,241,0,smoke
+1800,2,31,0,jurassic park iii
+1801,2,78,0,"happy birthday, wanda june"
+1802,2,209,0,smoke
+1803,1,107,0,hotel rwanda
+1804,0,73,0,hotel rwanda
+1805,2,81,0,an officer and a gentleman
+1806,3,182,0,an officer and a gentleman
+1807,2,61,0,an officer and a gentleman
+1808,2,242,0,heavenly creatures
+1809,0,23,0,asylum
+1810,2,48,0,asylum
+1811,0,207,0,hannibal
+1812,2,191,0,peggy sue got married
+1813,1,445,0,the godfather: part ii
+1814,1,417,0,moonstruck
+1815,2,104,0,from dusk till dawn
+1816,0,78,0,"o brother, where art thou?"
+1817,2,119,0,it happened one night
+1818,1,59,0,the lost son
+1819,3,156,0,the curse
+1820,3,70,0,the curse
+1821,1,221,0,lost souls
+1822,2,57,0,only you
+1823,2,163,0,only you
+1824,3,132,0,knight moves
+1825,2,88,0,it happened one night
+1826,0,286,0,it happened one night
+1827,0,59,0,knight moves
+1828,3,83,0,only you
+1829,0,254,0,lost souls
+1830,2,374,0,it happened one night
+1831,1,73,0,knight moves
+1832,2,53,0,it happened one night
+1833,2,159,0,lost souls
+1834,1,115,0,lost souls
+1835,0,43,0,xxx
+1836,2,86,0,xxx
+1837,2,38,0,xxx
+1838,1,47,0,antitrust
+1839,0,37,0,the time machine
+1840,0,85,0,star trek: generations
+1841,0,128,0,star trek: insurrection
+1842,0,125,0,basic
+1843,3,181,0,lone star
+1844,2,81,0,hellbound: hellraiser ii
+1845,3,90,0,american outlaws
+1846,0,53,0,pirates of the caribbean
+1847,3,88,0,happy campers
+1848,2,56,0,hackers
+1849,2,149,0,hackers
+1850,0,78,0,hackers
+1851,0,70,0,rebel without a cause
+1852,3,201,0,a bucket of blood
+1853,1,31,0,the salton sea
+1854,0,173,0,vertigo
+1855,2,563,1,on the waterfront
+1856,1,101,0,the night of the hunter
+1857,0,94,0,the night of the hunter
+1858,2,50,0,the night of the hunter
+1859,2,108,0,dr. strangelove or: how i learned to stop worrying and love the bomb
+1860,0,221,0,dr. strangelove or: how i learned to stop worrying and love the bomb
+1861,1,206,0,grand hotel
+1862,0,21,0,house on haunted hill
+1863,0,77,0,labor of love
+1864,2,202,0,orgy of the dead
+1865,1,61,0,braveheart
+1866,1,103,0,braveheart
+1867,2,57,0,dumb and dumberer: when harry met lloyd
+1868,0,51,0,dumb and dumberer: when harry met lloyd
+1869,3,61,0,crazy love
+1870,0,132,0,back to the future
+1871,1,181,0,scary movie 2
+1872,1,39,0,no country for old men
+1873,2,72,0,gladiator
+1874,1,132,0,gladiator
+1875,1,254,0,gladiator
+1876,3,426,0,hannibal
+1877,2,355,0,hannibal
+1878,0,146,0,human nature
+1879,0,53,0,cliffhanger
+1880,0,81,0,entrapment
+1881,3,267,0,love & basketball
+1882,1,101,0,black snake moan
+1883,1,103,0,halloween 4: the return of michael myers
+1884,3,101,0,halloween 4: the return of michael myers
+1885,3,47,0,witness
+1886,2,241,0,witness
+1887,2,25,0,austin powers: international man of mystery
+1888,0,85,0,black snake moan
+1889,2,121,0,black snake moan
+1890,2,71,0,black snake moan
+1891,2,57,0,black snake moan
+1892,3,129,0,black snake moan
+1893,3,32,0,twelve monkeys
+1894,0,120,0,twelve monkeys
+1895,0,228,0,american outlaws
+1896,2,162,0,salt of the earth
+1897,3,46,0,salt of the earth
+1898,1,213,0,being there
+1899,0,167,0,being there
+1900,0,34,0,i walked with a zombie
+1901,2,248,0,clerks.
+1902,3,716,1,clerks.
+1903,1,42,0,the crow: salvation
+1904,2,40,0,panic room
+1905,0,219,0,smoke
+1906,0,77,0,dumb and dumberer: when harry met lloyd
+1907,2,164,0,edtv
+1908,2,370,0,rebel without a cause
+1909,2,71,0,wild things
+1910,3,82,0,wild things
+1911,3,115,0,wild things
+1912,1,75,0,man on fire
+1913,1,93,0,manhunter
+1914,2,144,0,ghost world
+1915,0,72,0,ghost world
+1916,2,109,0,body of evidence
+1917,3,142,0,ghost world
+1918,2,186,0,ghost world
+1919,0,109,0,body of evidence
+1920,1,23,0,body of evidence
+1921,2,133,0,ghost world
+1922,2,55,0,ghost world
+1923,2,47,0,manhunter
+1924,2,51,0,fantastic four
+1925,3,74,0,the atomic submarine
+1926,0,136,0,little nicky
+1927,2,58,0,virtuosity
+1928,2,54,0,basquiat
+1929,1,63,0,thirteen days
+1930,0,60,0,dune
+1931,3,99,0,true believer
+1932,3,171,0,true believer
+1933,2,102,0,bean
+1934,2,308,0,enemy of the state
+1935,2,37,0,croupier
+1936,1,53,0,enemy of the state
+1937,2,257,0,day of the dead
+1938,2,80,0,day of the dead
+1939,3,70,0,nixon
+1940,1,210,0,peggy sue got married
+1941,2,140,0,from dusk till dawn
+1942,3,139,0,from dusk till dawn
+1943,1,303,0,peggy sue got married
+1944,1,58,0,bachelor party
+1945,1,51,0,bachelor party
+1946,1,216,0,casablanca
+1947,1,67,0,bachelor party
+1948,1,180,0,bachelor party
+1949,1,83,0,casablanca
+1950,2,433,0,made
+1951,3,282,0,made
+1952,2,115,0,pitch black
+1953,2,120,0,batman forever
+1954,0,23,0,star trek v: the final frontier
+1955,2,337,0,the man who wasn't there
+1956,3,131,0,out of sight
+1957,2,239,0,out of sight
+1958,0,40,0,out of sight
+1959,0,22,0,jason x
+1960,2,190,0,high fidelity
+1961,2,246,0,high fidelity
+1962,1,110,0,never been kissed
+1963,0,75,0,never been kissed
+1964,2,127,0,never been kissed
+1965,1,80,0,high fidelity
+1966,3,209,0,high fidelity
+1967,1,96,0,high fidelity
+1968,3,68,0,high fidelity
+1969,3,235,0,the horse whisperer
+1970,3,71,0,the bridges of madison county
+1971,3,67,0,the horse whisperer
+1972,3,84,0,goodfellas
+1973,2,23,0,life as a house
+1974,2,38,0,die hard
+1975,0,48,0,lone star
+1976,3,310,0,barry lyndon
+1977,0,348,0,barry lyndon
+1978,2,308,0,wall street
+1979,2,189,0,the lost world: jurassic park
+1980,0,75,0,shivers
+1981,0,228,0,glengarry glen ross
+1982,0,67,0,glengarry glen ross
+1983,2,72,0,glengarry glen ross
+1984,0,178,0,glengarry glen ross
+1985,2,226,0,glengarry glen ross
+1986,1,474,0,highlander
+1987,2,300,0,backdraft
+1988,0,59,0,cruel intentions
+1989,0,59,0,moonstruck
+1990,2,409,0,moonstruck
+1991,2,142,0,moonstruck
+1992,1,43,0,metro
+1993,0,40,0,metro
+1994,2,148,0,metro
+1995,3,93,0,metro
+1996,2,63,0,nurse betty
+1997,1,67,0,nurse betty
+1998,0,331,0,human nature
+1999,2,52,0,moonstruck
+2000,1,193,0,the grifters
+2001,3,106,0,the grifters
+2002,3,144,0,nurse betty
+2003,2,165,0,the grifters
+2004,1,248,0,the grifters
+2005,1,87,0,star trek: insurrection
+2006,0,111,0,freddy vs. jason
+2007,0,121,0,freddy vs. jason
+2008,1,241,0,smoke
+2009,2,129,0,made
+2010,1,47,0,the french connection
+2011,2,103,0,intolerable cruelty
+2012,1,70,0,the anniversary party
+2013,1,60,0,south park: bigger longer & uncut
+2014,2,91,0,wild at heart
+2015,1,103,0,wild at heart
+2016,2,49,0,the deer hunter
+2017,1,173,0,do the right thing
+2018,1,38,0,amadeus
+2019,1,263,0,amadeus
+2020,1,147,0,transatlantic merry-go-round
+2021,2,346,0,the anniversary party
+2022,3,234,0,george washington
+2023,0,110,0,the anniversary party
+2024,2,55,0,transatlantic merry-go-round
+2025,1,104,0,transatlantic merry-go-round
+2026,1,49,0,transatlantic merry-go-round
+2027,3,325,0,the anniversary party
+2028,3,594,1,the anniversary party
+2029,2,143,0,george washington
+2030,0,90,0,transatlantic merry-go-round
+2031,1,224,0,the anniversary party
+2032,1,138,0,transatlantic merry-go-round
+2033,2,147,0,transatlantic merry-go-round
+2034,2,87,0,transatlantic merry-go-round
+2035,0,41,0,nuovo cinema paradiso
+2036,0,173,0,psycho
+2037,3,365,0,psycho
+2038,0,148,0,brazil
+2039,1,30,0,the lost boys
+2040,3,48,0,sleepless in seattle
+2041,3,75,0,brazil
+2042,1,138,0,never been kissed
+2043,2,115,0,ronin
+2044,1,47,0,wild things
+2045,3,67,0,wild things
+2046,3,204,0,brazil
+2047,1,363,0,ronin
+2048,0,40,0,life as a house
+2049,3,122,0,psycho
+2050,0,24,0,1492: conquest of paradise
+2051,2,34,0,1492: conquest of paradise
+2052,1,16,0,big fish
+2053,0,77,0,wild at heart
+2054,1,548,1,wild at heart
+2055,2,67,0,house on haunted hill
+2056,3,123,0,wonder boys
+2057,1,144,0,twin peaks: fire walk with me
+2058,2,174,0,terminator 2: judgment day
+2059,2,111,0,tron
+2060,3,70,0,galaxy quest
+2061,2,93,0,south park: bigger longer & uncut
+2062,2,93,0,south park: bigger longer & uncut
+2063,2,39,0,south park: bigger longer & uncut
+2064,0,75,0,south park: bigger longer & uncut
+2065,3,102,0,body of evidence
+2066,3,60,0,beloved
+2067,0,79,0,schindler's list
+2068,2,154,0,amadeus
+2069,0,114,0,schindler's list
+2070,2,115,0,red white black & blue
+2071,1,115,0,from dusk till dawn
+2072,0,61,0,vertigo
+2073,1,73,0,vertigo
+2074,0,124,0,vertigo
+2075,2,103,0,vertigo
+2076,2,87,0,vertigo
+2077,3,76,0,the devil and daniel webster
+2078,1,144,0,house of the damned
+2079,2,20,0,good will hunting
+2080,2,76,0,cruel intentions
+2081,0,88,0,blade runner
+2082,0,108,0,cruel intentions
+2083,3,31,0,cruel intentions
+2084,3,133,0,cruel intentions
+2085,3,68,0,cruel intentions
+2086,3,63,0,cruel intentions
+2087,2,75,0,cruel intentions
+2088,2,97,0,cruel intentions
+2089,3,109,0,cruel intentions
+2090,1,123,0,cruel intentions
+2091,1,245,0,stalag 17
+2092,1,108,0,gladiator
+2093,1,63,0,thx 1138
+2094,0,62,0,thx 1138
+2095,1,126,0,the godfather: part ii
+2096,3,79,0,an american werewolf in paris
+2097,0,19,0,an american werewolf in paris
+2098,2,116,0,an american werewolf in paris
+2099,1,106,0,an american werewolf in paris
+2100,2,62,0,donnie darko
+2101,2,60,0,from dusk till dawn
+2102,2,39,0,from dusk till dawn
+2103,2,47,0,from dusk till dawn
+2104,2,62,0,punch-drunk love
+2105,3,299,0,ghost world
+2106,0,331,0,ghost world
+2107,0,176,0,an american werewolf in london
+2108,2,78,0,lone star
+2109,2,60,0,body of evidence
+2110,3,96,0,the apartment
+2111,3,367,0,the apartment
+2112,1,279,0,the apartment
+2113,0,243,0,the apartment
+2114,0,26,0,the apartment
+2115,2,268,0,the apartment
+2116,3,178,0,my girl
+2117,1,183,0,starman
+2118,1,47,0,election
+2119,1,49,0,star trek: nemesis
+2120,3,58,0,star trek: nemesis
+2121,2,26,0,the nightmare before christmas
+2122,1,170,0,transatlantic merry-go-round
+2123,2,292,0,"happy birthday, wanda june"
+2124,3,129,0,an officer and a gentleman
+2125,3,155,0,an officer and a gentleman
+2126,0,46,0,scream 3
+2127,2,39,0,scream
+2128,1,138,0,scream 3
+2129,2,253,0,scream
+2130,0,88,0,scream
+2131,0,34,0,scream 3
+2132,2,28,0,scream
+2133,2,183,0,sweet smell of success
+2134,0,36,0,sweet smell of success
+2135,2,172,0,sweet smell of success
+2136,1,81,0,sweet smell of success
+2137,3,94,0,true lies
+2138,1,122,0,true lies
+2139,1,56,0,true lies
+2140,1,307,0,even cowgirls get the blues
+2141,2,191,0,dark angel
+2142,1,51,0,the crow
+2143,2,725,1,good will hunting
+2144,2,142,0,good will hunting
+2145,0,140,0,all the president's men
+2146,2,180,0,xxx
+2147,2,99,0,g.i. jane
+2148,2,178,0,solaris
+2149,2,134,0,the sting
+2150,2,32,0,mumford
+2151,3,76,0,mumford
+2152,2,105,0,the anniversary party
+2153,2,189,0,the anniversary party
+2154,0,29,0,american pie
+2155,2,82,0,star trek: generations
+2156,0,49,0,spider-man
+2157,3,127,0,enemy of the state
+2158,1,327,0,beloved
+2159,3,60,0,bachelor party
+2160,2,95,0,alien
+2161,0,194,0,fletch
+2162,1,120,0,starman
+2163,3,40,0,event horizon
+2164,0,36,0,the jacket
+2165,3,50,0,the jacket
+2166,2,67,0,hannibal
+2167,0,47,0,the ghost and the darkness
+2168,2,26,0,white angel
+2169,3,654,1,white angel
+2170,3,79,0,white angel
+2171,1,83,0,labor of love
+2172,3,294,0,15 minutes
+2173,2,204,0,backdraft
+2174,2,162,0,backdraft
+2175,2,63,0,backdraft
+2176,2,369,0,taking sides
+2177,2,118,0,roughshod
+2178,3,112,0,taking sides
+2179,0,58,0,sweet smell of success
+2180,0,87,0,taking sides
+2181,0,234,0,taking sides
+2182,0,69,0,roughshod
+2183,2,197,0,taking sides
+2184,2,137,0,taking sides
+2185,3,71,0,roughshod
+2186,2,67,0,taking sides
+2187,2,317,0,platinum blonde
+2188,2,92,0,platinum blonde
+2189,0,151,0,american pie
+2190,1,280,0,the sting
+2191,3,110,0,monkeybone
+2192,0,69,0,scream
+2193,1,97,0,fantastic four
+2194,2,41,0,fantastic four
+2195,3,41,0,fantastic four
+2196,1,120,0,jerry maguire
+2197,3,42,0,the limey
+2198,2,103,0,mimic
+2199,0,161,0,citizen kane
+2200,3,519,1,citizen kane
+2201,0,244,0,the ploughman's lunch
+2202,3,200,0,sweet smell of success
+2203,2,61,0,citizen kane
+2204,3,24,0,slash
+2205,2,56,0,to sleep with anger
+2206,1,145,0,to sleep with anger
+2207,1,409,0,ninotchka
+2208,0,403,0,ninotchka
+2209,2,287,0,mission: impossible ii
+2210,3,29,0,do the right thing
+2211,0,25,0,star trek v: the final frontier
+2212,1,144,0,the truman show
+2213,0,65,0,the pianist
+2214,1,90,0,hostage
+2215,1,96,0,hostage
+2216,1,155,0,election
+2217,0,101,0,the thin man
+2218,2,172,0,domino
+2219,1,146,0,hotel rwanda
+2220,3,161,0,scream
+2221,0,37,0,highlander
+2222,1,100,0,kids
+2223,0,21,0,there's something about mary
+2224,0,29,0,contact
+2225,3,55,0,there's something about mary
+2226,0,72,0,there's something about mary
+2227,3,120,0,memento
+2228,1,87,0,memento
+2229,2,97,0,memento
+2230,3,42,0,memento
+2231,1,75,0,kids
+2232,1,62,0,kids
+2233,0,41,0,kids
+2234,1,195,0,kids
+2235,0,42,0,the jacket
+2236,3,21,0,star trek: the wrath of khan
+2237,2,129,0,on the waterfront
+2238,1,209,0,on the waterfront
+2239,2,298,0,on the waterfront
+2240,2,130,0,the godfather: part ii
+2241,1,177,0,g.i. jane
+2242,2,59,0,g.i. jane
+2243,2,151,0,g.i. jane
+2244,3,187,0,g.i. jane
+2245,2,44,0,the lost son
+2246,3,129,0,the princess bride
+2247,2,58,0,the adventures of ford fairlane
+2248,0,79,0,orgy of the dead
+2249,0,88,0,orgy of the dead
+2250,0,136,0,the english patient
+2251,3,312,0,citizen kane
+2252,1,101,0,fantastic four
+2253,2,77,0,hostage
+2254,2,96,0,thelma & louise
+2255,0,81,0,thelma & louise
+2256,2,111,0,cellular
+2257,3,320,0,cellular
+2258,1,211,0,cellular
+2259,2,398,0,cellular
+2260,2,144,0,cellular
+2261,0,142,0,cellular
+2262,1,100,0,cellular
+2263,3,125,0,sling blade
+2264,0,95,0,sleepy hollow
+2265,0,25,0,get carter
+2266,1,61,0,thx 1138
+2267,2,97,0,thx 1138
+2268,0,21,0,thx 1138
+2269,1,70,0,thx 1138
+2270,1,55,0,thx 1138
+2271,1,15,0,jerry maguire
+2272,2,94,0,drop dead gorgeous
+2273,1,156,0,do the right thing
+2274,2,110,0,u-turn
+2275,2,61,0,u-turn
+2276,0,64,0,nixon
+2277,1,62,0,the horse whisperer
+2278,3,75,0,the horse whisperer
+2279,1,111,0,the horse whisperer
+2280,0,45,0,nashville
+2281,2,151,0,goodfellas
+2282,3,44,0,galaxy quest
+2283,2,151,0,game 6
+2284,2,102,0,election
+2285,2,179,0,clerks.
+2286,3,78,0,strange days
+2287,0,220,0,taxi driver
+2288,2,68,0,duck soup
+2289,1,111,0,hellraiser: hellseeker
+2290,0,61,0,star trek: generations
+2291,0,145,0,tron
+2292,0,23,0,blast from the past
+2293,1,109,0,the truman show
+2294,3,43,0,the truman show
+2295,1,82,0,manhunt
+2296,2,32,0,there's something about mary
+2297,1,80,0,shivers
+2298,1,88,0,one flew over the cuckoo's nest
+2299,3,152,0,one flew over the cuckoo's nest
+2300,2,102,0,krull
+2301,3,80,0,fight club
+2302,3,112,0,fight club
+2303,1,61,0,fight club
+2304,2,69,0,fight club
+2305,2,50,0,state and main
+2306,1,67,0,amadeus
+2307,2,96,0,point break
+2308,3,33,0,point break
+2309,2,38,0,point break
+2310,0,35,0,excalibur
+2311,0,37,0,my girl
+2312,0,32,0,star wars: episode vi - return of the jedi
+2313,1,156,0,star wars: the empire strikes back
+2314,2,52,0,star wars: episode vi - return of the jedi
+2315,1,95,0,star wars: episode vi - return of the jedi
+2316,2,64,0,star wars: the empire strikes back
+2317,2,313,0,the limey
+2318,0,104,0,the limey
+2319,0,77,0,austin powers: international man of mystery
+2320,1,21,0,austin powers: international man of mystery
+2321,3,28,0,juno
+2322,1,710,1,sling blade
+2323,0,106,0,sling blade
+2324,2,90,0,watchmen
+2325,1,78,0,krull
+2326,1,58,0,ghostbusters ii
+2327,2,92,0,ghostbusters ii
+2328,0,111,0,ghostbusters ii
+2329,3,57,0,duck soup
+2330,1,75,0,the usual suspects
+2331,2,227,0,the usual suspects
+2332,3,501,0,clerks.
+2333,2,353,0,clerks.
+2334,0,89,0,american pie
+2335,3,105,0,american pie
+2336,0,171,0,american pie
+2337,1,52,0,frankenstein
+2338,1,108,0,frankenstein
+2339,3,199,0,simone
+2340,2,387,0,simone
+2341,0,47,0,simone
+2342,1,114,0,simone
+2343,2,76,0,sister act
+2344,0,83,0,ronin
+2345,1,800,1,smoke
+2346,0,74,0,bound
+2347,3,82,0,bound
+2348,2,321,0,bound
+2349,3,119,0,marty
+2350,3,163,0,do the right thing
+2351,2,117,0,do the right thing
+2352,3,73,0,the princess bride
+2353,0,127,0,dark angel
+2354,0,287,0,amadeus
+2355,2,101,0,"sex, lies, and videotape"
+2356,0,59,0,logan's run
+2357,1,77,0,scream 3
+2358,0,67,0,scream 3
+2359,0,112,0,amadeus
+2360,0,54,0,the time machine
+2361,2,62,0,demolition man
+2362,1,221,0,fargo
+2363,1,128,0,affliction
+2364,2,102,0,affliction
+2365,2,129,0,affliction
+2366,0,66,0,affliction
+2367,2,76,0,affliction
+2368,0,99,0,affliction
+2369,2,277,0,affliction
+2370,0,91,0,fletch
+2371,1,113,0,the jacket
+2372,2,48,0,frankenstein
+2373,1,110,0,braveheart
+2374,1,141,0,bringing out the dead
+2375,3,421,0,state and main
+2376,2,263,0,state and main
+2377,2,25,0,hostage
+2378,0,40,0,my best friend's wedding
+2379,3,127,0,10 things i hate about you
+2380,2,61,0,the sweet hereafter
+2381,3,125,0,george washington
+2382,1,115,0,george washington
+2383,1,115,0,natural born killers
+2384,1,57,0,natural born killers
+2385,2,116,0,natural born killers
+2386,1,172,0,natural born killers
+2387,2,134,0,antz
+2388,2,224,0,the devil and daniel webster
+2389,0,28,0,event horizon
+2390,0,215,0,8mm
+2391,0,176,0,8mm
+2392,3,100,0,8mm
+2393,0,106,0,8mm
+2394,0,30,0,no country for old men
+2395,2,42,0,the shining
+2396,2,31,0,the shining
+2397,2,354,0,happy campers
+2398,2,35,0,three kings
+2399,2,50,0,three kings
+2400,2,204,0,three kings
+2401,2,75,0,three kings
+2402,2,73,0,nurse betty
+2403,2,249,0,basic
+2404,1,47,0,gods and monsters
+2405,1,199,0,gods and monsters
+2406,2,75,0,gods and monsters
+2407,2,101,0,gods and monsters
+2408,2,66,0,gods and monsters
+2409,2,43,0,gods and monsters
+2410,2,131,0,gods and monsters
+2411,1,152,0,philadelphia
+2412,0,128,0,happy campers
+2413,0,36,0,pirates of the caribbean
+2414,2,110,0,pirates of the caribbean
+2415,1,62,0,good will hunting
+2416,3,87,0,good will hunting
+2417,2,109,0,good will hunting
+2418,3,55,0,nothing but a man
+2419,2,543,1,good will hunting
+2420,3,69,0,good will hunting
+2421,2,286,0,glengarry glen ross
+2422,3,293,0,glengarry glen ross
+2423,1,254,0,glengarry glen ross
+2424,0,38,0,indiana jones and the temple of doom
+2425,2,56,0,indiana jones and the temple of doom
+2426,2,59,0,indiana jones and the temple of doom
+2427,2,64,0,sister act
+2428,1,184,0,conspiracy theory
+2429,2,256,0,the limey
+2430,2,109,0,the limey
+2431,2,91,0,the wizard of oz
+2432,0,83,0,the wizard of oz
+2433,0,101,0,the graduate
+2434,2,71,0,star trek: first contact
+2435,3,169,0,psycho
+2436,0,151,0,jerry maguire
+2437,1,148,0,scream 3
+2438,2,59,0,edtv
+2439,2,128,0,knight moves
+2440,0,61,0,"happy birthday, wanda june"
+2441,0,75,0,all the president's men
+2442,0,111,0,all the president's men
+2443,2,276,0,all the president's men
+2444,0,234,0,sling blade
+2445,0,81,0,fight club
+2446,3,367,0,the thin man
+2447,3,366,0,halloween: the curse of michael myers
+2448,2,81,0,xxx
+2449,2,86,0,xxx
+2450,1,116,0,xxx
+2451,2,161,0,xxx
+2452,2,83,0,jason x
+2453,2,161,0,krull
+2454,3,173,0,the messenger
+2455,1,214,0,"crouching tiger, hidden dragon"
+2456,2,134,0,knight moves
+2457,3,36,0,casablanca
+2458,0,68,0,a nightmare on elm street: the dream child
+2459,0,29,0,a nightmare on elm street: the dream child
+2460,3,98,0,antz
+2461,0,87,0,antz
+2462,3,95,0,antz
+2463,0,116,0,murderland
+2464,3,52,0,an officer and a gentleman
+2465,2,131,0,an officer and a gentleman
+2466,3,152,0,an officer and a gentleman
+2467,2,47,0,domino
+2468,3,80,0,the fifth element
+2469,2,158,0,the fifth element

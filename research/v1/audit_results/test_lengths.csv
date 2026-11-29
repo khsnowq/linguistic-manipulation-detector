@@ -1,0 +1,716 @@
+index,label4,tokens,over512,group
+0,0,45,0,legend
+1,0,50,0,broadcast news
+2,1,88,0,casino
+3,2,264,0,casino
+4,3,136,0,casino
+5,3,210,0,casino
+6,2,106,0,casino
+7,2,191,0,casino
+8,1,598,1,casino
+9,3,46,0,casino
+10,0,179,0,the majestic
+11,2,185,0,rocky
+12,3,52,0,feast
+13,1,239,0,agnes of god
+14,3,20,0,agnes of god
+15,2,87,0,mobsters
+16,0,72,0,wag the dog
+17,2,250,0,the hudsucker proxy
+18,2,245,0,the hudsucker proxy
+19,0,71,0,the butterfly effect
+20,1,75,0,man on the moon
+21,2,49,0,man on the moon
+22,0,27,0,friday the 13th part iii
+23,3,322,0,l'avventura
+24,3,154,0,stepmom
+25,0,87,0,stepmom
+26,0,189,0,the fisher king
+27,2,121,0,the fisher king
+28,3,97,0,bull durham
+29,0,106,0,misery
+30,1,239,0,misery
+31,3,51,0,bull durham
+32,2,50,0,misery
+33,3,57,0,misery
+34,2,111,0,misery
+35,0,250,0,misery
+36,3,231,0,misery
+37,0,83,0,bull durham
+38,0,69,0,anastasia
+39,3,173,0,anastasia
+40,2,41,0,plastic man
+41,2,102,0,traffic
+42,3,121,0,reindeer games
+43,2,44,0,gone in sixty seconds
+44,0,38,0,blue velvet
+45,0,23,0,2001: a space odyssey
+46,2,63,0,next friday
+47,1,38,0,it's a wonderful life
+48,0,99,0,spacejacked
+49,1,189,0,legend
+50,1,34,0,legend
+51,2,179,0,legend
+52,3,445,0,charade
+53,3,182,0,charade
+54,1,132,0,get shorty
+55,2,55,0,get shorty
+56,2,13,0,highlander iii: the sorcerer
+57,2,26,0,trainspotting
+58,2,70,0,tombstone
+59,2,100,0,tombstone
+60,0,45,0,feast
+61,1,94,0,feast
+62,3,143,0,the ice storm
+63,1,295,0,leaving las vegas
+64,3,158,0,stepmom
+65,2,65,0,leaving las vegas
+66,0,13,0,leaving las vegas
+67,0,78,0,detroit rock city
+68,1,63,0,supergirl
+69,3,109,0,confidence
+70,2,34,0,bones
+71,0,57,0,house of 1000 corpses
+72,0,235,0,house of 1000 corpses
+73,1,45,0,blade
+74,0,86,0,get shorty
+75,0,52,0,get shorty
+76,0,214,0,get shorty
+77,2,19,0,signs
+78,1,88,0,dave
+79,2,51,0,dave
+80,1,97,0,u turn
+81,1,167,0,u turn
+82,1,163,0,u turn
+83,2,38,0,star trek vi: the undiscovered country
+84,2,68,0,star trek vi: the undiscovered country
+85,1,95,0,get shorty
+86,3,26,0,route 9
+87,2,58,0,route 9
+88,1,110,0,route 9
+89,1,46,0,route 9
+90,2,110,0,2001: a space odyssey
+91,0,82,0,2001: a space odyssey
+92,3,95,0,hellraiser iii: hell on earth
+93,2,86,0,playback
+94,3,218,0,playback
+95,0,23,0,playback
+96,1,279,0,playback
+97,1,432,0,playback
+98,3,51,0,playback
+99,1,681,1,wag the dog
+100,0,149,0,wag the dog
+101,0,255,0,wag the dog
+102,2,53,0,panther
+103,0,113,0,panther
+104,2,42,0,panther
+105,2,233,0,swingers
+106,2,184,0,l.a. confidential
+107,3,143,0,broadcast news
+108,2,733,1,suburbia
+109,0,48,0,dark city
+110,3,26,0,aliens
+111,0,49,0,aliens
+112,0,88,0,spare me
+113,3,177,0,gone in sixty seconds
+114,0,23,0,gone in sixty seconds
+115,2,183,0,traffic
+116,0,84,0,rush hour
+117,1,123,0,rush hour
+118,2,33,0,highlander iii: the sorcerer
+119,0,105,0,star trek vi: the undiscovered country
+120,2,135,0,mystery of the wax museum
+121,3,204,0,mystery of the wax museum
+122,0,101,0,get shorty
+123,0,80,0,get shorty
+124,2,98,0,get shorty
+125,3,76,0,cherry falls
+126,0,124,0,true romance
+127,1,122,0,true romance
+128,0,61,0,true romance
+129,1,306,0,true romance
+130,3,98,0,l'avventura
+131,1,335,0,l'avventura
+132,3,51,0,l'avventura
+133,1,108,0,interview with the vampire: the vampire chronicles
+134,3,104,0,final destination 2
+135,1,41,0,eternal sunshine of the spotless mind
+136,3,26,0,eternal sunshine of the spotless mind
+137,2,69,0,eternal sunshine of the spotless mind
+138,0,37,0,route 9
+139,2,31,0,route 9
+140,2,342,0,true romance
+141,2,95,0,american madness
+142,1,104,0,american madness
+143,2,129,0,the majestic
+144,3,289,0,true romance
+145,2,75,0,total recall
+146,1,44,0,the crying game
+147,0,147,0,the boondock saints
+148,2,67,0,independence day
+149,0,223,0,the patriot
+150,2,47,0,scream 2
+151,0,31,0,scream 2
+152,0,65,0,quills
+153,3,91,0,next friday
+154,2,60,0,next friday
+155,2,55,0,next friday
+156,2,138,0,bull durham
+157,1,140,0,mash
+158,2,264,0,u turn
+159,3,47,0,jason lives: friday the 13th part vi
+160,3,37,0,dave
+161,2,75,0,alien vs. predator
+162,2,36,0,next friday
+163,2,105,0,bamboozled
+164,3,220,0,bamboozled
+165,3,141,0,bamboozled
+166,3,127,0,bamboozled
+167,0,57,0,unforgiven
+168,0,36,0,scream 2
+169,0,112,0,gone in sixty seconds
+170,0,88,0,highlander iii: the sorcerer
+171,0,83,0,blue velvet
+172,3,182,0,blue velvet
+173,2,198,0,scream 2
+174,2,130,0,say anything...
+175,2,126,0,trainspotting
+176,1,111,0,say anything...
+177,1,365,0,say anything...
+178,1,105,0,american madness
+179,1,76,0,american madness
+180,1,64,0,the crying game
+181,1,130,0,anastasia
+182,2,23,0,the boondock saints
+183,0,43,0,legally blonde
+184,2,269,0,blue velvet
+185,0,45,0,blue velvet
+186,2,125,0,blue velvet
+187,0,23,0,blue velvet
+188,3,53,0,blue velvet
+189,3,304,0,true romance
+190,0,67,0,american madness
+191,1,234,0,l.a. confidential
+192,0,258,0,le grand bleu
+193,2,67,0,stepmom
+194,2,320,0,bamboozled
+195,3,147,0,bamboozled
+196,3,42,0,bamboozled
+197,1,214,0,napoleon
+198,2,97,0,route 9
+199,3,302,0,total recall
+200,3,328,0,storytelling
+201,3,116,0,airplane ii: the sequel
+202,2,242,0,the ice storm
+203,3,144,0,the ice storm
+204,0,22,0,the ice storm
+205,3,269,0,the ice storm
+206,0,133,0,legally blonde
+207,3,36,0,legally blonde
+208,1,116,0,true romance
+209,1,86,0,legally blonde
+210,2,47,0,le grand bleu
+211,3,348,0,ghost ship
+212,2,224,0,suburbia
+213,2,91,0,broadcast news
+214,2,88,0,mission: impossible
+215,3,68,0,the searchers
+216,0,86,0,supergirl
+217,2,84,0,the searchers
+218,0,97,0,supergirl
+219,0,83,0,supergirl
+220,1,90,0,supergirl
+221,1,113,0,supergirl
+222,3,47,0,the butterfly effect
+223,2,90,0,agnes of god
+224,0,51,0,l.a. confidential
+225,3,180,0,l.a. confidential
+226,2,204,0,l.a. confidential
+227,0,182,0,blue velvet
+228,1,60,0,the crying game
+229,1,18,0,the crying game
+230,0,70,0,stranglehold
+231,3,84,0,mystery of the wax museum
+232,1,297,0,the majestic
+233,1,407,0,mystery of the wax museum
+234,2,217,0,mystery of the wax museum
+235,0,81,0,blue velvet
+236,0,127,0,mobsters
+237,2,47,0,blue velvet
+238,1,172,0,gone in sixty seconds
+239,1,100,0,reindeer games
+240,2,89,0,reindeer games
+241,2,37,0,the patriot
+242,2,77,0,reindeer games
+243,0,85,0,trainspotting
+244,2,54,0,scream 2
+245,2,63,0,scream 2
+246,0,18,0,scream 2
+247,2,33,0,scream 2
+248,1,246,0,verdict
+249,2,131,0,total recall
+250,2,106,0,charade
+251,3,130,0,casino
+252,3,114,0,casino
+253,0,103,0,casino
+254,2,138,0,casino
+255,2,90,0,casino
+256,2,74,0,casino
+257,2,160,0,l'avventura
+258,1,128,0,playback
+259,2,104,0,traffic
+260,3,28,0,u turn
+261,1,159,0,u turn
+262,2,81,0,signs
+263,1,76,0,signs
+264,0,128,0,a hard day's night
+265,2,28,0,feast
+266,2,28,0,the boondock saints
+267,2,52,0,ghost ship
+268,0,111,0,2001: a space odyssey
+269,1,113,0,2001: a space odyssey
+270,1,124,0,2001: a space odyssey
+271,0,137,0,scream 2
+272,2,144,0,the hebrew hammer
+273,0,78,0,the hebrew hammer
+274,0,51,0,rush hour
+275,1,80,0,my girl 2
+276,2,101,0,detroit rock city
+277,0,65,0,detroit rock city
+278,0,97,0,mash
+279,3,225,0,dog day afternoon
+280,3,283,0,dog day afternoon
+281,2,111,0,copycat
+282,2,157,0,feast
+283,2,113,0,planet of the apes
+284,1,40,0,highlander iii: the sorcerer
+285,2,369,0,mash
+286,3,39,0,l.a. confidential
+287,0,29,0,aliens
+288,1,105,0,panther
+289,2,107,0,panther
+290,0,142,0,panther
+291,0,101,0,panther
+292,0,117,0,mystery of the wax museum
+293,3,78,0,runaway bride
+294,1,93,0,runaway bride
+295,3,111,0,runaway bride
+296,0,114,0,runaway bride
+297,2,254,0,gattaca
+298,0,108,0,raging bull
+299,3,401,0,sideways
+300,1,52,0,l.a. confidential
+301,2,215,0,sideways
+302,1,52,0,legend
+303,1,276,0,legend
+304,0,151,0,sideways
+305,2,57,0,sideways
+306,2,98,0,sideways
+307,1,165,0,sideways
+308,2,111,0,sideways
+309,2,35,0,stepmom
+310,2,231,0,stepmom
+311,3,94,0,stepmom
+312,0,54,0,stepmom
+313,2,110,0,stepmom
+314,0,40,0,le grand bleu
+315,2,130,0,le grand bleu
+316,2,128,0,u turn
+317,1,113,0,u turn
+318,3,201,0,raging bull
+319,2,49,0,raging bull
+320,3,117,0,raging bull
+321,3,69,0,confidence
+322,0,181,0,raging bull
+323,3,37,0,raging bull
+324,3,145,0,raging bull
+325,2,385,0,raging bull
+326,1,105,0,detroit rock city
+327,2,63,0,detroit rock city
+328,1,181,0,detroit rock city
+329,2,81,0,detroit rock city
+330,0,201,0,broadcast news
+331,1,179,0,broadcast news
+332,0,83,0,broadcast news
+333,2,50,0,notting hill
+334,2,152,0,suburbia
+335,2,139,0,suburbia
+336,0,264,0,suburbia
+337,3,442,0,suburbia
+338,0,55,0,blue velvet
+339,1,148,0,blue velvet
+340,2,78,0,bones
+341,2,292,0,gattaca
+342,1,104,0,gattaca
+343,2,122,0,gattaca
+344,0,21,0,route 9
+345,1,147,0,the ice storm
+346,1,155,0,say anything...
+347,3,422,0,say anything...
+348,1,36,0,cherry falls
+349,1,24,0,cherry falls
+350,3,96,0,cherry falls
+351,0,130,0,cherry falls
+352,0,139,0,midnight cowboy
+353,2,50,0,scream 2
+354,1,89,0,eternal sunshine of the spotless mind
+355,0,96,0,eternal sunshine of the spotless mind
+356,3,141,0,raging bull
+357,2,379,0,raging bull
+358,2,173,0,the crying game
+359,2,107,0,panther
+360,0,129,0,bamboozled
+361,1,228,0,spare me
+362,2,187,0,cherry falls
+363,0,145,0,my girl 2
+364,2,58,0,my girl 2
+365,1,168,0,highlander iii: the sorcerer
+366,0,89,0,final destination 2
+367,1,54,0,star trek vi: the undiscovered country
+368,3,187,0,mash
+369,1,91,0,superman iv: the quest for peace
+370,0,56,0,superman iv: the quest for peace
+371,0,80,0,the majestic
+372,0,93,0,the majestic
+373,2,44,0,malcolm x
+374,3,38,0,get shorty
+375,2,84,0,the majestic
+376,2,71,0,the majestic
+377,3,53,0,cherry falls
+378,0,116,0,interview with the vampire: the vampire chronicles
+379,3,71,0,interview with the vampire: the vampire chronicles
+380,1,32,0,interview with the vampire: the vampire chronicles
+381,1,51,0,casino
+382,2,17,0,casino
+383,0,93,0,superman iv: the quest for peace
+384,1,160,0,mash
+385,1,285,0,mash
+386,1,87,0,legend
+387,2,252,0,confidence
+388,3,140,0,confidence
+389,0,83,0,unforgiven
+390,3,245,0,say anything...
+391,1,323,0,say anything...
+392,2,398,0,say anything...
+393,2,204,0,l.a. confidential
+394,1,76,0,total recall
+395,3,44,0,total recall
+396,1,103,0,interview with the vampire: the vampire chronicles
+397,3,57,0,interview with the vampire: the vampire chronicles
+398,0,91,0,interview with the vampire: the vampire chronicles
+399,0,57,0,interview with the vampire: the vampire chronicles
+400,0,148,0,the insider
+401,0,135,0,the insider
+402,2,173,0,mobsters
+403,0,95,0,supergirl
+404,2,84,0,stepmom
+405,3,149,0,stepmom
+406,0,175,0,the majestic
+407,0,185,0,the majestic
+408,0,58,0,the majestic
+409,2,242,0,confidence
+410,2,96,0,confidence
+411,2,135,0,copycat
+412,1,313,0,copycat
+413,2,101,0,copycat
+414,2,89,0,bones
+415,2,103,0,quills
+416,1,163,0,runaway bride
+417,0,105,0,runaway bride
+418,2,184,0,runaway bride
+419,2,354,0,runaway bride
+420,0,124,0,runaway bride
+421,2,36,0,the crying game
+422,2,231,0,malcolm x
+423,0,124,0,malcolm x
+424,1,168,0,malcolm x
+425,1,104,0,malcolm x
+426,2,126,0,rush hour
+427,3,86,0,mobsters
+428,1,120,0,bamboozled
+429,2,50,0,bamboozled
+430,3,37,0,mobsters
+431,3,68,0,cherry falls
+432,2,136,0,playback
+433,2,202,0,playback
+434,1,408,0,playback
+435,0,342,0,napoleon
+436,1,113,0,the patriot
+437,3,130,0,agnes of god
+438,1,473,0,agnes of god
+439,0,72,0,agnes of god
+440,3,156,0,agnes of god
+441,0,48,0,agnes of god
+442,3,273,0,agnes of god
+443,2,144,0,the searchers
+444,3,40,0,the searchers
+445,2,133,0,the searchers
+446,0,31,0,the third man
+447,3,180,0,eternal sunshine of the spotless mind
+448,3,240,0,american madness
+449,3,77,0,notting hill
+450,2,83,0,batman returns
+451,1,111,0,playback
+452,0,39,0,gone in sixty seconds
+453,0,106,0,gone in sixty seconds
+454,2,75,0,rocky
+455,3,84,0,eternal sunshine of the spotless mind
+456,0,104,0,eternal sunshine of the spotless mind
+457,0,74,0,the insider
+458,1,167,0,swingers
+459,1,195,0,swingers
+460,3,74,0,swingers
+461,2,77,0,sideways
+462,2,61,0,confidence
+463,3,51,0,man on the moon
+464,2,139,0,malcolm x
+465,1,166,0,playback
+466,3,67,0,playback
+467,2,80,0,playback
+468,0,109,0,playback
+469,1,61,0,playback
+470,3,148,0,playback
+471,2,88,0,the boondock saints
+472,1,114,0,spacejacked
+473,2,107,0,quills
+474,0,138,0,agnes of god
+475,1,691,1,dog day afternoon
+476,3,359,0,dog day afternoon
+477,2,181,0,the hudsucker proxy
+478,2,41,0,agnes of god
+479,3,263,0,agnes of god
+480,2,46,0,house of 1000 corpses
+481,1,456,0,wag the dog
+482,1,113,0,blue velvet
+483,1,111,0,detroit rock city
+484,3,99,0,the hebrew hammer
+485,2,169,0,american madness
+486,2,110,0,american madness
+487,1,147,0,american madness
+488,0,124,0,dog day afternoon
+489,0,49,0,dog day afternoon
+490,0,91,0,unforgiven
+491,2,56,0,ghost ship
+492,0,64,0,the hudsucker proxy
+493,3,175,0,eternal sunshine of the spotless mind
+494,3,59,0,napoleon
+495,3,182,0,napoleon
+496,2,153,0,napoleon
+497,0,91,0,suburbia
+498,3,73,0,anastasia
+499,2,276,0,true romance
+500,0,90,0,reindeer games
+501,0,82,0,my girl 2
+502,2,81,0,casino
+503,2,86,0,casino
+504,2,68,0,casino
+505,2,306,0,casino
+506,2,711,1,casino
+507,0,70,0,casino
+508,2,430,0,casino
+509,2,83,0,casino
+510,1,57,0,lord of illusions
+511,1,88,0,a hard day's night
+512,0,118,0,the hudsucker proxy
+513,3,101,0,the hudsucker proxy
+514,3,136,0,the hudsucker proxy
+515,3,219,0,the hudsucker proxy
+516,3,50,0,bull durham
+517,0,54,0,bull durham
+518,1,105,0,bull durham
+519,1,65,0,bull durham
+520,1,67,0,gattaca
+521,2,78,0,bamboozled
+522,0,18,0,house of 1000 corpses
+523,3,80,0,silverado
+524,0,226,0,silverado
+525,3,110,0,silverado
+526,1,159,0,mr. smith goes to washington
+527,2,26,0,l'avventura
+528,0,112,0,the ice storm
+529,2,166,0,a hard day's night
+530,2,454,0,misery
+531,2,116,0,the ice storm
+532,0,67,0,misery
+533,1,28,0,misery
+534,1,395,0,a hard day's night
+535,2,51,0,a hard day's night
+536,2,114,0,a hard day's night
+537,3,172,0,rocky
+538,2,95,0,rocky
+539,1,123,0,bones
+540,2,36,0,the relic
+541,2,208,0,the majestic
+542,3,144,0,copycat
+543,1,75,0,copycat
+544,0,181,0,charade
+545,2,141,0,charade
+546,0,254,0,mission: impossible
+547,1,122,0,hellraiser iii: hell on earth
+548,0,144,0,escape from l.a.
+549,1,40,0,plastic man
+550,3,108,0,plastic man
+551,3,117,0,it's a wonderful life
+552,1,261,0,it's a wonderful life
+553,2,62,0,total recall
+554,0,35,0,total recall
+555,1,93,0,total recall
+556,2,119,0,total recall
+557,2,89,0,copycat
+558,1,48,0,stepmom
+559,2,172,0,stepmom
+560,2,210,0,stepmom
+561,3,90,0,pearl harbor
+562,1,128,0,pearl harbor
+563,2,107,0,mystery of the wax museum
+564,0,109,0,rambo: first blood part ii
+565,2,48,0,rambo: first blood part ii
+566,2,56,0,anastasia
+567,2,94,0,thunderheart
+568,3,63,0,blood simple.
+569,3,69,0,dave
+570,3,208,0,the terminator
+571,2,75,0,charade
+572,2,209,0,charade
+573,0,25,0,mobsters
+574,1,150,0,trainspotting
+575,1,186,0,trainspotting
+576,0,141,0,stranglehold
+577,1,83,0,traffic
+578,2,39,0,the boondock saints
+579,3,353,0,the boondock saints
+580,1,79,0,rocky
+581,0,155,0,rocky
+582,3,156,0,rocky
+583,1,164,0,rocky
+584,1,139,0,cherry falls
+585,3,238,0,who framed roger rabbit
+586,3,58,0,my girl 2
+587,3,95,0,my girl 2
+588,2,76,0,confidence
+589,0,57,0,quills
+590,0,19,0,quills
+591,3,56,0,the boondock saints
+592,3,83,0,reindeer games
+593,2,112,0,reindeer games
+594,1,99,0,traffic
+595,0,83,0,route 9
+596,0,20,0,route 9
+597,0,189,0,l'avventura
+598,3,81,0,l'avventura
+599,1,393,0,blue velvet
+600,2,89,0,hellraiser iii: hell on earth
+601,2,168,0,cherry falls
+602,0,31,0,the terminator
+603,0,83,0,mr. smith goes to washington
+604,1,474,0,mr. smith goes to washington
+605,2,62,0,detroit rock city
+606,0,29,0,dark city
+607,3,63,0,supergirl
+608,1,44,0,supergirl
+609,2,45,0,supergirl
+610,0,85,0,batman returns
+611,0,50,0,batman returns
+612,3,94,0,casino
+613,0,61,0,leaving las vegas
+614,1,46,0,leaving las vegas
+615,0,57,0,cherry falls
+616,0,179,0,spare me
+617,0,71,0,spare me
+618,2,31,0,friday the 13th part iii
+619,1,235,0,traffic
+620,3,79,0,silverado
+621,2,54,0,u turn
+622,1,230,0,trainspotting
+623,2,225,0,scream 2
+624,1,80,0,airplane ii: the sequel
+625,2,66,0,airplane ii: the sequel
+626,2,83,0,traffic
+627,2,57,0,bamboozled
+628,3,214,0,bamboozled
+629,0,131,0,bamboozled
+630,3,1261,1,dog day afternoon
+631,2,123,0,dog day afternoon
+632,1,132,0,dog day afternoon
+633,2,414,0,dog day afternoon
+634,0,88,0,dog day afternoon
+635,0,67,0,mystery of the wax museum
+636,2,64,0,notting hill
+637,1,29,0,escape from l.a.
+638,3,263,0,trainspotting
+639,1,221,0,casino
+640,3,35,0,the avengers
+641,0,48,0,sideways
+642,0,57,0,supergirl
+643,2,161,0,plastic man
+644,2,70,0,plastic man
+645,1,217,0,plastic man
+646,1,126,0,plastic man
+647,2,185,0,plastic man
+648,0,144,0,lord of illusions
+649,3,53,0,escape from l.a.
+650,1,123,0,planet of the apes
+651,2,186,0,mr. smith goes to washington
+652,2,93,0,spacejacked
+653,3,551,1,mr. smith goes to washington
+654,0,50,0,airplane ii: the sequel
+655,3,211,0,hellraiser iii: hell on earth
+656,1,75,0,hellraiser iii: hell on earth
+657,2,72,0,charade
+658,2,61,0,quills
+659,2,128,0,spare me
+660,0,52,0,dark city
+661,3,25,0,suburbia
+662,2,167,0,suburbia
+663,2,141,0,suburbia
+664,2,51,0,suburbia
+665,2,110,0,storytelling
+666,0,94,0,broadcast news
+667,3,323,0,broadcast news
+668,0,121,0,broadcast news
+669,0,132,0,broadcast news
+670,2,36,0,broadcast news
+671,2,16,0,the butterfly effect
+672,2,64,0,jason lives: friday the 13th part vi
+673,0,243,0,rambo: first blood part ii
+674,1,392,0,swingers
+675,3,62,0,feast
+676,2,34,0,next friday
+677,2,69,0,le grand bleu
+678,0,65,0,my girl 2
+679,2,94,0,my girl 2
+680,0,31,0,lord of illusions
+681,2,161,0,the avengers
+682,1,55,0,blade
+683,0,33,0,storytelling
+684,2,62,0,raging bull
+685,2,44,0,lord of illusions
+686,0,64,0,anastasia
+687,1,95,0,the avengers
+688,2,174,0,leaving las vegas
+689,2,89,0,casino
+690,3,164,0,legally blonde
+691,3,72,0,legally blonde
+692,3,32,0,legally blonde
+693,2,105,0,legally blonde
+694,3,497,0,casino
+695,2,66,0,the ice storm
+696,2,120,0,blade ii
+697,1,120,0,dark city
+698,1,119,0,airplane ii: the sequel
+699,2,195,0,the insider
+700,0,59,0,the insider
+701,2,217,0,the insider
+702,0,78,0,lord of illusions
+703,3,76,0,notting hill
+704,2,126,0,casino
+705,2,162,0,mystery of the wax museum
+706,3,122,0,copycat
+707,0,222,0,trainspotting
+708,2,167,0,mystery of the wax museum
+709,2,78,0,tombstone
+710,1,73,0,house of 1000 corpses
+711,0,23,0,house of 1000 corpses
+712,3,236,0,blue velvet
+713,0,64,0,supergirl
+714,2,61,0,planet of the apes

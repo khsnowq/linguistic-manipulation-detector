@@ -1,0 +1,3 @@
+component,compared_predictions,mean_probability_difference,max_probability_difference,prediction_mismatches
+E9_binary,386,2.0202086760998178e-07,5.737892438628656e-06,0
+E10d_techniques,4246,1.7750374387892026e-07,1.320589843750719e-05,0

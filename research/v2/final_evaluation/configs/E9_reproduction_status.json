@@ -1,0 +1,10 @@
+{
+  "experiment": "E9_CPU_balanced_dialogue",
+  "heads_verified": true,
+  "fusion_verified": true,
+  "validation_metrics_verified": true,
+  "input": "saved_validation_embeddings",
+  "full_encoder_verified": false,
+  "prediction_mismatches": 0,
+  "test_used": false
+}

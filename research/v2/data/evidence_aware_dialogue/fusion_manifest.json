@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "context_window": 2,
+  "reconstruction_verified": true,
+  "source_dialogue_hashes": {
+    "train": "ea70e8030c7abd4770bb08a14b3836f4b1191d802431184d56ef83490f11a667",
+    "val": "79aa44d384161b8f3acb1d9014f867b66e6ef9b70ace0cedd5bf0c8d223bb8d0"
+  },
+  "source_ranking_hashes": {
+    "train_strict": "e6213c89cb683dea44cae8dce78cf3a114938bb275a2611e653f08a40146bfd8",
+    "val_strict": "3ef70ae327f31ae78954fdea9943611a6d7aad66ee3fcfdc2433cdd89dcd5908",
+    "val_all": "ff308076948c466f8aaf57a68a221fd9f06c1d580c93e2ce8eff2ad31b2eda01",
+    "ranking_pairs": "ae83e761671d0e96bdac8155ab54f376871054ed51897ed2e1dcbb2621ea9e99"
+  },
+  "files": {
+    "train_all": {
+      "filename": "train_all_context.jsonl",
+      "rows": 17842,
+      "dialogues": 2702,
+      "sha256": "e85054f9efc0afaa77aceae7dc2c996cd718bfcc309aaa894c7afe6c5c1366c2"
+    },
+    "val_all": {
+      "filename": "val_all_context.jsonl",
+      "rows": 2439,
+      "dialogues": 386,
+      "sha256": "948cf76d6d38a89d0bc099369f98a7f52796ce5008a632b112eecba60314105e"
+    }
+  },
+  "preprocessing": {
+    "evidence_source_column": "dialogue",
+    "dialogue_source_column": "text",
+    "empty_turn_policy": "skip_reindex",
+    "preserve_internal_whitespace": true,
+    "turn_indexing": "zero_based_after_filtering",
+    "speaker_pattern": "(?m)^[ \\t]*(Person\\d+):[ \\t]*",
+    "allowed_prefixes_after_strip": [
+      "",
+      ":"
+    ],
+    "input_format": "speaker_target_context_pair"
+  },
+  "ranking_reconstruction_verified": true
+}

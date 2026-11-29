@@ -1,0 +1,33 @@
+{
+  "original_dialogue_rows": 3996,
+  "original_sentence_rows": 25792,
+  "old_dataset_rows": 3537,
+  "binary_votes": {
+    "3": 2013,
+    "0": 899,
+    "2": 802,
+    "1": 282
+  },
+  "majority_technique_counts": {
+    "Intimidation": 367,
+    "Accusation": 421,
+    "Shaming or Belittlement": 455,
+    "Persuasion or Seduction": 767,
+    "Brandishing Anger": 153,
+    "Rationalization": 247,
+    "Evasion": 100,
+    "Denial": 97,
+    "Feigning Innocence": 71,
+    "Playing Servant Role": 30,
+    "Playing Victim Role": 80
+  },
+  "majority_technique_distribution": {
+    "0": 1844,
+    "1": 1572,
+    "2": 526,
+    "3": 52,
+    "4": 2
+  },
+  "exact_matched_rows": 3534,
+  "unmatched_rows": 462
+}

@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "n_folds": 5,
+  "meta_model": "LogisticRegression",
+  "standardization": true,
+  "C": 1.0,
+  "max_iter": 2000,
+  "class_weight": null,
+  "threshold": 0.5,
+  "training_source": "train_oof",
+  "validation_strategy": "predict_per_fold_then_average",
+  "test_used": false,
+  "backend": "CPU",
+  "experiment": "E9c",
+  "feature_columns": [
+    "dialogue_logit",
+    "n_turns",
+    "ranking_max",
+    "ranking_mean",
+    "ranking_std",
+    "ranking_median",
+    "ranking_top2_mean",
+    "ranking_top3_mean",
+    "ranking_fraction_05",
+    "ranking_fraction_075"
+  ]
+}

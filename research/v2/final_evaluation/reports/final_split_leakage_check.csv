@@ -1,0 +1,13 @@
+split_a,split_b,column,overlap
+train,validation,id,0
+train,validation,group,0
+train,validation,split_group,0
+train,validation,text_hash,0
+train,test,id,0
+train,test,group,0
+train,test,split_group,0
+train,test,text_hash,0
+validation,test,id,0
+validation,test,group,0
+validation,test,split_group,0
+validation,test,text_hash,0

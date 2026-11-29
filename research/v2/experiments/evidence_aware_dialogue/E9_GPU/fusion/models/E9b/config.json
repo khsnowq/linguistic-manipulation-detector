@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "n_folds": 5,
+  "meta_model": "LogisticRegression",
+  "standardization": true,
+  "C": 1.0,
+  "max_iter": 2000,
+  "class_weight": null,
+  "threshold": 0.5,
+  "training_source": "train_oof",
+  "validation_strategy": "predict_per_fold_then_average",
+  "test_used": false,
+  "backend": "GPU",
+  "experiment": "E9b",
+  "feature_columns": [
+    "dialogue_logit",
+    "n_turns",
+    "control_max",
+    "control_mean",
+    "control_std",
+    "control_median",
+    "control_top2_mean",
+    "control_top3_mean",
+    "control_fraction_05",
+    "control_fraction_075"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "experiment": "E10g_finetune_soft_moderate",
+  "verification_method": "exact_checkpoint_tensor_comparison_and_full_validation_gpu_inference",
+  "total_weight_tensors": 201,
+  "different_weight_tensors": 0,
+  "validation_examples": 386,
+  "total_predictions": 4246,
+  "mean_logit_difference": 0.0,
+  "max_logit_difference": 0.0,
+  "mean_probability_difference": 0.0,
+  "max_probability_difference": 0.0,
+  "prediction_mismatches": 0,
+  "metric_differences": {
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_ap": 0.0,
+    "micro_ap": 0.0,
+    "macro_auc": 0.0,
+    "macro_fpr": 0.0,
+    "hamming_loss": 0.0
+  },
+  "test_used": false
+}

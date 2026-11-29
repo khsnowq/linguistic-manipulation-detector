@@ -1,0 +1,8 @@
+experiment,encoder,examples,techniques,verified_files,ids_match,targets_match,masks_match,probabilities_verified
+E10a_hard_bce,frozen,386,11,8,True,True,True,True
+E10b_hard_weighted,frozen,386,11,8,True,True,True,True
+E10c_soft_bce,frozen,386,11,8,True,True,True,True
+E10d_soft_weighted,frozen,386,11,8,True,True,True,True
+E10e_finetune_soft_weighted,fine_tuned,386,11,7,True,True,True,True
+E10f_finetune_soft_bce,fine_tuned,386,11,7,True,True,True,True
+E10g_finetune_soft_moderate,fine_tuned,386,11,7,True,True,True,True

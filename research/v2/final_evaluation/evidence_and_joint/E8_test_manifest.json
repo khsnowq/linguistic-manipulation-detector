@@ -1,0 +1,43 @@
+{
+  "completed": true,
+  "model": "E8b_ranking050_seed42",
+  "all_turns": 5074,
+  "strict_turns": 1303,
+  "threshold": 0.5,
+  "max_length": 512,
+  "dtype": "float32",
+  "device": "cuda:0",
+  "model_sha256": "3e2e93c281b30273ef9c60bf48a404969a15ba52bb023d72f2a0cccf22a4fc36",
+  "test_used": true,
+  "retraining": false,
+  "threshold_selection_on_test": false,
+  "unmarked_is_hard_negative": false,
+  "ranking_tie_break": "turn_id_ascending",
+  "pairwise_tie_credit": 0.5,
+  "pairwise_aggregation": "mean_per_dialogue",
+  "classification_metrics": {
+    "accuracy": 0.7881811204911742,
+    "balanced_accuracy": 0.7829386840887806,
+    "macro_f1": 0.7621583441795499,
+    "positive_f1": 0.6834862385321101,
+    "negative_f1": 0.8408304498269896,
+    "precision": 0.6144329896907217,
+    "recall": 0.7700258397932817,
+    "specificity": 0.7958515283842795,
+    "false_positive_rate": 0.20414847161572053,
+    "roc_auc": 0.8591308125430193,
+    "average_precision": 0.6830494976639961,
+    "tn": 729,
+    "fp": 187,
+    "fn": 89,
+    "tp": 298
+  },
+  "localization_metrics": {
+    "dialogues": 314,
+    "pairwise_dialogues": 301,
+    "hit_at_1": 0.6751592356687898,
+    "hit_at_3": 0.9363057324840764,
+    "mrr": 0.8081867354160348,
+    "pairwise_accuracy": 0.9008003762571869
+  }
+}

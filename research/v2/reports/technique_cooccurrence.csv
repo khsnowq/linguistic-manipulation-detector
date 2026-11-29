@@ -1,0 +1,12 @@
+,Accusation,Brandishing Anger,Denial,Evasion,Feigning Innocence,Intimidation,Persuasion or Seduction,Playing Servant Role,Playing Victim Role,Rationalization,Shaming or Belittlement
+Accusation,421,27,14,9,11,23,29,2,22,32,107
+Brandishing Anger,27,153,1,5,1,26,13,0,3,7,35
+Denial,14,1,97,10,6,4,4,0,3,5,5
+Evasion,9,5,10,100,5,3,5,0,4,7,4
+Feigning Innocence,11,1,6,5,71,2,3,1,4,12,0
+Intimidation,23,26,4,3,2,367,46,3,1,15,30
+Persuasion or Seduction,29,13,4,5,3,46,767,9,6,56,36
+Playing Servant Role,2,0,0,0,1,3,9,30,2,5,2
+Playing Victim Role,22,3,3,4,4,1,6,2,80,4,9
+Rationalization,32,7,5,7,12,15,56,5,4,247,16
+Shaming or Belittlement,107,35,5,4,0,30,36,2,9,16,455

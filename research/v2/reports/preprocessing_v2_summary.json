@@ -1,0 +1,38 @@
+{
+  "total_dialogues": 3996,
+  "movie_dialogues": 3864,
+  "unknown_source_dialogues": 132,
+  "movie_groups": 584,
+  "binary_original": {
+    "1": 3097,
+    "0": 899
+  },
+  "binary_majority": {
+    "1": 2815,
+    "0": 1181
+  },
+  "binary_soft": {
+    "1.0": 2013,
+    "0.0": 899,
+    "0.6666666666666666": 802,
+    "0.3333333333333333": 282
+  },
+  "technique_mask": {
+    "1": 3087,
+    "0": 909
+  },
+  "exact_duplicate_rows": 0,
+  "techniques": [
+    "Persuasion or Seduction",
+    "Accusation",
+    "Denial",
+    "Evasion",
+    "Feigning Innocence",
+    "Rationalization",
+    "Playing Victim Role",
+    "Playing Servant Role",
+    "Shaming or Belittlement",
+    "Intimidation",
+    "Brandishing Anger"
+  ]
+}

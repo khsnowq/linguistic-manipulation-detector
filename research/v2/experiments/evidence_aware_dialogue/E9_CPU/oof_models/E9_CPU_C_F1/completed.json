@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "experiment": "E9_CPU_C_F1",
+  "fold": 1,
+  "family": "C",
+  "training_minutes": 0.27086610185000004,
+  "file_hashes": {
+    "config.json": "1e0c91c121837e6bec3e92e6cd27c148fe218bbfdbbaf2a5637bc797753d475b",
+    "head.pt": "c6576b80410a008b24a4138b6f377b72859a12eb8d0080114bea0f1219854961",
+    "training_history.csv": "51a3ad80b49000a7b2c1dca782b99766f84dd670e7fe4db9d9e71939f837d59e",
+    "holdout_predictions.csv": "d99b3bca78598f8f95f8353085d96abbb6048e2ff2d3a95fa45c23edc7a08ab3",
+    "val_predictions.csv": "85668dd7ba8d9894c99b39f54738c5930f7f18a8809a72e9a42ee4f37f852724"
+  }
+}

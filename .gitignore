@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Model weights
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.joblib
+*.pkl
+
+# Deployment artifacts
+/deployment/
+
+# Training checkpoints
+checkpoint-*/
+checkpoints/
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Intermediate arrays
+*.npy
+*.npz
+
+# Raw datasets
+data/raw/*.xlsx
+
+# Logs and cache
+*.log
+*.tmp
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db

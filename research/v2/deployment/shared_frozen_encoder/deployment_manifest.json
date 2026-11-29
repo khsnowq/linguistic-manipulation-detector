@@ -1,0 +1,22 @@
+{
+  "model_name": "FacebookAI/roberta-base",
+  "model_revision": null,
+  "pooling": "cls",
+  "max_length": 256,
+  "embedding_dim": 768,
+  "dtype": "float32",
+  "shared_by": [
+    "E9_CPU_balanced_dialogue",
+    "E10d_soft_weighted"
+  ],
+  "validation_inference_verified": true,
+  "torch_version": "2.14.1+cpu",
+  "transformers_version": "5.22.1",
+  "file_hashes": {
+    "config.json": "12cbdb7edab32b72c9ccc74709f2a1692cad07ddb0ac36f1c4a8e2d50e2821ee",
+    "model.safetensors": "d2b99db8428d24c3a83ca055eaa61b470a0cdd266ef749f0823dd5552b2673bb",
+    "tokenizer.json": "8489c8643e13c2b20c07d15dd8650f8d010e4f1e49b89b31710833cf729cf043",
+    "tokenizer_config.json": "aa6a8a3f069d2d98c09444ee3f9671d64c29ce647473dccd78169b10c490d359"
+  },
+  "test_used": false
+}

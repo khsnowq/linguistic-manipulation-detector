@@ -1,0 +1,40 @@
+{
+  "total_turns": 25355,
+  "strict_labeled_turns": 6453,
+  "mark_fragments": 8099,
+  "alignment_status": {
+    "exact_unique": 8021,
+    "ambiguous": 48,
+    "unmatched": 30
+  },
+  "evidence_status": {
+    "unmarked": 13817,
+    "unanimous_negative_dialogue": 4608,
+    "single_positive": 3759,
+    "confirmed_positive": 1845,
+    "unknown": 1326
+  },
+  "splits": {
+    "train": {
+      "total_turns": 17842,
+      "strict_turns": 4539,
+      "positive": 1289,
+      "negative": 3250,
+      "dialogues": 2702
+    },
+    "val": {
+      "total_turns": 2439,
+      "strict_turns": 611,
+      "positive": 169,
+      "negative": 442,
+      "dialogues": 386
+    },
+    "test": {
+      "total_turns": 5074,
+      "strict_turns": 1303,
+      "positive": 387,
+      "negative": 916,
+      "dialogues": 776
+    }
+  }
+}

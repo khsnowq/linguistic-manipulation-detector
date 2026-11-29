@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "experiment": "E9_R_F3",
+  "fold": 3,
+  "ranking_weight": 0.5,
+  "training_minutes": 7.016679786983332,
+  "peak_vram_gib": 5.125770092010498,
+  "file_hashes": {
+    "config.json": "734f4ef30082dce60d2cfd9b632f3b6f21d3ea5fa5e53ecada49d568a922d3d1",
+    "training_history.csv": "1de3a4588e946bd7e9f11a90f181c8f61b2b08b2d996fb0a4fdc9ea15631cc69",
+    "holdout_predictions.csv": "37d2b552e3a47007a922ade439275e4db6a5b23fa53df0b5e40aeae267d20395",
+    "val_predictions.csv": "f28250f68ad6fb036e807169b5b1b0ea0ed2c5a6be206130662a12eaeaabc4e1",
+    "final_model/model.safetensors": "de6e2e78759c7061103c5f6396824dcde76a99d95f33df4ec5c5e6cdbeccf9e2",
+    "final_model/training_args.bin": "444ea8f803b955e15a68319c8696bbe93b43bd5678d58b87e7c2dc827cb3f29b",
+    "final_model/tokenizer.json": "187f0cf44b5b709b6e842c303ecc4c84f935bd1e769f0b315b6b5f9109f426b3",
+    "final_model/tokenizer_config.json": "aa6a8a3f069d2d98c09444ee3f9671d64c29ce647473dccd78169b10c490d359",
+    "final_model/config.json": "7194772a4ae0fff4eadd658a60beee8896e4e16692b6c55a38e0c3ea41a3f3b3",
+    "pair_schedule.npy": "e90e2e3d2d3e8e37adc402de960654f197f13ce136fd6387127d86fe0d863431"
+  }
+}

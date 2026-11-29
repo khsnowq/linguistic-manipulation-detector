@@ -1,0 +1,41 @@
+{
+  "techniques": [
+    "Persuasion or Seduction",
+    "Accusation",
+    "Denial",
+    "Evasion",
+    "Feigning Innocence",
+    "Rationalization",
+    "Playing Victim Role",
+    "Playing Servant Role",
+    "Shaming or Belittlement",
+    "Intimidation",
+    "Brandishing Anger"
+  ],
+  "technique_to_id": {
+    "Persuasion or Seduction": 0,
+    "Accusation": 1,
+    "Denial": 2,
+    "Evasion": 3,
+    "Feigning Innocence": 4,
+    "Rationalization": 5,
+    "Playing Victim Role": 6,
+    "Playing Servant Role": 7,
+    "Shaming or Belittlement": 8,
+    "Intimidation": 9,
+    "Brandishing Anger": 10
+  },
+  "id_to_technique": {
+    "0": "Persuasion or Seduction",
+    "1": "Accusation",
+    "2": "Denial",
+    "3": "Evasion",
+    "4": "Feigning Innocence",
+    "5": "Rationalization",
+    "6": "Playing Victim Role",
+    "7": "Playing Servant Role",
+    "8": "Shaming or Belittlement",
+    "9": "Intimidation",
+    "10": "Brandishing Anger"
+  }
+}

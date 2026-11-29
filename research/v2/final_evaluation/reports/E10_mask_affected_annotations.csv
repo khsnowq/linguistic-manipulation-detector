@@ -1,0 +1,3 @@
+id,binary_votes,binary_majority,manipulative_1,technique_1,manipulative_2,technique_2,manipulative_3,technique_3,technique_votes,n_valid_annotations,n_named_positive,n_unknown_technique,technique_mask,technique_valid_mask
+85516969,1,0,0,,0,,1,cannot decide,{},2,0,1,0,1
+85515492,1,0,1,cannot decide,0,,0,,{},2,0,1,0,1

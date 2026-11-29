@@ -1,0 +1,6 @@
+fold,fit_dialogues,holdout_dialogues,fit_strict_turns,fit_ranking_pairs,holdout_all_turns,id_overlap,group_overlap,passed
+0,2180,522,3635,4699,3560,0,0,True
+1,2151,551,3669,4533,3595,0,0,True
+2,2205,497,3724,4898,3164,0,0,True
+3,2138,564,3593,4320,3759,0,0,True
+4,2134,568,3535,4662,3764,0,0,True

@@ -1,0 +1,16 @@
+{
+  "dialogues": 776,
+  "binary_positive": 453,
+  "dialogues_with_predicted_techniques": 660,
+  "dialogues_with_predicted_evidence": 617,
+  "binary_evidence_agreement": 0.7216494845360825,
+  "binary_technique_agreement": 0.6997422680412371,
+  "binary_negative_with_evidence": 190,
+  "binary_positive_without_evidence": 26,
+  "binary_negative_with_techniques": 220,
+  "binary_positive_without_techniques": 13,
+  "predictions_modified": false,
+  "binary_gating": false,
+  "retraining": false,
+  "threshold_selection_on_test": false
+}

@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "experiment": "E9_CPU_R_F4",
+  "fold": 4,
+  "family": "R",
+  "training_minutes": 0.5452827400999922,
+  "file_hashes": {
+    "config.json": "a3e40fa484e526be5b4c2ead4ef4632a48c8ecd027494b19527f878058469fd8",
+    "head.pt": "f3fdc7324893e9ddcab8d08b6761fa67058d8cd65b893cea3c393dbaa4bcfa8f",
+    "training_history.csv": "97a2dd72301be4bd184ab80d445102d045934924b67f427b6c3c626c3db46664",
+    "holdout_predictions.csv": "77bff7aa6141be9bdf51fe86fecc5b83a4b7f46bfe10fd82b0c51bbb94abd27f",
+    "val_predictions.csv": "9a1cfa7d47b4ccb5d340fdce86a7bd5129aaa78f121deee84ec4a77567c7305d",
+    "pair_schedule.npy": "fb0d5e2aa549e85a0813a0b4618b1eef7fb6d87fe5eb2de0da829bf2ace8afeb"
+  }
+}

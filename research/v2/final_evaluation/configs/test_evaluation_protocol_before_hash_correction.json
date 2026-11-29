@@ -1,0 +1,58 @@
+{
+  "dataset": "test_v2.jsonl",
+  "expected_dialogues": 776,
+  "expected_sha256": "71c1a162581c2cec0d412650c3b5b4555d3f8a0d730cbea85fbb59ad6d57920a",
+  "system_config_sha256": "5bb88297ca1ea69d5f146587b5ea11ff0587bdabc6dc8fdb002831362d2eaba2",
+  "deployment_manifest_sha256": "ba7955422da4a47fa01518fbd010f999dddaaee12248870785a355294ffed785",
+  "binary_metrics": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_f1",
+    "positive_f1",
+    "negative_f1",
+    "precision",
+    "recall",
+    "specificity",
+    "false_positive_rate",
+    "roc_auc",
+    "average_precision",
+    "confusion_matrix"
+  ],
+  "technique_metrics": [
+    "macro_f1",
+    "micro_f1",
+    "macro_precision",
+    "macro_recall",
+    "macro_ap",
+    "micro_ap",
+    "macro_auc",
+    "macro_fpr",
+    "hamming_loss",
+    "subset_accuracy",
+    "per_class_metrics"
+  ],
+  "evidence_classification": {
+    "predict_all_turns_once": true,
+    "evaluate_strict_labels_only": true,
+    "threshold": 0.5
+  },
+  "evidence_localization": {
+    "metrics": [
+      "hit_at_1",
+      "hit_at_3",
+      "mrr",
+      "pairwise_accuracy"
+    ],
+    "positive_status": "confirmed_positive",
+    "unmarked_is_hard_negative": false
+  },
+  "joint_system_analysis": {
+    "report_binary_technique_disagreement": true,
+    "report_binary_evidence_disagreement": true,
+    "modify_predictions": false
+  },
+  "model_selection_on_test": false,
+  "threshold_selection_on_test": false,
+  "retraining_on_test": false,
+  "test_used": false
+}

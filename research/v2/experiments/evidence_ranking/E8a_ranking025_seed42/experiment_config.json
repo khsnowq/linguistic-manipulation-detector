@@ -1,0 +1,18 @@
+{
+  "model_name": "FacebookAI/roberta-base",
+  "seed": 42,
+  "epochs": 4,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "max_length": 512,
+  "ranking_weight": 0.25,
+  "weight_negative": 0.6983076923076923,
+  "weight_positive": 1.76066718386346,
+  "sampling": "uniform_dialogue_fixed_schedule",
+  "input_format": "speaker_target_context_pair",
+  "train_hash": "e6213c89cb683dea44cae8dce78cf3a114938bb275a2611e653f08a40146bfd8",
+  "val_hash": "3ef70ae327f31ae78954fdea9943611a6d7aad66ee3fcfdc2433cdd89dcd5908",
+  "ranking_hash": "ae83e761671d0e96bdac8155ab54f376871054ed51897ed2e1dcbb2621ea9e99"
+}

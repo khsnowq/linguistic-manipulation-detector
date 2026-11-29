@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-11-27T23:29:42.407669+00:00",
+  "correction_type": "sha256_transcription_error",
+  "reason": "A single hexadecimal character was incorrectly transcribed into the frozen test evaluation protocol.",
+  "original_source": "/content/drive/MyDrive/NLP_Manipulation/v2/data/splits/split_manifest.json",
+  "original_source_sha256": "3c49c40bd10f0d6ad21f02fc9732c064e5853d0ec409124aa2ce8618d3c71a14",
+  "incorrect_hash": "71c1a162581c2cec0d412650c3b5b4555d3f8a0d730cbea85fbb59ad6d57920a",
+  "correct_hash": "71c1a162581c2cec0d412650c3c5b4555d3f8a0d730cbea85fbb59ad6d57920a",
+  "changed_character_index": 26,
+  "incorrect_character": "b",
+  "correct_character": "c",
+  "old_protocol_sha256": "907ab6c95d467921ebcd527ed9a5fc3f97b4dc3877a867098d23c74d1d3625fb",
+  "new_protocol_sha256": "8696cdc3235179b5186bf35af596ba34ac97b0c21928af85fba0fe9cc412dc5d",
+  "changed_fields": [
+    "expected_sha256"
+  ],
+  "all_original_splits_verified": true,
+  "dataset_modified": false,
+  "model_weights_modified": false,
+  "thresholds_modified": false,
+  "evaluation_methodology_modified": false,
+  "test_predictions_generated": false
+}

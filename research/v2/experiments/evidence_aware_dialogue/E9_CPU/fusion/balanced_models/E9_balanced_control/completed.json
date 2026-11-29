@@ -1,0 +1,11 @@
+{
+  "completed": true,
+  "test_used": false,
+  "file_hashes": {
+    "fusion_model.joblib": "d291eeb37ce2ddaeb4778bc2348d335afed731b50dcdbdb8148f92be05284455",
+    "config.json": "0f4ef5a2c8efef9859d45f22f0f98dc77b125024f04d675ee5c29f89fef05ac1",
+    "val_fold_predictions.csv": "c5bfbcee21157a98be2f0a7c07073bd86d0f8295c9d999a96c017e31053f0bec",
+    "val_predictions.csv": "981bcec194edac377f040fb5c4ceb206f7ccabd332d224053d8fe54cc85a53b0",
+    "metrics.csv": "67fd51381ee223d5db540b71fa8c59bf2afeedbc8628453dac1abe0a81a5288a"
+  }
+}

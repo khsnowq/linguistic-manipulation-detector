@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Linguistic Manipulation Detector</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <div class="brand">
+            <div class="logo">LM</div>
+            <div>
+                <h2>Manipulation Detector</h2>
+                <span>Context-aware linguistic analysis</span>
+            </div>
+        </div>
+        <span class="version">Version 2.0</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <span class="eyebrow">NLP RESEARCH PROJECT</span>
+        <h1>Understand what is behind the words.</h1>
+        <p>
+            Analyze English dialogues to identify potential
+            manipulation, explore linguistic techniques,
+            and locate suspicious utterances in context.
+        </p>
+    </section>
+
+    <section class="panel input-panel">
+
+        <div class="section-heading">
+            <div>
+                <h2>Dialogue input</h2>
+                <p>Enter each speaker's turn on a separate line.</p>
+            </div>
+            <span class="tag">English</span>
+        </div>
+
+        <textarea id="dialogue"
+            placeholder="Person1: Enter the first utterance...
+Person2: Enter the response...
+Person1: Continue the dialogue..."></textarea>
+
+        <div class="input-meta">
+            <span id="charCount">0 characters</span>
+            <span>Format: Speaker: utterance</span>
+        </div>
+
+        <div class="examples">
+            <span>Try an example:</span>
+
+            <button class="secondary"
+                    data-example="manipulation">
+                Emotional pressure
+            </button>
+
+            <button class="secondary"
+                    data-example="intimidation">
+                Intimidation
+            </button>
+
+            <button class="secondary"
+                    data-example="neutral">
+                Neutral dialogue
+            </button>
+        </div>
+
+        <div class="actions">
+            <button id="analyzeBtn" class="primary">
+                Analyze dialogue
+            </button>
+
+            <button id="clearBtn" class="secondary">
+                Clear
+            </button>
+        </div>
+
+        <div id="error" class="error" hidden></div>
+
+        <div id="loading" class="loading" hidden>
+            <div class="spinner"></div>
+            <div>
+                <strong>Analyzing dialogue...</strong>
+                <p>
+                    Running three NLP components on CPU.
+                    This may take several seconds.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="results" hidden>
+
+        <div class="results-heading">
+            <h2>Analysis results</h2>
+            <button id="downloadBtn" class="secondary">
+                Export JSON
+            </button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat">
+                <span>Dialogue turns</span>
+                <strong id="turnCount">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>Potential techniques</span>
+                <strong id="techniqueCount">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>Flagged utterances</span>
+                <strong id="evidenceCount">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>Processing time</span>
+                <strong id="runtime">0 s</strong>
+            </div>
+        </div>
+
+        <section class="panel">
+
+            <span class="eyebrow">01 / BINARY CLASSIFICATION</span>
+
+            <div class="section-heading">
+                <h2 id="binaryLabel"></h2>
+                <span id="binaryStatus" class="tag"></span>
+            </div>
+
+            <div id="binaryScore" class="big-score"></div>
+
+            <p>Manipulation model score</p>
+
+            <div class="progress">
+                <div id="binaryBar" class="progress-fill"></div>
+                <div class="threshold"></div>
+            </div>
+
+            <div class="scale">
+                <span>0%</span>
+                <span>Threshold: 50%</span>
+                <span>100%</span>
+            </div>
+
+            <p class="note">
+                A model score is not a calibrated probability
+                of actual manipulative intent.
+            </p>
+
+            <details>
+                <summary>Individual ensemble predictions</summary>
+                <div id="foldScores"></div>
+            </details>
+
+        </section>
+
+        <section class="panel">
+
+            <span class="eyebrow">02 / TECHNIQUE CLASSIFICATION</span>
+
+            <div class="section-heading">
+                <h2>Potential manipulation techniques</h2>
+                <span class="tag">Multi-label</span>
+            </div>
+
+            <p>
+                Each technique is evaluated independently.
+                Highlighted techniques exceed the 0.5 threshold.
+            </p>
+
+            <div id="techniques"></div>
+
+            <p class="note">
+                Technique predictions are exploratory hypotheses.
+                They may contain false positives and should not
+                be interpreted as confirmed findings.
+            </p>
+
+        </section>
+
+        <section class="panel">
+
+            <span class="eyebrow">03 / EVIDENCE DETECTION</span>
+
+            <div class="section-heading">
+                <h2>Contextual evidence</h2>
+                <span class="tag">Turn-level analysis</span>
+            </div>
+
+            <p>
+                Each utterance is analyzed using its surrounding
+                dialogue context.
+            </p>
+
+            <div class="legend">
+                <span>
+                    <i class="dot flagged-dot"></i>
+                    Flagged utterance
+                </span>
+
+                <span>
+                    <i class="dot normal-dot"></i>
+                    Below threshold
+                </span>
+            </div>
+
+            <div id="evidence"></div>
+
+        </section>
+
+        <section class="panel">
+
+            <span class="eyebrow">04 / EVIDENCE LOCALIZATION</span>
+
+            <h2>Highest-ranked utterances</h2>
+
+            <p>
+                Up to three utterances ranked by evidence score.
+                Ranking alone does not imply manipulation.
+            </p>
+
+            <div id="topEvidence"></div>
+
+        </section>
+
+        <section id="warningsPanel" class="panel warnings" hidden>
+            <h2>Analysis warnings</h2>
+            <div id="warnings"></div>
+        </section>
+
+    </section>
+
+    <section class="panel methodology">
+
+        <span class="eyebrow">ABOUT THE SYSTEM</span>
+        <h2>Three independent NLP components</h2>
+
+        <div class="model-grid">
+
+            <article>
+                <span class="model-id">E9</span>
+                <h3>Binary classification</h3>
+                <p>
+                    Frozen RoBERTa, five classification heads
+                    and logistic regression fusion.
+                </p>
+                <strong>66.82% Macro F1</strong>
+            </article>
+
+            <article>
+                <span class="model-id">E10d</span>
+                <h3>Technique classification</h3>
+                <p>
+                    Multi-label detection of 11 techniques
+                    using a shared RoBERTa encoder.
+                </p>
+                <strong>22.89% Macro F1</strong>
+            </article>
+
+            <article>
+                <span class="model-id">E8b</span>
+                <h3>Evidence detection</h3>
+                <p>
+                    Fine-tuned RoBERTa with contextual
+                    classification and ranking-based training.
+                </p>
+                <strong>76.22% Macro F1</strong>
+            </article>
+
+        </div>
+
+        <p class="note">
+            Metrics were calculated on held-out movie-dialogue
+            test data. The three components address different
+            prediction tasks.
+        </p>
+
+    </section>
+
+    <footer>
+        <strong>Linguistic Manipulation Detector · V2.0</strong>
+        <p>
+            Research prototype. Not a psychological assessment
+            or definitive judgment of a person's intentions.
+        </p>
+    </footer>
+
+</main>
+
+</body>
+</html>

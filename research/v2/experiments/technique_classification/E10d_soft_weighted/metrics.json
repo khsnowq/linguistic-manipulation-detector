@@ -1,0 +1,19 @@
+{
+  "experiment": "E10d_soft_weighted",
+  "best_epoch": 15,
+  "threshold": 0.5,
+  "test_used": false,
+  "macro_f1": 0.3149951952519997,
+  "micro_f1": 0.32566697332106714,
+  "macro_precision": 0.2912031611770797,
+  "macro_recall": 0.537858046948956,
+  "macro_ap": 0.26148258682102604,
+  "micro_ap": 0.24346482824883103,
+  "macro_auc": 0.7622340645438608,
+  "macro_fpr": 0.17338162871802562,
+  "hamming_loss": 0.17523308630169734,
+  "subset_accuracy": 0.16986301369863013,
+  "fully_labeled_examples": 365,
+  "evaluated_labels": 4183,
+  "techniques_detected": 11
+}

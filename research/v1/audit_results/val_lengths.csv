@@ -1,0 +1,353 @@
+index,label4,tokens,over512,group
+0,2,216,0,crime spree
+1,2,116,0,apocalypse now
+2,0,23,0,air force one
+3,3,33,0,air force one
+4,3,99,0,air force one
+5,0,146,0,air force one
+6,3,71,0,minority report
+7,1,81,0,minority report
+8,2,58,0,basic instinct
+9,2,76,0,king kong
+10,2,138,0,batman and robin
+11,1,115,0,frances
+12,1,174,0,frances
+13,2,143,0,crime spree
+14,2,108,0,crime spree
+15,2,88,0,batman and robin
+16,3,50,0,the witching hour
+17,2,123,0,the witching hour
+18,0,40,0,beavis and butt-head do america
+19,0,46,0,kramer vs. kramer
+20,0,48,0,five easy pieces
+21,2,143,0,five easy pieces
+22,3,54,0,five easy pieces
+23,1,85,0,titanic
+24,1,56,0,heathers
+25,1,71,0,fast times at ridgemont high
+26,1,127,0,rambling rose
+27,0,131,0,batman and robin
+28,3,249,0,rambling rose
+29,1,94,0,rambling rose
+30,0,71,0,minority report
+31,2,169,0,magnolia
+32,2,83,0,the elephant man
+33,2,48,0,titanic
+34,0,296,0,catwoman
+35,1,80,0,seven
+36,0,68,0,the witching hour
+37,2,66,0,the witching hour
+38,0,258,0,as good as it gets
+39,3,158,0,as good as it gets
+40,0,132,0,as good as it gets
+41,3,335,0,the elephant man
+42,2,68,0,the family man
+43,2,86,0,the family man
+44,2,44,0,the cell
+45,0,95,0,basic instinct
+46,0,24,0,basic instinct
+47,1,93,0,catwoman
+48,1,266,0,mr. deeds goes to town
+49,0,86,0,hellraiser
+50,3,50,0,air force one
+51,3,123,0,barton fink
+52,2,136,0,the life of david gale
+53,3,88,0,the life of david gale
+54,3,42,0,friday the 13th
+55,2,398,0,magnolia
+56,3,332,0,superman iii
+57,2,106,0,frances
+58,0,32,0,white squall
+59,1,110,0,the believer
+60,0,25,0,x-men
+61,2,46,0,magnolia
+62,1,54,0,who's your daddy?
+63,1,133,0,rambling rose
+64,2,166,0,rambling rose
+65,0,99,0,rambling rose
+66,3,252,0,rambling rose
+67,1,267,0,rambling rose
+68,0,115,0,rambling rose
+69,1,183,0,fast times at ridgemont high
+70,1,170,0,fast times at ridgemont high
+71,2,57,0,fast times at ridgemont high
+72,0,293,0,ghostbusters
+73,0,69,0,ghostbusters
+74,3,39,0,crime spree
+75,0,45,0,crime spree
+76,1,52,0,the believer
+77,2,115,0,unbreakable
+78,1,75,0,unbreakable
+79,2,45,0,jason goes to hell: the final friday
+80,1,283,0,batman and robin
+81,2,140,0,batman and robin
+82,2,260,0,frances
+83,1,112,0,the talented mr. ripley
+84,0,49,0,the life of david gale
+85,1,234,0,magnolia
+86,0,172,0,collateral
+87,1,37,0,the world is not enough
+88,1,54,0,hellraiser
+89,2,39,0,"lock, stock and two smoking barrels"
+90,3,97,0,rambling rose
+91,2,58,0,viridiana
+92,3,81,0,viridiana
+93,3,289,0,magnolia
+94,1,417,0,magnolia
+95,0,211,0,magnolia
+96,1,93,0,meet joe black
+97,2,70,0,meet joe black
+98,2,54,0,meet joe black
+99,0,47,0,the big lebowski
+100,0,56,0,the big lebowski
+101,3,93,0,the big lebowski
+102,0,111,0,the big lebowski
+103,0,49,0,the big lebowski
+104,3,132,0,heathers
+105,1,72,0,"lock, stock and two smoking barrels"
+106,3,77,0,"lock, stock and two smoking barrels"
+107,3,124,0,the world is not enough
+108,2,104,0,the world is not enough
+109,2,69,0,the world is not enough
+110,0,108,0,unbreakable
+111,3,92,0,superman
+112,2,46,0,the body snatcher
+113,0,127,0,frances
+114,2,104,0,frances
+115,2,180,0,frances
+116,2,106,0,frances
+117,2,197,0,frances
+118,2,163,0,frances
+119,3,146,0,frances
+120,3,46,0,frances
+121,1,75,0,frances
+122,3,130,0,frances
+123,3,177,0,frances
+124,0,29,0,frances
+125,2,152,0,catwoman
+126,2,79,0,catwoman
+127,1,69,0,hellraiser
+128,1,59,0,hellraiser
+129,3,47,0,hellraiser
+130,3,109,0,lost highway
+131,0,31,0,lost highway
+132,0,160,0,batman and robin
+133,0,156,0,kafka
+134,1,30,0,the body snatcher
+135,2,104,0,the body snatcher
+136,3,68,0,arcade
+137,2,27,0,kramer vs. kramer
+138,0,24,0,pet sematary ii
+139,2,35,0,pet sematary ii
+140,1,144,0,mr. deeds goes to town
+141,1,148,0,frances
+142,1,42,0,frances
+143,3,92,0,frances
+144,3,36,0,frances
+145,0,20,0,heathers
+146,2,62,0,heathers
+147,2,54,0,heathers
+148,3,111,0,heathers
+149,0,108,0,heathers
+150,3,151,0,heathers
+151,0,98,0,heathers
+152,2,75,0,crime spree
+153,2,80,0,five feet high and rising
+154,0,128,0,titanic
+155,2,90,0,batman and robin
+156,1,117,0,batman and robin
+157,2,55,0,heathers
+158,1,224,0,titanic
+159,2,120,0,the family man
+160,1,89,0,the family man
+161,3,74,0,the family man
+162,1,71,0,the family man
+163,1,130,0,"lock, stock and two smoking barrels"
+164,3,85,0,alien nation
+165,2,114,0,who's your daddy?
+166,0,260,0,kramer vs. kramer
+167,3,38,0,kramer vs. kramer
+168,3,168,0,meet joe black
+169,0,39,0,seven
+170,0,74,0,seven
+171,2,47,0,white squall
+172,2,100,0,viridiana
+173,0,74,0,pet sematary
+174,1,96,0,who's your daddy?
+175,2,90,0,i still know what you did last summer
+176,0,308,0,the elephant man
+177,2,64,0,kafka
+178,0,77,0,kafka
+179,2,251,0,kafka
+180,1,52,0,the family man
+181,2,65,0,the family man
+182,2,128,0,jaws 3-d
+183,2,131,0,jaws 3-d
+184,2,50,0,star trek iii: the search for spock
+185,2,33,0,hellraiser
+186,2,68,0,air force one
+187,1,50,0,air force one
+188,0,26,0,air force one
+189,2,114,0,star trek iii: the search for spock
+190,2,41,0,star trek iii: the search for spock
+191,2,132,0,apocalypse now
+192,1,79,0,the believer
+193,3,27,0,fast times at ridgemont high
+194,2,92,0,the world is not enough
+195,1,120,0,crime spree
+196,1,33,0,the witching hour
+197,0,111,0,the witching hour
+198,2,76,0,the witching hour
+199,1,105,0,catwoman
+200,3,85,0,frances
+201,0,25,0,frances
+202,0,30,0,frances
+203,3,155,0,frances
+204,2,187,0,magnolia
+205,1,80,0,x-men
+206,0,257,0,superman
+207,0,263,0,mr. deeds goes to town
+208,0,108,0,mr. deeds goes to town
+209,1,90,0,pet sematary
+210,0,73,0,pet sematary
+211,1,28,0,the woodsman
+212,3,113,0,the world is not enough
+213,0,39,0,the world is not enough
+214,0,154,0,mr. deeds goes to town
+215,2,101,0,the body snatcher
+216,0,19,0,willow
+217,2,49,0,x-men
+218,2,45,0,crime spree
+219,0,135,0,the talented mr. ripley
+220,3,151,0,the talented mr. ripley
+221,3,54,0,superman
+222,2,26,0,silver bullet
+223,1,78,0,the woodsman
+224,2,73,0,collateral
+225,3,129,0,collateral
+226,3,47,0,as good as it gets
+227,3,79,0,as good as it gets
+228,3,106,0,as good as it gets
+229,0,182,0,as good as it gets
+230,2,152,0,as good as it gets
+231,3,108,0,the talented mr. ripley
+232,0,33,0,the elephant man
+233,3,27,0,the witching hour
+234,1,48,0,the witching hour
+235,0,32,0,the believer
+236,2,153,0,catwoman
+237,2,81,0,who's your daddy?
+238,2,249,0,rambling rose
+239,0,72,0,rambling rose
+240,1,220,0,rambling rose
+241,1,149,0,rambling rose
+242,2,97,0,the believer
+243,0,85,0,basic instinct
+244,1,76,0,arcade
+245,0,55,0,the elephant man
+246,1,32,0,batman and robin
+247,0,56,0,meet joe black
+248,0,105,0,meet joe black
+249,1,193,0,meet joe black
+250,2,109,0,meet joe black
+251,2,98,0,meet joe black
+252,1,155,0,meet joe black
+253,2,105,0,meet joe black
+254,2,145,0,ghostbusters
+255,3,52,0,lost highway
+256,0,235,0,magnolia
+257,2,56,0,heathers
+258,0,57,0,viridiana
+259,3,72,0,i still know what you did last summer
+260,2,105,0,the life of david gale
+261,2,105,0,the life of david gale
+262,2,80,0,the life of david gale
+263,1,83,0,the life of david gale
+264,2,68,0,five easy pieces
+265,2,117,0,crime spree
+266,0,57,0,lost highway
+267,3,65,0,the believer
+268,3,81,0,magnolia
+269,2,27,0,the talented mr. ripley
+270,0,239,0,the talented mr. ripley
+271,1,130,0,the talented mr. ripley
+272,3,209,0,the talented mr. ripley
+273,1,55,0,the woodsman
+274,2,27,0,air force one
+275,3,49,0,air force one
+276,1,29,0,air force one
+277,0,141,0,rambling rose
+278,2,362,0,rambling rose
+279,0,287,0,titanic
+280,2,284,0,rambling rose
+281,0,127,0,titanic
+282,2,207,0,the woodsman
+283,3,38,0,the woodsman
+284,2,150,0,the witching hour
+285,3,243,0,the witching hour
+286,3,72,0,the witching hour
+287,3,115,0,the witching hour
+288,2,75,0,titanic
+289,2,67,0,titanic
+290,2,144,0,crime spree
+291,1,187,0,predator
+292,2,218,0,catwoman
+293,0,90,0,lost highway
+294,0,123,0,as good as it gets
+295,0,52,0,as good as it gets
+296,2,23,0,as good as it gets
+297,2,57,0,as good as it gets
+298,2,19,0,white squall
+299,3,166,0,seven
+300,3,157,0,crime spree
+301,2,87,0,ghostbusters
+302,2,109,0,fast times at ridgemont high
+303,1,53,0,fast times at ridgemont high
+304,1,99,0,friday the 13th
+305,1,137,0,meet joe black
+306,1,102,0,meet joe black
+307,2,81,0,meet joe black
+308,2,98,0,meet joe black
+309,2,41,0,alien nation
+310,1,36,0,alien nation
+311,1,117,0,alien nation
+312,2,270,0,alien nation
+313,0,63,0,alien nation
+314,1,114,0,alien nation
+315,2,60,0,who's your daddy?
+316,2,77,0,who's your daddy?
+317,1,134,0,kramer vs. kramer
+318,2,124,0,kramer vs. kramer
+319,0,20,0,fast times at ridgemont high
+320,0,241,0,the big lebowski
+321,0,85,0,the elephant man
+322,0,74,0,five easy pieces
+323,1,63,0,white squall
+324,2,43,0,i still know what you did last summer
+325,0,100,0,silver bullet
+326,3,118,0,silver bullet
+327,0,40,0,who's your daddy?
+328,1,195,0,ghostbusters
+329,0,43,0,ghostbusters
+330,0,50,0,heathers
+331,3,77,0,heathers
+332,3,61,0,heathers
+333,3,242,0,collateral
+334,0,32,0,collateral
+335,3,49,0,collateral
+336,2,418,0,collateral
+337,3,377,0,collateral
+338,2,367,0,collateral
+339,2,223,0,collateral
+340,2,87,0,collateral
+341,0,33,0,collateral
+342,3,48,0,crime spree
+343,3,88,0,viridiana
+344,3,68,0,minority report
+345,2,112,0,the big lebowski
+346,2,90,0,crime spree
+347,0,85,0,rambling rose
+348,1,104,0,magnolia
+349,0,434,0,the big lebowski
+350,2,45,0,crime spree
+351,2,143,0,crime spree

@@ -1,0 +1,12 @@
+technique,train_hard,train_any_vote,val_hard,val_any_vote,test_hard,test_any_vote
+Persuasion or Seduction,517,1143,77,161,154,332
+Accusation,273,825,37,120,78,238
+Denial,58,295,8,42,17,81
+Evasion,65,342,9,51,19,96
+Feigning Innocence,34,249,5,35,9,69
+Rationalization,161,680,22,99,45,192
+Playing Victim Role,50,348,7,52,14,100
+Playing Servant Role,18,172,3,24,5,46
+Shaming or Belittlement,308,874,45,125,91,249
+Intimidation,253,581,35,80,72,168
+Brandishing Anger,105,432,15,61,30,124

@@ -1,0 +1,13 @@
+{
+  "model_name": "FacebookAI/roberta-base",
+  "target_column": "binary_original",
+  "seed": 42,
+  "epochs": 4,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "max_length": 512,
+  "train_hash": "ea70e8030c7abd4770bb08a14b3836f4b1191d802431184d56ef83490f11a667",
+  "val_hash": "79aa44d384161b8f3acb1d9014f867b66e6ef9b70ace0cedd5bf0c8d223bb8d0"
+}

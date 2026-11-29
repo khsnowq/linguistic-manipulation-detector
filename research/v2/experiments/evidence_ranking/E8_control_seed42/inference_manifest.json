@@ -1,0 +1,10 @@
+{
+  "model_hash": "dc02c39c478113987d8722f0fcdcf687a21699bbf2cce548af952f1ecdab6818",
+  "config_hash": "3bbcc386e6b78e609eb4d7f33e3e82812ae21414284e321d8269e1e169504198",
+  "val_all_hash": "ff308076948c466f8aaf57a68a221fd9f06c1d580c93e2ce8eff2ad31b2eda01",
+  "val_strict_hash": "3ef70ae327f31ae78954fdea9943611a6d7aad66ee3fcfdc2433cdd89dcd5908",
+  "input_format": "speaker_target_context_pair",
+  "context_only_format": "speaker_without_target_text",
+  "max_length": 512,
+  "inference_version": 1
+}

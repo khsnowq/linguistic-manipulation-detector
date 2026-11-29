@@ -1,0 +1,5 @@
+{
+  "completed": true,
+  "best_checkpoint": "/content/drive/MyDrive/NLP_Manipulation/v2/experiments/binary/E2_roberta_majority_seed42/checkpoints/checkpoint-676",
+  "best_metric": 0.6351086219812364
+}

@@ -1,0 +1,11 @@
+{
+  "examples": 63,
+  "reference": "val_all_predictions.csv",
+  "truncation": "longest_first",
+  "mean_logit_difference": 2.9439139925979466e-06,
+  "max_logit_difference": 1.326288558958777e-05,
+  "mean_probability_difference": 5.365517973648138e-07,
+  "max_probability_difference": 3.3425239562845377e-06,
+  "prediction_mismatches": 0,
+  "test_used": false
+}

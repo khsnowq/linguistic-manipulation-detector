@@ -1,0 +1,84 @@
+{
+  "completed": true,
+  "binary_experiment": "E9_CPU_balanced_dialogue",
+  "technique_experiment": "E10d_soft_weighted",
+  "test_dialogues": 776,
+  "techniques": 11,
+  "binary_threshold": 0.5,
+  "technique_threshold": 0.5,
+  "shared_encoder": true,
+  "test_sha256": "71c1a162581c2cec0d412650c3c5b4555d3f8a0d730cbea85fbb59ad6d57920a",
+  "system_config_sha256": "5bb88297ca1ea69d5f146587b5ea11ff0587bdabc6dc8fdb002831362d2eaba2",
+  "evaluation_protocol_sha256": "8696cdc3235179b5186bf35af596ba34ac97b0c21928af85fba0fe9cc412dc5d",
+  "evaluation_script_sha256": "2d39e8fac9b1c85e39cb6938daf3ff385433df1dfe320cbb380704c612ee94a9",
+  "test_used": true,
+  "model_selection_on_test": false,
+  "threshold_selection_on_test": false,
+  "retraining": false,
+  "files": {
+    "predictions/E9_test_predictions.csv": {
+      "sha256": "240c28f0831a095c25a796b5096d7aa24ef68e97a75276f651cb89c0e8b06881",
+      "size_bytes": 158705
+    },
+    "predictions/E9_test_probabilities.npy": {
+      "sha256": "462da3ee9f38922d013e307e934b964b132391e4e69ec80955941b8eb2f7f52e",
+      "size_bytes": 6336
+    },
+    "predictions/E10d_test_predictions.csv": {
+      "sha256": "0e00832e3d4bc8076281f1b408b09c1a5787a89e630026912a7f965615dce888",
+      "size_bytes": 257582
+    },
+    "predictions/E10d_test_logits.npy": {
+      "sha256": "0416f0809a241c6b7cf759957bd72589569ce7f183eac8313c3882ad26334755",
+      "size_bytes": 34272
+    },
+    "predictions/E10d_test_probabilities.npy": {
+      "sha256": "6cac96ac43a0deb031c7fa2f2b9b32a18e63b4eeffb82e61914ae958f0636f8c",
+      "size_bytes": 34272
+    },
+    "reports/E9_test_metrics.json": {
+      "sha256": "758b2830e66989e34617e7615389f95ee3a1b4989e7ca2f08c3fc6ed74da1d01",
+      "size_bytes": 462
+    },
+    "reports/E10d_test_metrics.json": {
+      "sha256": "8b3cc5cb31d694b33ebd78defb5f8bddfa3db945975c204567fb887e3c420dd7",
+      "size_bytes": 463
+    },
+    "reports/E10d_test_per_class.csv": {
+      "sha256": "2824bfc1d942ea84d0e07da7f8eb6e0dfa2fcf621f93c4b3b29aab1b84424cbd",
+      "size_bytes": 1788
+    },
+    "reports/E9_validation_test_comparison.csv": {
+      "sha256": "81c1eade4e346099da2f9168960528a8f5836f6a3e80dcea9e53ba733a4c43f1",
+      "size_bytes": 885
+    },
+    "reports/E10d_validation_test_comparison.csv": {
+      "sha256": "b33d4e19282815e80ede42022831fb711aeba34773e39ac3e0e89bc6d751a73d",
+      "size_bytes": 864
+    },
+    "reports/E9_test_truncation_analysis.csv": {
+      "sha256": "636ec409a7a29d65a34e84f6e95da6c8956d12eae612635720f1b185759767f2",
+      "size_bytes": 667
+    },
+    "reports/E10d_per_class_val_test_comparison.csv": {
+      "sha256": "065417931bb29bae02c8489393d1b0478cb123e79bbb3aab931180b4726d6fc8",
+      "size_bytes": 3847
+    },
+    "data/test_technique_targets.npy": {
+      "sha256": "15b1be90f36caf62c7014a66df19871ba2f65c578fa661e01ebe78a69afd81b5",
+      "size_bytes": 68416
+    },
+    "data/test_technique_masks.npy": {
+      "sha256": "f1a1fa504ff397eb6618feaf4a5dda562e19b07c0d98300d31abf24f28e2d811",
+      "size_bytes": 8664
+    },
+    "inference/test_dialogue_embeddings.npy": {
+      "sha256": "ff61742ac59b14bbdfd072e4c7e59cf5f49c8002352aaf93aaa3d1a09b7e0a08",
+      "size_bytes": 2384000
+    },
+    "inference/test_dialogue_keys.csv": {
+      "sha256": "f2bd0c5c3b1a1b0d73401772b93f36b922ef60ba37837dfcc53d61c0a6265793",
+      "size_bytes": 6987
+    }
+  }
+}

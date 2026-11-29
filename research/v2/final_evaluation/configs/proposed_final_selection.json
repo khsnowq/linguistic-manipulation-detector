@@ -1,0 +1,53 @@
+{
+  "project": "Linguistic Manipulation Detector V2",
+  "selection_status": "pending_inference_verification",
+  "selection_based_on": "validation_only",
+  "seed": 42,
+  "binary": {
+    "experiment": "E9_CPU_balanced_dialogue",
+    "encoder": "frozen_roberta",
+    "num_dialogue_heads": 5,
+    "threshold": 0.5,
+    "selection_reason": "Reduced false positive rate and compact CPU deployment",
+    "validation_metrics": {
+      "macro_f1": 0.6324,
+      "roc_auc": 0.7243,
+      "fpr": 0.3504,
+      "recall": 0.6617
+    }
+  },
+  "evidence": {
+    "experiment": "E8b_ranking050_seed42",
+    "encoder": "fine_tuned_roberta",
+    "ranking_loss_weight": 0.5,
+    "threshold": 0.5,
+    "validation_metrics": {
+      "macro_f1": 0.7529,
+      "roc_auc": 0.8633,
+      "fpr": 0.2285,
+      "recall": 0.8047
+    }
+  },
+  "technique": {
+    "experiment": "E10d_soft_weighted",
+    "encoder": "frozen_roberta",
+    "num_labels": 11,
+    "classification_type": "multi_label",
+    "threshold": 0.5,
+    "validation_metrics": {
+      "macro_f1": 0.315,
+      "micro_f1": 0.3257,
+      "macro_ap": 0.2615,
+      "macro_auc": 0.7622,
+      "macro_fpr": 0.1734
+    }
+  },
+  "shared_encoder": {
+    "proposed": true,
+    "compatibility_verified": false
+  },
+  "confidence_smoothing": false,
+  "posthoc_calibration": false,
+  "retraining_required": false,
+  "test_used": false
+}

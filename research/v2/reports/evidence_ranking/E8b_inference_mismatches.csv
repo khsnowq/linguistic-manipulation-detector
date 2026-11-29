@@ -1,0 +1,2 @@
+dialogue_id,turn_id,prob_evidence_saved,prediction_saved,prob_evidence_new,prediction_new,absolute_difference,near_threshold
+85515460,0,0.50004154,1,0.4975734,0,0.002468134495773322,True

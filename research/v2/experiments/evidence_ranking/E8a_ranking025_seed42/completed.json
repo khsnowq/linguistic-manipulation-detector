@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "best_checkpoint": "/content/drive/MyDrive/NLP_Manipulation/v2/experiments/evidence_ranking/E8a_ranking025_seed42/checkpoints/checkpoint-1136",
+  "best_metric": 0.7384957963827044,
+  "model_path": "/content/drive/MyDrive/NLP_Manipulation/v2/experiments/evidence_ranking/E8a_ranking025_seed42/best_model",
+  "weight_files": [
+    {
+      "filename": "model.safetensors",
+      "size_bytes": 498609748,
+      "sha256": "dd892e435b53e10bf0c37179be474a7df8c58a3a7804d5c63ef8a5af09631122"
+    }
+  ]
+}
